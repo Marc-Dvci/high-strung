@@ -34,12 +34,13 @@ async function until(condition, seconds = 12) {
 
 /** Waits until something hangs still, as a player does before cutting it. */
 async function still(what) {
-  let [x, y] = [9, 9]
-  await until(j => {
-    const [u, v] = j.at[what] ?? [9, 9], quiet = u < 9 && Math.hypot(u - x, v - y) < 0.0015
-    if (u !== x || v !== y) [x, y] = [u, v]
-    return quiet
-  }, 15)
+  // Compared over more than a second, twice: at the end of a swing everything stands still for a moment.
+  let last, calm = 0
+  for (const end = Date.now() + 25000; Date.now() < end && calm < 2; await sleep(1100)) {
+    const now = journal().at[what]
+    calm = now && last && Math.hypot(now[0] - last[0], now[1] - last[1]) < 0.002 ? calm + 1 : 0
+    last = now
+  }
 }
 
 /** Presses something until the game answers, three times at most, as a player would who saw that nothing happened. */
