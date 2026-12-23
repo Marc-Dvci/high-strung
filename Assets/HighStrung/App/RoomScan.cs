@@ -16,6 +16,9 @@ namespace HighStrung.App
     {
         const float UsualCeiling = 2.6f, LowestCeiling = 2.2f, HighestCeiling = 4.5f;
 
+        /// <summary>A lamp can hang above anything lower than this, in metres.</summary>
+        public const float LowFurniture = 0.7f;
+
         public Material Surface;
         readonly List<GameObject> standIns = new List<GameObject>();
 
@@ -39,7 +42,9 @@ namespace HighStrung.App
         public int Planes => planes.Count;
         public bool HasCeiling { get; private set; }
         public float Ceiling { get; private set; } = UsualCeiling;
-        public float Floor { get; private set; }
+
+        /// <summary>Heights are measured from the floor, where the headset puts the origin of its tracking space.</summary>
+        public float Floor => 0;
         public IEnumerable<PxrPlaneData> AllPlanes => planes.Values;
 
         void OnEnable()
@@ -116,7 +121,7 @@ namespace HighStrung.App
 
         void MeasureCeiling()
         {
-            float widest = 0, floorWidest = 0;
+            float widest = 0;
             foreach (var p in planes.Values)
             {
                 float area = p.box2D.extent.width * p.box2D.extent.height;
@@ -125,11 +130,6 @@ namespace HighStrung.App
                     widest = area;
                     Ceiling = p.position.y;
                     HasCeiling = true;
-                }
-                if (p.label == PxrSemanticLabel.Floor && area > floorWidest)
-                {
-                    floorWidest = area;
-                    Floor = p.position.y;
                 }
             }
         }
@@ -153,6 +153,24 @@ namespace HighStrung.App
                 }
             }
             return tops[key] = lowest < float.MaxValue ? lowest : Ceiling;
+        }
+
+        /// <summary>
+        /// What a lamp would come down on at a place: the floor, or the top of something low such as a bed or a coffee table.
+        /// </summary>
+        public float GroundUnder(Vector3 place)
+        {
+            float highest = Floor;
+            foreach (var p in pieces.Values)
+            {
+                if (p.Corners == null || place.x < p.Least.x || place.x > p.Most.x || place.z < p.Least.z || place.z > p.Most.z || p.Least.y > Floor + LowFurniture) continue;
+                for (int i = 0; i + 2 < p.Triangles.Length; i += 3)
+                {
+                    float y = HeightOver(place, p.Corners[p.Triangles[i]], p.Corners[p.Triangles[i + 1]], p.Corners[p.Triangles[i + 2]]);
+                    if (y > highest && y < Floor + LowFurniture) highest = y;
+                }
+            }
+            return highest;
         }
 
         /// <summary>Where the upright line through a place crosses a triangle, or minus infinity when it passes beside it.</summary>

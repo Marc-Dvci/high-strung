@@ -85,7 +85,7 @@ namespace HighStrung.App
             for (int i = 0; i < book.Levels.Count; i++) loft.Mark(i, book.IsSolved(i), book.IsClean(i));
             Hang(level);
             started = true;
-            Debug.Log($"[HighStrung] ready after {waited:0.0} s: {room.Meshes} meshes, {room.Planes} planes, ceiling {room.CeilingAbove(stage.position):0.00} m, stage at {stage.position:0.00}");
+            Debug.Log($"[HighStrung] ready after {waited:0.0} s: {room.Meshes} meshes, {room.Planes} planes, ceiling {room.CeilingAbove(stage.position):0.00} m, ground {room.GroundUnder(stage.position):0.00} m, stage at {stage.position:0.00}");
         }
 
         /// <summary>Picks the clearest spot in front of the player and faces it to them.</summary>
@@ -100,7 +100,7 @@ namespace HighStrung.App
                 {
                     var way = Quaternion.Euler(0, angle, 0) * ahead;
                     var spot = new Vector3(from.x, room.Floor, from.z) + way * far;
-                    float cost = room.Crowding(spot, 0.55f, 0.1f, 2.1f) + Mathf.Abs(angle) * 0.02f + Mathf.Abs(far - Distance);
+                    float cost = room.Crowding(spot, 0.55f, RoomScan.LowFurniture + 0.02f, 2.1f) + Mathf.Abs(angle) * 0.02f + Mathf.Abs(far - Distance);
                     if (cost >= best) continue;
                     best = cost;
                     aside = angle;
@@ -114,12 +114,16 @@ namespace HighStrung.App
             var puzzle = which == Tonight ? book.Tonight(DateTime.Now) : book.Levels[which];
             loft.Open = false;
             if (rig != null) StartCoroutine(TakeDown(rig));
-            // Under a low ceiling the whole rig is a little smaller, so that a lamp still meets the floor where the checker says.
-            float hooks = RigView.HookHeight;
+            // The rig hangs above whatever is under its lamps, a bed as well as the floor. Under a low ceiling it is a little smaller,
+            // so that a lamp still touches down where the checker says.
+            Vector3 On(V3 p) => stage.TransformPoint(new Vector3((float)p.X, 0, (float)p.Z));
+            float ground = room.Floor, hooks = RigView.HookHeight;
+            foreach (var r in puzzle.Rings) ground = Mathf.Max(ground, room.GroundUnder(On(r)));
+            foreach (int lamp in puzzle.Rig.Lamps) ground = Mathf.Max(ground, room.GroundUnder(On(puzzle.Rig.Nodes[lamp].Place)));
             foreach (var n in puzzle.Rig.Nodes)
-                if (n.Kind == NodeKind.Hook) hooks = Mathf.Min(hooks, room.CeilingAbove(stage.TransformPoint(new Vector3((float)n.Place.X, 0, (float)n.Place.Z))) - room.Floor - 0.03f);
+                if (n.Kind == NodeKind.Hook) hooks = Mathf.Min(hooks, room.CeilingAbove(On(n.Place)) - ground - 0.03f);
             rig = new GameObject($"Rig {puzzle.Name}").AddComponent<RigView>();
-            rig.transform.SetPositionAndRotation(stage.position + Vector3.up * hooks, stage.rotation);
+            rig.transform.SetPositionAndRotation(new Vector3(stage.position.x, ground + hooks, stage.position.z), stage.rotation);
             rig.transform.localScale = Vector3.one * (hooks / RigView.HookHeight);
             rig.Build(puzzle, room);
             if (started) rig.WaitForRoom();
@@ -159,10 +163,12 @@ namespace HighStrung.App
             float wide = 0;
             foreach (var n in rig.Puzzle.Rig.Nodes) wide = Mathf.Max(wide, Mathf.Abs((float)n.Place.X));
             // Beside the rig, but never so far out that a player has to turn to read.
-            float x = Mathf.Clamp(wide + 0.42f, 0.92f, 1.10f);
+            var away = stage.position - eye.transform.position;
+            float reach = 0.78f * new Vector2(away.x, away.z).magnitude - 0.30f;
+            float x = Mathf.Min(Mathf.Clamp(wide + 0.42f, 0.92f, 1.10f), Mathf.Max(reach, wide + 0.34f));
             // Straight ahead, the words hang on the left and what can be pressed on the right. When the clear spot was to one side,
             // everything hangs on the side the player is already looking at.
-            bool ahead = Mathf.Abs(aside) < 15;
+            bool ahead = Mathf.Abs(aside) < 8;
             float words = ahead || aside > 0 ? -x : x, press = ahead ? x : words, top = ahead ? 1.76f : 1.20f, lift = ahead ? 0 : 0.10f;
             sign = NewPlate("Sign", 0.66f, 0.33f, words, 1.66f + lift, 0.046f);
             count = NewPlate("Cuts", 0.36f, 0.125f, words, 1.38f + lift, 0.055f);
