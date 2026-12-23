@@ -1,0 +1,14 @@
+* text=auto
+*.cs text eol=lf
+*.rig text eol=lf
+*.sh text eol=lf
+*.png binary
+*.wav binary
+*.ttf binary
+*.unity linguist-generated
+*.asset linguist-generated
+*.meta linguist-generated
+*.prefab linguist-generated
+*.so binary
+Assets/TextMesh?Pro/** linguist-vendored
+Assets/Resources/PXR_* linguist-vendored

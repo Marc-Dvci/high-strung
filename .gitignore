@@ -1,0 +1,21 @@
+[Ll]ibrary
+[Tt]emp/
+[Ll]ogs/
+[Oo]bj/
+[Bb]in/
+[Bb]uild/
+UserSettings/
+*.csproj.user
+/*.csproj
+*.sln
+*.slnx
+.vs/
+.vscode/
+.idea/
+*.apk
+*.keystore
+TestResults/
+coverage/
+# Working files of PICO's Icon Configurator; what the APK needs is in Assets/Plugins/Android
+/Assets/IconConfigurator/
+/Assets/IconConfigurator.meta
