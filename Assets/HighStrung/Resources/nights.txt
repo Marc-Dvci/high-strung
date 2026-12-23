@@ -1,0 +1,8742 @@
+puzzle Night 1
+cuts 1
+hook 0 0
+lamp 0.009 -1.748 0.001 ring 0.208 -1.594 0.025
+knot 0.004 -0.571 0
+knot 0.005 -0.714 0.001
+hook 0.17 -0.099
+knot 0.008 -1.165 0.001
+knot 0.009 -1.289 0.001
+hook 0.437 0.053
+hook -0.128 -0.073
+spring 0 2 0.102 22.1
+cord 2 3 0.142
+spring 3 5 0.092 27.9
+cord 5 6 0.124
+spring 6 1 0.057 23.7
+cord 4 3 0.795
+cord 2 1 1.247
+cord 7 6 1.36
+cord 5 1 0.583
+cord 8 3 0.825
+
+puzzle Night 2
+cuts 1
+hook 0 0
+lamp 0.015 -1.902 0.001 ring 0.183 -1.725 0.015
+knot 0.015 -1.209 0.001
+knot 0.011 -0.469 0.001
+knot 0.015 -0.635 0.001
+hook 0.404 0.034
+knot 0.015 -1.632 0.001
+hook -0.753 0.105
+spring 0 3 0.087 26.7
+cord 3 4 0.165
+spring 4 2 0.083 20.7
+cord 2 6 0.422
+spring 6 1 0.067 48.3
+cord 5 4 0.746
+cord 3 2 0.74
+cord 7 3 0.915
+
+puzzle Night 3
+cuts 1
+hook 0 0
+lamp -0 -1.962 -0 ring 0.114 -1.731 0
+knot -0 -0.615 -0
+knot -0 -0.76 -0
+hook -0.194 -0.118
+knot -0 -1.204 -0
+knot -0 -1.305 -0
+hook 0.34 0.018
+hook 0.217 -0
+spring 0 2 0.06 19.1
+cord 2 3 0.144
+spring 3 5 0.051 25.9
+cord 5 6 0.101
+spring 6 1 0.059 16.4
+cord 4 3 0.867
+cord 2 1 1.405
+cord 7 6 1.39
+cord 5 1 0.804
+cord 8 6 1.365
+
+puzzle Night 4
+cuts 2
+hook 0 0
+lamp 0 -1.861 0 ring 0.108 -1.672 0.014
+knot 0 -0.953 0
+knot 0 -0.454 0
+knot 0 -0.558 0
+hook 0.195 0.026
+knot 0 -1.4 0
+knot 0 -1.521 0
+hook -0.552 -0.011
+spring 0 3 0.116 32
+cord 3 4 0.103
+spring 4 2 0.062 31.2
+spring 2 6 0.083 27.5
+cord 6 7 0.121
+spring 7 1 0.054 26.4
+cord 5 4 0.612
+cord 3 2 0.591
+cord 2 7 0.568
+spring 6 1 0.365 24
+cord 8 2 1.176
+
+puzzle Night 5
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.239 0 ring -0.505 -1.12 0.051
+hook 0.42 0
+lamp 0.453 -1.084 -0.021 ring 0.407 -0.976 -0.033
+knot -0.42 -0.519 0
+knot -0.42 -0.651 0
+hook -0.64 0.104
+knot 0.445 -0.527 -0.016
+knot 0.453 -0.679 -0.021
+hook 0.579 -0.102
+spring 0 4 0.106 24.7
+cord 4 5 0.131
+spring 5 1 0.091 19.7
+spring 2 7 0.075 17.9
+cord 7 8 0.152
+spring 8 3 0.095 29.8
+cord 6 5 0.782
+cord 4 1 0.8
+spring 9 8 0.581 18.8
+cord 7 3 0.557
+cord 4 7 0.941
+cord 4 8 0.911
+
+puzzle Night 6
+cuts 3
+hook -0.42 0
+lamp -0.354 -1.874 0.002 ring -0.173 -1.777 0.081
+hook 0.42 0
+lamp 0.314 -1.298 0 ring 0.171 -1.208 0.001
+knot -0.371 -0.372 0
+knot -0.356 -0.488 0.001
+knot -0.354 -1.099 0.001
+knot -0.354 -1.23 0.002
+hook -0.781 -0.105
+hook -0.119 0.104
+knot 0.337 -0.578 0
+knot 0.314 -0.732 0
+hook 0.14 0.034
+spring 0 4 0.055 34.5
+cord 4 5 0.117
+spring 5 6 0.118 20.4
+cord 6 7 0.13
+spring 7 1 0.073 17.2
+spring 2 10 0.107 20.5
+cord 10 11 0.155
+spring 11 3 0.071 19.8
+cord 8 5 0.681
+cord 9 7 1.256
+cord 4 1 1.582
+cord 6 1 0.795
+cord 12 11 0.849
+cord 10 3 0.761
+spring 5 11 0.649 23.5
+
+puzzle Night 7
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.242 0 ring -0.733 -1.103 0.003
+hook 0 0
+lamp 0 -1.283 0 ring 0.144 -1.091 0.027
+hook 0.62 0
+lamp 0.62 -1.266 -0 ring 0.764 -1.188 0.047
+knot -0.62 -0.443 0
+knot -0.62 -0.542 0
+hook -0.809 0.005
+knot 0 -0.571 0
+knot 0 -0.665 0
+hook 0.387 0.076
+knot 0.62 -0.637 -0
+knot 0.62 -0.801 -0
+hook 0.926 0.097
+spring 0 6 0.103 30
+cord 6 7 0.098
+spring 7 1 0.104 16.4
+spring 2 9 0.055 19.8
+cord 9 10 0.093
+spring 10 3 0.062 17.1
+spring 4 12 0.07 18
+cord 12 13 0.164
+spring 13 5 0.1 23.7
+cord 8 7 0.645
+cord 6 1 0.866
+cord 11 10 0.848
+cord 9 3 0.712
+cord 14 13 0.901
+spring 12 5 0.574 20.8
+cord 6 9 0.733
+cord 10 12 0.644
+
+puzzle Night 8
+cuts 1
+hook 0 0
+lamp -0 -2.048 0 ring -0.19 -1.848 0.025
+knot -0 -0.569 0
+knot -0 -0.69 0
+hook -0.232 0.013
+knot -0 -1.326 0
+knot -0 -1.417 0
+hook -0.4 0.053
+hook 0.241 0.032
+spring 0 2 0.105 22.9
+cord 2 3 0.121
+spring 3 5 0.064 17.9
+cord 5 6 0.091
+spring 6 1 0.107 18.7
+cord 4 3 0.767
+cord 2 1 1.504
+cord 7 6 1.509
+cord 5 1 0.78
+cord 8 1 2.108
+
+puzzle Night 9
+cuts 1
+hook 0 0
+lamp -0 -1.861 -0 ring -0 -1.646 -0
+knot -0 -0.51 -0
+knot -0 -0.335 -0
+knot -0 -1.118 -0
+knot -0 -1.269 -0
+hook 0.814 -0.053
+spring 0 3 0.052 37.5
+cord 3 2 0.175
+spring 2 4 0.067 18.9
+cord 4 5 0.151
+spring 5 1 0.075 19
+cord 2 5 0.795
+cord 4 1 0.806
+cord 6 4 1.456
+
+puzzle Night 10
+cuts 1
+hook 0 0
+lamp 0 -2.062 0 ring -0.062 -1.866 -0.001
+knot 0 -0.695 0
+knot 0 -0.779 0
+hook 0.327 -0.072
+knot 0 -1.417 0
+knot 0 -1.535 0
+hook -0.324 -0.006
+hook -0.136 -0.003
+spring 0 2 0.119 18.4
+cord 2 3 0.084
+spring 3 5 0.093 18.7
+cord 5 6 0.117
+spring 6 1 0.053 20.7
+cord 4 3 0.92
+cord 2 1 1.427
+cord 7 6 1.656
+cord 5 1 0.692
+cord 8 5 1.489
+
+puzzle Night 11
+cuts 2
+hook 0 0
+lamp 0.124 -1.732 -0.017 ring 0.169 -1.546 -0.023
+knot 0.124 -0.82 -0.017
+knot 0.085 -0.315 -0.011
+knot 0.126 -0.451 -0.017
+hook 0.356 -0.048
+knot 0.124 -1.263 -0.017
+knot 0.124 -1.355 -0.017
+spring 0 3 0.11 33.7
+cord 3 4 0.141
+spring 4 2 0.071 32.3
+spring 2 6 0.11 28.6
+cord 6 7 0.092
+spring 7 1 0.093 34.5
+spring 5 4 0.272 17.9
+cord 3 2 0.506
+cord 2 7 0.535
+cord 6 1 0.494
+
+puzzle Night 12
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.364 -0 ring -0.505 -1.129 0.044
+hook 0.42 0
+lamp 0.42 -1.134 0 ring 0.306 -1.022 0.04
+knot -0.42 -0.54 -0
+knot -0.42 -0.728 -0
+hook -0.596 0.092
+knot 0.42 -0.446 0
+knot 0.42 -0.584 0
+hook 0.183 0.083
+spring 0 4 0.059 21.2
+cord 4 5 0.187
+spring 5 1 0.084 17
+spring 2 7 0.097 29.3
+cord 7 8 0.138
+spring 8 3 0.097 21.7
+cord 6 5 0.772
+cord 4 1 0.823
+cord 9 8 0.715
+cord 7 3 0.749
+cord 5 8 0.865
+cord 4 8 0.89
+
+puzzle Night 13
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.982 -0 ring -0.288 -1.877 -0.005
+hook 0.42 0
+lamp 0.42 -1.311 -0 ring 0.43 -1.108 -0.039
+knot -0.42 -0.495 -0
+knot -0.42 -0.594 -0
+knot -0.42 -1.15 -0
+knot -0.42 -1.346 -0
+hook -0.239 -0.005
+hook -0.696 -0.029
+knot 0.42 -0.504 -0
+knot 0.42 -0.649 -0
+hook 0.691 -0.095
+spring 0 4 0.066 24.7
+cord 4 5 0.099
+spring 5 6 0.097 22.2
+cord 6 7 0.195
+spring 7 1 0.106 18.5
+spring 2 10 0.065 23.2
+cord 10 11 0.145
+spring 11 3 0.11 17.8
+cord 8 5 0.669
+cord 9 7 1.374
+cord 4 1 1.579
+cord 6 1 0.866
+cord 12 11 0.762
+cord 10 3 0.829
+cord 4 11 0.874
+
+puzzle Night 14
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.269 0 ring -0.704 -1.087 -0.041
+hook 0 0
+lamp 0 -1.319 0 ring -0.092 -1.14 0.044
+hook 0.62 0
+lamp 0.62 -1.351 0 ring 0.491 -1.161 0.016
+knot -0.62 -0.62 0
+knot -0.62 -0.739 0
+hook -0.852 -0.114
+knot 0 -0.599 0
+knot 0 -0.767 0
+hook -0.23 0.11
+knot 0.62 -0.632 0
+knot 0.62 -0.771 0
+hook 0.241 0.048
+spring 0 6 0.068 18.5
+cord 6 7 0.118
+spring 7 1 0.089 22.2
+spring 2 9 0.117 21.2
+cord 9 10 0.168
+spring 10 3 0.059 20
+spring 4 12 0.087 18.7
+cord 12 13 0.138
+spring 13 5 0.11 20.4
+cord 8 7 0.852
+cord 6 1 0.668
+cord 11 10 0.897
+cord 9 3 0.736
+cord 14 13 0.913
+cord 12 5 0.719
+cord 7 10 0.635
+cord 9 13 0.685
+
+puzzle Night 15
+cuts 1
+hook 0 0
+lamp -0.006 -1.871 -0 ring -0.177 -1.675 -0.006
+knot -0.003 -0.643 -0
+knot -0.003 -0.726 -0
+hook -0.243 0.006
+knot -0.005 -1.242 -0
+knot -0.006 -1.374 -0
+hook -0.368 -0.013
+hook 0.253 -0.055
+spring 0 2 0.062 18
+cord 2 3 0.083
+spring 3 5 0.055 21.8
+cord 5 6 0.132
+spring 6 1 0.057 22.3
+cord 4 3 0.794
+cord 2 1 1.309
+cord 7 6 1.421
+cord 5 1 0.721
+cord 8 2 0.713
+
+puzzle Night 16
+cuts 1
+hook 0 0
+lamp 0 -1.802 0 ring 0 -1.674 0
+knot 0 -0.701 0
+knot 0 -0.497 0
+knot 0 -1.287 0
+knot 0 -1.425 0
+spring 0 3 0.086 25.8
+cord 3 2 0.203
+spring 2 4 0.055 19.2
+cord 4 5 0.138
+spring 5 1 0.085 33.6
+cord 2 5 0.765
+cord 4 1 0.613
+
+puzzle Night 17
+cuts 1
+hook 0 0
+lamp -0.027 -1.93 -0.007 ring -0.209 -1.777 -0.019
+knot -0.021 -0.494 -0.005
+knot -0.027 -0.635 -0.007
+hook -0.296 -0.073
+knot -0.027 -1.29 -0.007
+knot -0.027 -1.404 -0.007
+hook -0.428 -0.039
+hook 0.472 -0.082
+spring 0 2 0.072 22.8
+cord 2 3 0.14
+spring 3 5 0.065 17.3
+cord 5 6 0.114
+spring 6 1 0.103 23.2
+spring 4 3 0.644 21.6
+cord 2 1 1.472
+cord 7 6 1.485
+cord 5 1 0.698
+cord 8 3 0.915
+
+puzzle Night 18
+cuts 2
+hook 0 0
+lamp -0.017 -1.488 0.008 ring -0.101 -1.321 0.048
+knot -0.017 -0.745 0.008
+knot -0.011 -0.251 0.005
+knot -0.018 -0.392 0.009
+hook -0.236 0.113
+knot -0.017 -1.085 0.008
+knot -0.017 -1.169 0.008
+hook -0.453 0.081
+spring 0 3 0.062 53.1
+cord 3 4 0.141
+spring 4 2 0.101 37.7
+spring 2 6 0.101 42.5
+cord 6 7 0.083
+spring 7 1 0.061 36.2
+cord 5 4 0.461
+cord 3 2 0.494
+cord 2 7 0.496
+cord 6 1 0.402
+cord 8 4 0.704
+
+puzzle Night 19
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.252 -0 ring -0.424 -1.078 -0.037
+hook 0.42 0
+lamp 0.42 -1.368 -0 ring 0.417 -1.145 -0.004
+knot -0.42 -0.576 -0
+knot -0.42 -0.717 -0
+hook -0.58 -0.089
+knot 0.42 -0.632 -0
+knot 0.42 -0.78 -0
+hook 0.663 -0.004
+hook 0.285 -0.088
+spring 0 4 0.058 19.7
+cord 4 5 0.141
+spring 5 1 0.095 22.3
+spring 2 7 0.066 18
+cord 7 8 0.147
+spring 8 3 0.083 19.4
+cord 6 5 0.803
+cord 4 1 0.701
+cord 9 8 0.835
+cord 7 3 0.807
+cord 4 8 0.895
+cord 5 8 0.867
+cord 10 4 0.95
+
+puzzle Night 20
+cuts 3
+hook -0.42 0
+lamp -0.428 -1.97 0.002 ring -0.106 -1.859 0.006
+hook 0.42 0
+lamp 0.42 -1.491 0 ring 0.299 -1.382 0.067
+knot -0.423 -0.524 0.001
+knot -0.424 -0.635 0.001
+knot -0.427 -1.235 0.002
+knot -0.428 -1.357 0.002
+hook -0.568 -0.072
+hook -0.854 0.106
+knot 0.42 -0.683 0
+knot 0.42 -0.814 0
+hook 0.271 0.112
+spring 0 4 0.119 25.7
+cord 4 5 0.11
+spring 5 6 0.051 18.2
+cord 6 7 0.121
+spring 7 1 0.1 19.1
+spring 2 10 0.061 16.4
+cord 10 11 0.131
+spring 11 3 0.079 16.4
+cord 8 5 0.733
+cord 9 7 1.426
+cord 4 1 1.49
+cord 6 1 0.769
+cord 12 11 0.918
+cord 10 3 0.88
+cord 7 10 1.148
+
+puzzle Night 21
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.273 0 ring -0.503 -1.165 -0.007
+hook 0 0
+lamp 0 -1.192 -0 ring 0.131 -1.073 -0.025
+hook 0.62 0
+lamp 0.62 -1.301 -0 ring 0.743 -1.225 -0.035
+knot -0.62 -0.614 0
+knot -0.62 -0.774 0
+hook -0.275 -0.022
+knot 0 -0.546 -0
+knot 0 -0.722 -0
+hook 0.367 -0.116
+knot 0.62 -0.559 -0
+knot 0.62 -0.751 -0
+hook 0.872 -0.063
+spring 0 6 0.079 19.1
+cord 6 7 0.159
+spring 7 1 0.119 25.8
+spring 2 9 0.068 21.3
+cord 9 10 0.175
+spring 10 3 0.097 26.3
+spring 4 12 0.1 22.2
+cord 12 13 0.191
+spring 13 5 0.075 17.1
+cord 8 7 0.94
+cord 6 1 0.736
+cord 11 10 0.902
+cord 9 3 0.662
+cord 14 13 0.84
+spring 12 5 0.647 17.8
+cord 7 10 0.669
+cord 10 12 0.697
+
+puzzle Night 22
+cuts 1
+hook 0 0
+lamp -0.028 -1.851 0.008 ring 0.175 -1.762 0.051
+knot -0.023 -0.544 0.006
+knot -0.028 -0.662 0.008
+hook -0.202 0.055
+knot -0.028 -1.119 0.008
+knot -0.028 -1.222 0.008
+hook 0.385 0.111
+spring 0 2 0.06 18.8
+cord 2 3 0.117
+spring 3 5 0.053 25.3
+cord 5 6 0.103
+spring 6 1 0.076 17.7
+spring 4 3 0.62 23.3
+cord 2 1 1.397
+cord 7 6 1.452
+cord 5 1 0.79
+
+puzzle Night 23
+cuts 1
+hook 0 0
+lamp 0 -2.089 0 ring -0.009 -1.915 0.009
+knot 0 -1.279 0
+knot 0 -0.73 0
+knot 0 -0.87 0
+hook -0.315 0.099
+knot 0 -1.668 0
+hook 0.462 -0.08
+spring 0 3 0.108 17
+cord 3 4 0.139
+spring 4 2 0.073 29.4
+cord 2 6 0.388
+spring 6 1 0.051 26.5
+cord 5 4 0.989
+cord 3 2 0.548
+cord 7 4 1.055
+
+puzzle Night 24
+cuts 1
+hook 0 0
+lamp -0 -1.913 0 ring 0.028 -1.823 -0.019
+knot -0 -0.62 0
+knot -0 -0.741 0
+hook 0.426 -0.101
+knot -0 -1.309 0
+knot -0 -1.457 0
+hook 0.207 -0.066
+hook -0.21 0.011
+spring 0 2 0.088 19.9
+cord 2 3 0.121
+spring 3 5 0.059 17.8
+cord 5 6 0.148
+spring 6 1 0.064 22.1
+cord 4 3 0.886
+spring 2 1 1.243 22.9
+cord 7 6 1.553
+cord 5 1 0.698
+cord 8 5 1.414
+
+puzzle Night 25
+cuts 2
+hook 0 0
+lamp -0 -1.932 -0 ring -0.11 -1.799 -0.022
+knot -0 -1.203 -0
+knot -0 -0.365 -0
+knot -0 -0.51 -0
+hook -0.202 -0.041
+knot -0 -0.804 -0
+knot -0 -0.949 -0
+hook -0.406 0.117
+knot -0 -1.487 -0
+knot -0 -1.571 -0
+spring 0 3 0.086 40.1
+cord 3 4 0.145
+spring 4 6 0.111 59.3
+cord 6 7 0.145
+spring 7 2 0.077 54.8
+spring 2 9 0.096 54.2
+cord 9 10 0.084
+spring 10 1 0.098 37.4
+cord 5 4 0.609
+cord 3 2 0.932
+cord 8 7 1.126
+spring 6 2 0.353 16.4
+cord 2 10 0.402
+cord 9 1 0.488
+
+puzzle Night 26
+cuts 2
+hook -0.42 0
+lamp -0.406 -1.353 0.002 ring -0.437 -1.166 0.047
+hook 0.42 0
+lamp 0.404 -1.333 0.001 ring 0.38 -1.089 0.026
+knot -0.41 -0.52 0.002
+knot -0.406 -0.709 0.002
+hook -0.652 0.078
+knot 0.408 -0.558 0.001
+knot 0.404 -0.713 0.001
+hook 0.575 0.04
+spring 0 4 0.078 22.4
+cord 4 5 0.189
+spring 5 1 0.077 17.3
+spring 2 7 0.058 19.8
+cord 7 8 0.154
+spring 8 3 0.081 18.2
+cord 6 5 0.754
+cord 4 1 0.925
+cord 9 8 0.734
+cord 7 3 0.805
+cord 5 8 0.81
+cord 4 7 0.907
+
+puzzle Night 27
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.087 -0 ring -0.554 -0.989 0.06
+hook 0.42 0
+lamp 0.42 -1.344 0 ring 0.256 -1.256 0.002
+knot -0.42 -0.387 -0
+knot -0.42 -0.57 -0
+hook -0.71 0.112
+knot 0.42 -0.566 0
+knot 0.42 -0.76 0
+hook 0.695 0.029
+spring 0 4 0.107 36.4
+cord 4 5 0.182
+spring 5 1 0.056 21.3
+spring 2 7 0.067 20.4
+cord 7 8 0.193
+spring 8 3 0.116 20.2
+cord 6 5 0.686
+cord 4 1 0.727
+cord 9 8 0.864
+cord 7 3 0.777
+cord 4 8 0.978
+cord 5 8 0.958
+
+puzzle Night 28
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.125 -0 ring -0.689 -0.993 -0.039
+hook 0 0
+lamp -0 -1.264 -0 ring 0.008 -1.066 -0.012
+hook 0.62 0
+lamp 0.62 -1.078 0 ring 0.688 -1.003 -0.034
+knot -0.62 -0.537 -0
+knot -0.62 -0.637 -0
+hook -0.924 -0.117
+knot -0 -0.623 -0
+knot -0 -0.809 -0
+hook -0.323 -0.031
+knot 0.62 -0.453 0
+knot 0.62 -0.651 0
+hook 0.95 -0.091
+spring 0 6 0.066 21.6
+cord 6 7 0.1
+spring 7 1 0.063 23.1
+spring 2 9 0.074 18.6
+cord 9 10 0.186
+spring 10 3 0.08 26.1
+spring 4 12 0.077 27.1
+cord 12 13 0.197
+spring 13 5 0.096 29.6
+cord 8 7 0.815
+cord 6 1 0.621
+cord 11 10 0.887
+cord 9 3 0.684
+cord 14 13 0.814
+cord 12 5 0.649
+cord 7 10 0.73
+cord 10 12 0.734
+
+puzzle Night 29
+cuts 1
+hook 0 0
+lamp 0 -1.816 -0 ring -0.147 -1.681 0.011
+knot 0 -0.495 -0
+knot 0 -0.571 -0
+hook 0.208 -0.075
+knot 0 -1.229 -0
+knot 0 -1.333 -0
+hook -0.326 0.024
+spring 0 2 0.089 26.1
+cord 2 3 0.076
+spring 3 5 0.117 18.8
+cord 5 6 0.104
+spring 6 1 0.056 23
+cord 4 3 0.693
+cord 2 1 1.37
+cord 7 6 1.448
+cord 5 1 0.657
+cord 0 3 0.658
+
+puzzle Night 30
+cuts 1
+hook 0 0
+lamp 0 -1.911 0 ring 0 -1.746 0
+knot 0 -0.61 0
+knot 0 -0.457 0
+knot 0 -1.091 0
+knot 0 -1.283 0
+hook -0.435 0.102
+spring 0 3 0.081 28.2
+cord 3 2 0.153
+spring 2 4 0.103 27
+cord 4 5 0.191
+spring 5 1 0.115 19.1
+cord 2 5 0.755
+cord 4 1 0.85
+cord 6 1 1.995
+
+puzzle Night 31
+cuts 1
+hook 0 0
+lamp 0.015 -1.984 0.002 ring -0.07 -1.836 -0.025
+knot 0.015 -0.567 0.002
+knot 0.015 -0.683 0.002
+hook 0.411 0.094
+knot 0.015 -1.291 0.002
+knot 0.015 -1.412 0.002
+hook -0.157 -0.057
+hook 0.14 0.018
+spring 0 2 0.083 19.6
+cord 2 3 0.115
+spring 3 5 0.102 20.2
+cord 5 6 0.12
+spring 6 1 0.09 20.4
+cord 4 3 0.867
+cord 2 1 1.448
+cord 7 6 1.541
+cord 5 1 0.72
+spring 8 2 0.524 19.7
+
+puzzle Night 32
+cuts 2
+hook 0 0
+lamp -0 -1.771 0 ring 0.063 -1.531 -0.036
+knot -0 -0.843 0
+knot -0 -0.453 0
+knot -0 -0.542 0
+hook 0.194 -0.111
+knot -0 -1.233 0
+knot -0 -1.34 0
+hook -0.442 0.007
+spring 0 3 0.088 29.6
+cord 3 4 0.088
+spring 4 2 0.055 42.1
+spring 2 6 0.09 34.1
+cord 6 7 0.107
+spring 7 1 0.09 28.7
+cord 5 4 0.623
+cord 3 2 0.41
+cord 2 7 0.51
+cord 6 1 0.562
+cord 8 1 1.879
+
+puzzle Night 33
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.192 -0 ring -0.464 -1.111 -0.015
+hook 0.42 0
+lamp 0.42 -1.352 -0 ring 0.385 -1.112 -0.027
+knot -0.42 -0.436 -0
+knot -0.42 -0.614 -0
+hook -0.715 -0.027
+knot 0.42 -0.64 -0
+knot 0.42 -0.796 -0
+hook 0.729 -0.075
+spring 0 4 0.096 30
+cord 4 5 0.177
+spring 5 1 0.107 20.8
+spring 2 7 0.074 18
+cord 7 8 0.156
+spring 8 3 0.062 19.4
+cord 6 5 0.769
+cord 4 1 0.841
+cord 9 8 0.881
+cord 7 3 0.712
+cord 5 7 0.916
+cord 4 8 0.944
+
+puzzle Night 34
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.888 0 ring -0.467 -1.805 0.02
+hook 0.42 0
+lamp 0.42 -1.174 0 ring 0.314 -1.066 -0.027
+knot -0.42 -0.619 0
+knot -0.42 -0.74 0
+knot -0.42 -1.314 0
+knot -0.42 -1.48 0
+hook -0.218 0.002
+hook -0.788 0.044
+knot 0.42 -0.603 0
+knot 0.42 -0.715 0
+hook 0.112 -0.077
+spring 0 4 0.111 20.9
+cord 4 5 0.12
+spring 5 6 0.064 19.6
+cord 6 7 0.165
+spring 7 1 0.06 27.5
+spring 2 10 0.064 18.9
+cord 10 11 0.112
+spring 11 3 0.074 25.5
+cord 8 5 0.797
+cord 9 7 1.614
+cord 4 1 1.27
+cord 6 1 0.667
+cord 12 11 0.88
+cord 10 3 0.651
+cord 5 3 0.989
+
+puzzle Night 35
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.235 -0 ring -0.628 -1.039 -0.019
+hook 0 0
+lamp -0 -1.337 0 ring -0.002 -1.149 0.039
+hook 0.62 0
+lamp 0.62 -1.488 0 ring 0.707 -1.228 0.04
+knot -0.62 -0.47 -0
+knot -0.62 -0.632 -0
+hook -0.95 -0.075
+knot -0 -0.5 0
+knot -0 -0.688 0
+hook 0.368 0.119
+knot 0.62 -0.678 0
+knot 0.62 -0.809 0
+hook 0.818 0.092
+spring 0 6 0.075 25.9
+cord 6 7 0.162
+spring 7 1 0.109 18.8
+spring 2 9 0.109 26.1
+cord 9 10 0.188
+spring 10 3 0.098 17.8
+spring 4 12 0.054 16.4
+cord 12 13 0.131
+spring 13 5 0.117 17.4
+cord 8 7 0.746
+cord 6 1 0.765
+cord 11 10 0.844
+cord 9 3 0.859
+cord 14 13 0.871
+cord 12 5 0.825
+cord 7 10 0.638
+cord 9 12 0.685
+
+puzzle Night 36
+cuts 1
+hook 0 0
+lamp -0.05 -1.92 -0.012 ring 0.064 -1.829 -0.028
+knot -0.041 -0.606 -0.01
+knot -0.05 -0.734 -0.012
+hook -0.31 -0.074
+knot -0.05 -1.226 -0.012
+knot -0.05 -1.33 -0.012
+hook 0.157 -0.068
+hook -0.49 -0.094
+spring 0 2 0.083 17
+cord 2 3 0.129
+spring 3 5 0.092 25.5
+cord 5 6 0.104
+spring 6 1 0.116 20.7
+spring 4 3 0.683 18.3
+cord 2 1 1.374
+cord 7 6 1.528
+cord 5 1 0.71
+cord 8 1 2.12
+
+puzzle Night 37
+cuts 1
+hook 0 0
+lamp 0 -1.832 0 ring 0.094 -1.673 0.005
+knot 0 -1.255 0
+knot 0 -0.689 0
+knot 0 -0.793 0
+hook 0.226 0.012
+knot 0 -1.477 0
+hook 0.835 -0.07
+spring 0 3 0.096 17.9
+cord 3 4 0.104
+spring 4 2 0.093 27.7
+cord 2 6 0.222
+spring 6 1 0.052 32.3
+cord 5 4 0.858
+cord 3 2 0.654
+cord 7 6 1.762
+
+puzzle Night 38
+cuts 1
+hook 0 0
+lamp 0.025 -1.928 -0.004 ring -0.103 -1.801 -0.04
+knot 0.022 -0.582 -0.003
+knot 0.025 -0.659 -0.004
+hook 0.298 -0.044
+knot 0.025 -1.23 -0.004
+knot 0.025 -1.354 -0.004
+hook -0.221 -0.085
+hook -0.895 0.088
+spring 0 2 0.072 19
+cord 2 3 0.076
+spring 3 5 0.103 21.8
+cord 5 6 0.124
+spring 6 1 0.085 20.1
+spring 4 3 0.675 24.9
+cord 2 1 1.429
+cord 7 6 1.498
+cord 5 1 0.788
+cord 8 6 1.696
+
+puzzle Night 39
+cuts 2
+hook 0 0
+lamp 0 -1.852 -0 ring -0.068 -1.614 -0.028
+knot 0 -0.995 -0
+knot 0 -0.445 -0
+knot 0 -0.551 -0
+hook -0.148 -0.06
+knot 0 -1.373 -0
+knot 0 -1.452 -0
+hook 0.47 -0.077
+spring 0 3 0.064 28.3
+cord 3 4 0.106
+spring 4 2 0.067 27.6
+spring 2 6 0.075 33.6
+cord 6 7 0.079
+spring 7 1 0.054 28.4
+cord 5 4 0.597
+cord 3 2 0.563
+cord 2 7 0.543
+cord 6 1 0.565
+cord 8 2 1.157
+
+puzzle Night 40
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.206 -0 ring -0.638 -1.082 -0.056
+hook 0.42 0
+lamp 0.42 -1.421 0 ring 0.283 -1.256 0.021
+knot -0.42 -0.349 -0
+knot -0.42 -0.534 -0
+hook -0.832 -0.106
+knot 0.42 -0.667 0
+knot 0.42 -0.799 0
+hook 0.098 0.051
+hook -0.217 0.002
+spring 0 4 0.099 40.9
+cord 4 5 0.184
+spring 5 1 0.089 16.8
+spring 2 7 0.08 17.4
+cord 7 8 0.132
+spring 8 3 0.087 18.3
+cord 6 5 0.699
+cord 4 1 0.885
+cord 9 8 0.956
+cord 7 3 0.841
+cord 4 8 1.01
+cord 4 7 0.996
+cord 10 4 0.425
+
+puzzle Night 41
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.854 0 ring -0.324 -1.657 -0.019
+hook 0.42 0
+lamp 0.418 -1.413 -0 ring 0.213 -1.222 -0.029
+knot -0.42 -0.616 0
+knot -0.42 -0.784 0
+knot -0.42 -1.284 0
+knot -0.42 -1.391 0
+hook -0.162 -0.112
+hook -0.609 -0.068
+knot 0.419 -0.6 -0
+knot 0.418 -0.708 -0
+hook 0.096 -0.052
+spring 0 4 0.116 21.2
+cord 4 5 0.167
+spring 5 6 0.064 23.4
+cord 6 7 0.107
+spring 7 1 0.091 26.4
+spring 2 10 0.08 19.5
+cord 10 11 0.107
+spring 11 3 0.105 16.4
+cord 8 5 0.879
+cord 9 7 1.449
+cord 4 1 1.259
+cord 6 1 0.669
+cord 12 11 0.779
+cord 10 3 0.841
+cord 5 10 0.958
+
+puzzle Night 42
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.1 -0 ring -0.499 -0.984 -0.014
+hook 0 0
+lamp 0.009 -1.122 0 ring 0.118 -0.96 -0
+hook 0.62 0
+lamp 0.62 -1.287 -0 ring 0.677 -1.132 -0.012
+knot -0.62 -0.506 -0
+knot -0.62 -0.694 -0
+hook -0.292 -0.037
+knot 0.006 -0.358 0
+knot 0.009 -0.49 0
+hook 0.157 0
+knot 0.62 -0.671 -0
+knot 0.62 -0.816 -0
+hook 0.95 -0.054
+spring 0 6 0.109 25.7
+cord 6 7 0.187
+spring 7 1 0.06 28.3
+spring 2 9 0.099 37.2
+cord 9 10 0.132
+spring 10 3 0.065 17.3
+spring 4 12 0.052 16.5
+cord 12 13 0.144
+spring 13 5 0.1 25.2
+cord 8 7 0.818
+cord 6 1 0.629
+cord 11 10 0.512
+cord 9 3 0.777
+cord 14 13 0.971
+cord 12 5 0.616
+cord 7 10 0.698
+cord 10 13 0.707
+
+puzzle Night 43
+cuts 1
+hook 0 0
+lamp -0.033 -1.903 -0.001 ring 0.138 -1.802 0.032
+knot -0.029 -0.539 -0
+knot -0.033 -0.625 -0.001
+hook -0.186 -0.003
+knot -0.033 -1.255 -0.001
+knot -0.033 -1.344 -0.001
+hook 0.336 0.078
+hook 0.832 -0.017
+spring 0 2 0.101 19.9
+cord 2 3 0.085
+spring 3 5 0.083 18.6
+cord 5 6 0.088
+spring 6 1 0.099 21.3
+spring 4 3 0.515 15.2
+cord 2 1 1.394
+cord 7 6 1.53
+cord 5 1 0.714
+cord 8 2 1.125
+
+puzzle Night 44
+cuts 1
+hook 0 0
+lamp 0.007 -1.954 0.001 ring -0.137 -1.78 -0.04
+knot 0.004 -1.264 0.001
+knot 0.002 -0.607 0
+knot 0.002 -0.713 0
+hook -0.294 -0.086
+knot 0.005 -1.544 0.001
+hook 0.401 0.046
+spring 0 3 0.088 20.1
+cord 3 4 0.106
+spring 4 2 0.058 20.3
+cord 2 6 0.279
+spring 6 1 0.065 27.9
+cord 5 4 0.803
+cord 3 2 0.719
+cord 7 1 1.994
+
+puzzle Night 45
+cuts 1
+hook 0 0
+lamp -0.004 -1.872 0.003 ring 0.191 -1.747 0.017
+knot -0.005 -0.624 0.002
+knot -0.005 -0.714 0.003
+hook -0.245 0.089
+knot -0.004 -1.247 0.003
+knot -0.004 -1.327 0.003
+hook 0.342 0.03
+hook 0.197 0.047
+spring 0 2 0.081 18.7
+cord 2 3 0.089
+spring 3 5 0.11 23.9
+cord 5 6 0.08
+spring 6 1 0.086 18.3
+cord 4 3 0.758
+cord 2 1 1.418
+cord 7 6 1.372
+spring 5 1 0.566 24.2
+cord 8 6 1.434
+
+puzzle Night 46
+cuts 2
+hook 0 0
+lamp -0 -1.858 0 ring 0.079 -1.731 0.017
+knot -0 -0.901 0
+knot -0 -0.47 0
+knot -0 -0.55 0
+hook 0.267 0.058
+knot -0 -1.379 0
+knot -0 -1.525 0
+hook -0.425 0.028
+spring 0 3 0.08 27.7
+cord 3 4 0.079
+spring 4 2 0.067 36.6
+spring 2 6 0.111 27.8
+cord 6 7 0.146
+spring 7 1 0.067 30.7
+cord 5 4 0.703
+cord 3 2 0.48
+cord 2 7 0.654
+spring 6 1 0.392 18.7
+cord 8 7 1.636
+
+puzzle Night 47
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.078 0 ring -0.466 -0.971 -0.003
+hook 0.42 0
+lamp 0.42 -1.144 0 ring 0.422 -0.982 0.015
+knot -0.42 -0.398 0
+knot -0.42 -0.593 0
+hook -0.744 -0.013
+knot 0.42 -0.473 0
+knot 0.42 -0.671 0
+hook 0.564 0.029
+hook 0.218 0.089
+spring 0 4 0.07 31.2
+cord 4 5 0.195
+spring 5 1 0.092 24.9
+spring 2 7 0.118 28.7
+cord 7 8 0.197
+spring 8 3 0.066 24.1
+cord 6 5 0.761
+cord 4 1 0.712
+cord 9 8 0.687
+cord 7 3 0.719
+cord 4 7 0.866
+cord 5 8 0.907
+cord 10 8 0.767
+
+puzzle Night 48
+cuts 3
+hook -0.42 0
+lamp -0.408 -1.523 -0 ring -0.584 -1.363 0.016
+hook 0.42 0
+lamp 0.415 -1.936 0 ring 0.067 -1.879 0.008
+knot -0.415 -0.693 -0
+knot -0.413 -0.863 -0
+hook -0.804 0.038
+knot 0.416 -0.509 0
+knot 0.415 -0.687 0
+knot 0.415 -1.312 0
+knot 0.415 -1.407 0
+hook 0.15 0.1
+hook 0.02 -0.044
+spring 0 4 0.115 17.5
+cord 4 5 0.17
+spring 5 1 0.11 17.7
+spring 2 7 0.08 24.9
+cord 7 8 0.178
+spring 8 9 0.062 18.1
+cord 9 10 0.095
+spring 10 3 0.067 18.9
+cord 6 5 1.034
+cord 4 1 0.919
+cord 11 8 0.821
+cord 12 10 1.476
+cord 7 3 1.464
+spring 9 3 0.547 13.8
+cord 1 8 1.172
+
+puzzle Night 49
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.298 -0 ring -0.429 -1.134 -0.058
+hook 0 0
+lamp 0 -1.318 0 ring 0.09 -1.129 0.031
+hook 0.62 0
+lamp 0.62 -1.138 -0 ring 0.756 -0.98 -0.029
+knot -0.62 -0.459 -0
+knot -0.62 -0.653 -0
+hook -0.256 -0.11
+knot 0 -0.673 0
+knot 0 -0.81 0
+hook 0.21 0.073
+knot 0.62 -0.451 -0
+knot 0.62 -0.615 -0
+hook 0.95 -0.07
+spring 0 6 0.08 26.9
+cord 6 7 0.194
+spring 7 1 0.06 16.8
+spring 2 9 0.078 17.2
+cord 9 10 0.137
+spring 10 3 0.117 25.1
+spring 4 12 0.085 27.9
+cord 12 13 0.164
+spring 13 5 0.109 23.1
+cord 8 7 0.78
+cord 6 1 0.887
+cord 11 10 0.852
+cord 9 3 0.713
+cord 14 13 0.715
+cord 12 5 0.687
+cord 6 9 0.694
+cord 10 12 0.798
+
+puzzle Night 50
+cuts 1
+hook 0 0
+lamp 0.048 -1.79 -0.013 ring 0.141 -1.675 -0.039
+knot 0.022 -0.591 -0.006
+knot 0.027 -0.713 -0.007
+hook -0.241 0.054
+knot 0.043 -1.131 -0.012
+knot 0.048 -1.25 -0.013
+hook 0.307 -0.084
+hook -0.558 -0.028
+spring 0 2 0.119 19
+cord 2 3 0.121
+spring 3 5 0.09 26.2
+cord 5 6 0.119
+spring 6 1 0.051 20
+cord 4 3 0.892
+cord 2 1 1.255
+spring 7 6 1.208 23.4
+cord 5 1 0.659
+cord 8 3 1.036
+
+puzzle Night 51
+cuts 1
+hook 0 0
+lamp -0.006 -1.993 0.001 ring -0.107 -1.845 0.023
+knot -0.006 -1.211 0.001
+knot -0.005 -0.695 0.001
+knot -0.006 -0.833 0.001
+hook -0.408 0.086
+knot -0.006 -1.731 0.001
+hook 0.408 0.016
+spring 0 3 0.057 16.4
+cord 3 4 0.137
+spring 4 2 0.106 37.5
+cord 2 6 0.52
+spring 6 1 0.107 63.8
+cord 5 4 0.929
+cord 3 2 0.532
+cord 7 2 1.349
+
+puzzle Night 52
+cuts 1
+hook 0 0
+lamp 0.015 -1.925 0.003 ring 0.122 -1.825 0.025
+knot 0.015 -0.907 0.003
+knot 0.011 -0.429 0.002
+knot 0.015 -0.577 0.003
+hook 0.292 0.061
+knot 0.015 -1.397 0.003
+knot 0.015 -1.479 0.003
+hook -0.195 -0.106
+spring 0 3 0.075 28.9
+cord 3 4 0.148
+spring 4 2 0.075 40.8
+spring 2 6 0.12 27.5
+cord 6 7 0.081
+spring 7 1 0.1 28.4
+cord 5 4 0.643
+cord 3 2 0.52
+cord 8 7 1.588
+cord 6 1 0.54
+
+puzzle Night 53
+cuts 2
+hook 0 0
+lamp 0.044 -1.536 0.006 ring 0.069 -1.396 0.009
+knot 0.044 -0.715 0.006
+knot 0.035 -0.284 0.004
+knot 0.045 -0.359 0.006
+hook 0.152 0.019
+knot 0.044 -1.078 0.006
+knot 0.044 -1.191 0.006
+hook -0.617 -0.119
+spring 0 3 0.056 33.6
+cord 3 4 0.075
+spring 4 2 0.07 33.4
+spring 2 6 0.06 33.6
+cord 6 7 0.112
+spring 7 1 0.072 35.9
+spring 5 4 0.223 21.5
+cord 3 2 0.431
+cord 2 7 0.53
+cord 6 1 0.522
+cord 8 2 1.134
+
+puzzle Night 54
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.158 0 ring -0.363 -0.974 0.034
+hook 0.42 0
+lamp 0.366 -1.123 -0.011 ring 0.262 -1.073 -0.032
+knot -0.42 -0.604 0
+knot -0.42 -0.715 0
+hook -0.278 0.085
+knot 0.383 -0.417 -0.008
+knot 0.366 -0.604 -0.011
+hook 0.067 -0.072
+spring 0 4 0.087 19.8
+cord 4 5 0.111
+spring 5 1 0.086 27.5
+spring 2 7 0.088 26.3
+cord 7 8 0.188
+spring 8 3 0.076 22.1
+cord 6 5 0.75
+cord 4 1 0.58
+spring 9 8 0.593 20.8
+cord 7 3 0.779
+cord 4 7 0.946
+cord 5 8 0.924
+
+puzzle Night 55
+cuts 3
+hook -0.42 0
+lamp -0.415 -1.855 0 ring -0.441 -1.779 0.011
+hook 0.42 0
+lamp 0.418 -1.171 -0 ring 0.279 -1.028 0.038
+knot -0.418 -0.68 0
+knot -0.418 -0.851 0
+knot -0.417 -1.351 0
+knot -0.416 -1.526 0
+hook -0.697 0.113
+hook -0.269 -0.057
+knot 0.419 -0.455 -0
+knot 0.418 -0.649 -0
+hook 0.079 0.092
+spring 0 4 0.06 17
+cord 4 5 0.17
+spring 5 6 0.063 23.2
+cord 6 7 0.174
+spring 7 1 0.075 38.5
+spring 2 10 0.05 25.3
+cord 10 11 0.193
+spring 11 3 0.08 22.2
+cord 8 5 1
+cord 9 7 1.557
+cord 4 1 1.204
+cord 6 1 0.562
+cord 12 11 0.784
+cord 10 3 0.748
+cord 1 11 1.466
+
+puzzle Night 56
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.172 0 ring -0.682 -1.082 -0.009
+hook 0 0
+lamp -0 -1.236 -0 ring -0.058 -1.061 0.013
+hook 0.62 0
+lamp 0.62 -1.103 0 ring 0.66 -0.95 0.026
+knot -0.62 -0.692 0
+knot -0.62 -0.829 0
+hook -0.95 -0.04
+knot -0 -0.615 -0
+knot -0 -0.8 -0
+hook -0.191 0.028
+knot 0.62 -0.48 0
+knot 0.62 -0.584 0
+hook 0.821 0.06
+spring 0 6 0.116 17.7
+cord 6 7 0.137
+spring 7 1 0.106 41.5
+spring 2 9 0.12 20.6
+cord 9 10 0.185
+spring 10 3 0.06 26.1
+spring 4 12 0.053 23.9
+cord 12 13 0.104
+spring 13 5 0.11 24
+cord 8 7 0.954
+cord 6 1 0.529
+cord 11 10 0.85
+cord 9 3 0.641
+cord 14 13 0.658
+cord 12 5 0.678
+cord 6 9 0.657
+cord 9 13 0.707
+
+puzzle Night 57
+cuts 1
+hook 0 0
+lamp 0.01 -2.028 -0.002 ring -0.136 -1.929 0.029
+knot 0.008 -0.602 -0.002
+knot 0.01 -0.741 -0.002
+hook 0.237 -0.057
+knot 0.01 -1.426 -0.002
+knot 0.01 -1.531 -0.002
+hook -0.242 0.052
+hook -0.121 0.037
+spring 0 2 0.099 20.2
+cord 2 3 0.138
+spring 3 5 0.092 17.2
+cord 5 6 0.105
+spring 6 1 0.09 19.8
+cord 4 3 0.777
+cord 2 1 1.597
+cord 7 6 1.569
+spring 5 1 0.454 11.8
+cord 8 1 2.217
+
+puzzle Night 58
+cuts 1
+hook 0 0
+lamp 0.096 -1.974 -0.005 ring 0.214 -1.843 -0.011
+knot 0.083 -0.465 -0.002
+knot 0.105 -0.587 -0.003
+knot 0.098 -1.198 -0.005
+knot 0.095 -1.378 -0.005
+hook 0.407 -0.003
+hook -0.173 -0.079
+spring 0 2 0.112 20.6
+cord 2 3 0.123
+spring 3 4 0.081 18.2
+cord 4 5 0.18
+spring 5 1 0.096 18.7
+spring 6 3 0.515 21.1
+spring 7 5 1.376 19.4
+cord 2 1 1.586
+cord 4 1 0.776
+
+puzzle Night 59
+cuts 1
+hook 0 0
+lamp -0.007 -1.896 0.001 ring -0.222 -1.78 0.029
+knot -0.003 -0.531 0
+knot -0.003 -0.638 0
+hook 0.379 -0.111
+knot -0.007 -1.259 0.001
+knot -0.007 -1.362 0.001
+hook -0.378 0.049
+spring 0 2 0.081 23.1
+cord 2 3 0.106
+spring 3 5 0.063 17.9
+cord 5 6 0.103
+spring 6 1 0.065 18.4
+cord 4 3 0.785
+cord 2 1 1.515
+cord 7 6 1.413
+spring 5 1 0.548 13.5
+
+puzzle Night 60
+cuts 2
+hook 0 0
+lamp 0 -1.854 0 ring 0.064 -1.634 0.004
+knot 0 -0.937 0
+knot 0 -0.478 0
+knot 0 -0.559 0
+hook 0.211 0.014
+knot 0 -1.332 0
+knot 0 -1.481 0
+hook 0.807 -0.002
+spring 0 3 0.103 28.8
+cord 3 4 0.08
+spring 4 2 0.112 35.7
+spring 2 6 0.107 35.4
+cord 6 7 0.149
+spring 7 1 0.11 37.3
+cord 5 4 0.634
+cord 3 2 0.459
+cord 2 7 0.57
+cord 6 1 0.562
+cord 8 6 1.609
+
+puzzle Night 61
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.166 0 ring -0.517 -1.015 0.054
+hook 0.42 0
+lamp 0.42 -1.137 -0 ring 0.272 -1.034 -0.026
+knot -0.42 -0.417 0
+knot -0.42 -0.557 0
+hook -0.628 0.115
+knot 0.42 -0.38 -0
+knot 0.42 -0.569 -0
+hook 0.13 -0.051
+hook 0.258 -0.087
+hook 0.577 -0.009
+spring 0 4 0.074 29.8
+cord 4 5 0.14
+spring 5 1 0.089 18.9
+spring 2 7 0.052 31
+cord 7 8 0.188
+spring 8 3 0.076 19.9
+cord 6 5 0.691
+cord 4 1 0.762
+cord 9 8 0.716
+cord 7 3 0.829
+cord 5 8 0.93
+cord 4 7 0.918
+cord 10 7 0.48
+cord 11 7 0.487
+
+puzzle Night 62
+cuts 3
+hook -0.42 0
+lamp -0.405 -1.401 -0 ring -0.19 -1.29 -0.003
+hook 0.42 0
+lamp 0.42 -1.189 -0.002 ring 0.558 -1.097 -0.042
+knot -0.408 -0.664 -0
+knot -0.405 -0.802 -0
+hook 0.029 0.006
+knot 0.417 -0.576 -0.002
+knot 0.42 -0.77 -0.002
+hook 0.795 -0.087
+spring 0 4 0.116 18.5
+cord 4 5 0.137
+spring 5 1 0.055 18
+spring 2 7 0.098 20.9
+cord 7 8 0.194
+spring 8 3 0.085 29.4
+cord 6 5 1.002
+cord 4 1 0.749
+cord 9 8 0.861
+cord 7 3 0.681
+cord 5 7 0.853
+cord 5 3 0.975
+
+puzzle Night 63
+cuts 3
+hook -0.62 0
+lamp -0.616 -1.189 0 ring -0.747 -1.11 0.05
+hook 0 0
+lamp -0.006 -1.452 0 ring -0.176 -1.273 0.004
+hook 0.62 0
+lamp 0.62 -1.146 0 ring 0.602 -1.008 -0.009
+knot -0.616 -0.509 0
+knot -0.616 -0.657 0
+hook -0.915 0.094
+knot -0.005 -0.699 0
+knot -0.006 -0.84 0
+hook -0.371 0.017
+knot 0.62 -0.66 0
+knot 0.62 -0.775 0
+hook 0.921 -0.036
+spring 0 6 0.104 25.3
+cord 6 7 0.148
+spring 7 1 0.083 21.9
+spring 2 9 0.088 16.6
+cord 9 10 0.14
+spring 10 3 0.091 18.8
+spring 4 12 0.09 17.9
+cord 12 13 0.114
+spring 13 5 0.113 37.9
+cord 8 7 0.781
+cord 6 1 0.746
+cord 11 10 1.004
+cord 9 3 0.776
+cord 14 13 0.869
+cord 12 5 0.549
+cord 6 10 0.694
+cord 9 13 0.667
+
+puzzle Night 64
+cuts 1
+hook 0 0
+lamp -0.022 -1.797 0.01 ring -0.086 -1.621 -0.016
+knot -0.022 -0.831 0.01
+knot -0.016 -0.345 0.007
+knot -0.022 -0.485 0.01
+hook -0.209 0.094
+knot -0.022 -1.259 0.01
+knot -0.022 -1.367 0.01
+hook -0.342 -0.101
+spring 0 3 0.061 34.1
+cord 3 4 0.14
+spring 4 2 0.086 38.3
+spring 2 6 0.069 28.4
+cord 6 7 0.108
+spring 7 1 0.079 25.9
+spring 5 4 0.393 9.2
+cord 3 2 0.487
+cord 8 7 1.485
+cord 6 1 0.539
+
+puzzle Night 65
+cuts 1
+hook 0 0
+lamp 0 -1.993 0 ring -0.106 -1.827 -0.053
+knot 0 -1.193 0
+knot 0 -0.442 0
+knot 0 -0.543 0
+hook -0.232 -0.117
+knot 0 -1.675 0
+hook 0.665 -0.074
+hook 0.269 -0.04
+spring 0 3 0.088 29.9
+cord 3 4 0.1
+spring 4 2 0.104 18.6
+cord 2 6 0.482
+spring 6 1 0.11 47.4
+cord 5 4 0.683
+cord 3 2 0.751
+cord 7 1 2.201
+cord 8 1 2.079
+
+puzzle Night 66
+cuts 1
+hook 0 0
+lamp 0.006 -1.772 0.002 ring 0.073 -1.616 0.026
+knot 0.006 -0.955 0.002
+knot 0.004 -0.391 0.002
+knot 0.006 -0.505 0.002
+hook 0.148 0.053
+knot 0.006 -1.279 0.002
+knot 0.006 -1.412 0.002
+hook 0.434 -0.1
+spring 0 3 0.068 32.1
+cord 3 4 0.113
+spring 4 2 0.096 28.3
+spring 2 6 0.064 39.3
+cord 6 7 0.132
+spring 7 1 0.055 29.8
+cord 5 4 0.527
+cord 3 2 0.564
+cord 8 7 1.52
+spring 6 1 0.461 23
+
+puzzle Night 67
+cuts 2
+hook 0 0
+lamp 0 -1.806 0 ring 0.06 -1.606 0.016
+knot 0 -0.928 0
+knot 0 -0.472 0
+knot 0 -0.617 0
+hook 0.2 0.052
+knot 0 -1.234 0
+knot 0 -1.384 0
+hook -0.897 0.068
+spring 0 3 0.083 27.7
+cord 3 4 0.144
+spring 4 2 0.062 41.5
+spring 2 6 0.113 46.7
+cord 6 7 0.149
+spring 7 1 0.103 30.7
+cord 5 4 0.704
+cord 3 2 0.474
+cord 2 7 0.456
+cord 6 1 0.594
+cord 8 7 1.744
+
+puzzle Night 68
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.111 -0 ring -0.319 -0.991 0.029
+hook 0.42 0
+lamp 0.352 -1.071 0.012 ring 0.271 -0.993 0.027
+knot -0.42 -0.39 -0
+knot -0.42 -0.571 -0
+hook -0.204 0.062
+knot 0.375 -0.312 0.008
+knot 0.351 -0.467 0.013
+hook 0.071 0.064
+spring 0 4 0.096 34.7
+cord 4 5 0.18
+spring 5 1 0.079 21.3
+spring 2 7 0.07 33.9
+cord 7 8 0.156
+spring 8 3 0.07 17.8
+cord 6 5 0.705
+cord 4 1 0.741
+spring 9 8 0.373 13.3
+cord 7 3 0.759
+cord 5 7 0.942
+cord 4 8 0.914
+
+puzzle Night 69
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.482 0 ring -0.22 -1.353 -0.001
+hook 0.42 0
+lamp 0.42 -1.276 0 ring 0.593 -1.186 -0.013
+knot -0.42 -0.711 0
+knot -0.42 -0.828 0
+hook -0.821 -0.033
+knot 0.42 -0.474 0
+knot 0.42 -0.594 0
+hook 0.745 -0.021
+hook 0.197 -0.077
+spring 0 4 0.106 16.8
+cord 4 5 0.117
+spring 5 1 0.093 16.7
+spring 2 7 0.085 26.2
+cord 7 8 0.12
+spring 8 3 0.112 17.2
+cord 6 5 1.015
+cord 4 1 0.77
+cord 9 8 0.722
+cord 7 3 0.898
+cord 5 7 0.989
+cord 10 4 1.018
+
+puzzle Night 70
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.3 -0 ring -0.463 -1.138 -0.053
+hook 0 0
+lamp -0 -1.287 -0 ring 0.112 -1.12 0.013
+hook 0.62 0
+lamp 0.629 -1.172 0.003 ring 0.731 -1.019 0.05
+knot -0.62 -0.53 -0
+knot -0.62 -0.71 -0
+hook -0.321 -0.102
+knot -0 -0.575 -0
+knot -0 -0.718 -0
+hook 0.175 0.022
+knot 0.627 -0.394 0.002
+knot 0.629 -0.505 0.003
+hook 0.881 0.085
+spring 0 6 0.107 24.1
+cord 6 7 0.18
+spring 7 1 0.094 19.8
+spring 2 9 0.103 21.6
+cord 9 10 0.143
+spring 10 3 0.072 19.7
+spring 4 12 0.109 34.6
+cord 12 13 0.111
+spring 13 5 0.094 17.1
+cord 8 7 0.793
+cord 6 1 0.837
+cord 11 10 0.829
+cord 9 3 0.746
+cord 14 13 0.57
+cord 12 5 0.81
+cord 7 9 0.694
+cord 9 13 0.708
+
+puzzle Night 71
+cuts 1
+hook 0 0
+lamp 0.024 -1.935 -0.002 ring 0.071 -1.814 -0.028
+knot 0.019 -0.551 -0.002
+knot 0.024 -0.688 -0.002
+hook 0.147 -0.013
+knot 0.024 -1.323 -0.002
+knot 0.024 -1.459 -0.002
+hook 0.371 -0.109
+hook -0.214 0.016
+spring 0 2 0.11 20.1
+cord 2 3 0.137
+spring 3 5 0.089 18.7
+cord 5 6 0.136
+spring 6 1 0.05 23.1
+spring 4 3 0.575 14.2
+cord 2 1 1.401
+cord 7 6 1.614
+cord 5 1 0.641
+cord 8 5 1.479
+
+puzzle Night 72
+cuts 1
+hook 0 0
+lamp 0 -2.081 0 ring 0 -1.814 0
+knot 0 -0.604 0
+knot 0 -0.383 0
+knot 0 -1.317 0
+knot 0 -1.459 0
+spring 0 3 0.103 37.9
+spring 3 2 0.059 64.1
+spring 2 4 0.111 16.9
+cord 4 5 0.141
+spring 5 1 0.056 17.3
+cord 2 5 0.886
+cord 4 1 0.782
+
+puzzle Night 73
+cuts 1
+hook 0 0
+lamp 0 -1.723 0 ring 0 -1.596 0
+knot 0 -0.842 0
+knot 0 -0.442 0
+knot 0 -0.562 0
+hook -0.398 0.038
+knot 0 -1.243 0
+knot 0 -1.326 0
+spring 0 3 0.079 29.7
+cord 3 4 0.119
+spring 4 2 0.073 46.2
+spring 2 6 0.094 31
+cord 6 7 0.083
+spring 7 1 0.115 34.8
+cord 5 4 0.788
+spring 3 2 0.343 14.5
+cord 2 7 0.484
+cord 6 1 0.511
+
+puzzle Night 74
+cuts 2
+hook 0 0
+lamp -0 -1.675 0 ring 0.033 -1.427 0.006
+knot -0 -0.824 0
+knot -0 -0.297 0
+knot -0 -0.415 0
+hook 0.301 -0.043
+knot -0 -1.161 0
+knot -0 -1.24 0
+hook -0.139 0.057
+hook 0.95 0.008
+spring 0 3 0.053 44.1
+cord 3 4 0.117
+spring 4 2 0.091 32.7
+spring 2 6 0.058 34.4
+cord 6 7 0.079
+spring 7 1 0.097 28.8
+cord 5 4 0.53
+cord 3 2 0.559
+cord 2 7 0.416
+cord 6 1 0.514
+cord 8 4 0.497
+cord 9 1 1.99
+
+puzzle Night 75
+cuts 2
+hook -0.42 0
+lamp -0.409 -1.112 -0 ring -0.298 -0.935 -0.046
+hook 0.42 0
+lamp 0.41 -1.307 0 ring 0.589 -1.165 0.009
+knot -0.412 -0.351 -0
+knot -0.409 -0.479 -0
+hook -0.25 -0.08
+knot 0.41 -0.466 0
+knot 0.41 -0.638 0
+hook 0.838 0.023
+hook 0.019 -0.105
+spring 0 4 0.06 35
+cord 4 5 0.128
+spring 5 1 0.051 16.7
+spring 2 7 0.062 25.2
+cord 7 8 0.171
+spring 8 3 0.076 16.5
+cord 6 5 0.539
+cord 4 1 0.761
+cord 9 8 0.826
+cord 7 3 0.904
+cord 5 8 0.947
+cord 5 7 0.819
+cord 10 5 0.731
+
+puzzle Night 76
+cuts 3
+hook -0.42 0
+lamp -0.387 -1.912 0.005 ring -0.347 -1.85 0.01
+hook 0.42 0
+lamp 0.42 -1.41 0 ring 0.511 -1.204 0.016
+knot -0.393 -0.608 0.004
+knot -0.387 -0.753 0.005
+knot -0.387 -1.211 0.005
+knot -0.387 -1.308 0.005
+hook -0.161 0.035
+hook 0.019 -0.055
+knot 0.42 -0.717 0
+knot 0.42 -0.814 0
+hook 0.655 0.04
+spring 0 4 0.063 16.9
+cord 4 5 0.145
+spring 5 6 0.105 28.9
+cord 6 7 0.096
+spring 7 1 0.058 17.9
+spring 2 10 0.1 16.5
+cord 10 11 0.096
+spring 11 3 0.117 20.5
+spring 8 5 0.718 20.6
+cord 9 7 1.496
+cord 4 1 1.348
+cord 6 1 0.779
+cord 12 11 0.911
+cord 10 3 0.727
+cord 1 11 1.48
+
+puzzle Night 77
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.313 0 ring -0.54 -1.114 0.021
+hook 0 0
+lamp -0 -1.236 0 ring 0.124 -1.11 -0.027
+hook 0.62 0
+lamp 0.641 -1.128 0.002 ring 0.677 -1.031 0.006
+knot -0.62 -0.641 0
+knot -0.62 -0.738 0
+hook -0.425 0.05
+knot -0 -0.615 0
+knot -0 -0.758 0
+hook 0.297 -0.076
+knot 0.636 -0.41 0.001
+knot 0.641 -0.524 0.002
+hook 0.79 0.013
+spring 0 6 0.118 19.5
+cord 6 7 0.096
+spring 7 1 0.119 21.5
+spring 2 9 0.102 19.9
+cord 9 10 0.142
+spring 10 3 0.092 25.4
+spring 4 12 0.09 28
+cord 12 13 0.114
+spring 13 5 0.092 19.2
+cord 8 7 0.815
+cord 6 1 0.689
+cord 11 10 0.892
+cord 9 3 0.677
+spring 14 13 0.492 24.4
+cord 12 5 0.758
+cord 7 10 0.702
+cord 9 13 0.682
+
+puzzle Night 78
+cuts 1
+hook 0 0
+lamp -0 -1.845 0 ring -0.11 -1.724 0.014
+knot -0 -0.993 0
+knot -0 -0.418 0
+knot -0 -0.527 0
+hook -0.227 0.028
+knot -0 -1.353 0
+knot -0 -1.47 0
+spring 0 3 0.056 29.8
+cord 3 4 0.108
+spring 4 2 0.071 26.3
+spring 2 6 0.099 37.2
+cord 6 7 0.117
+spring 7 1 0.101 27.4
+cord 5 4 0.617
+cord 3 2 0.633
+cord 2 7 0.477
+spring 6 1 0.296 11.6
+
+puzzle Night 79
+cuts 1
+hook 0 0
+lamp 0.006 -1.778 -0.002 ring 0.117 -1.541 -0.041
+knot 0.006 -1.424 -0.002
+knot 0.004 -0.555 -0.002
+knot 0.006 -0.721 -0.002
+hook 0.21 -0.074
+spring 0 3 0.065 20.6
+cord 3 4 0.165
+spring 4 2 0.107 16.8
+spring 2 1 0.058 33.2
+cord 5 4 0.753
+cord 3 2 0.901
+
+puzzle Night 80
+cuts 1
+hook 0 0
+lamp -0.067 -1.466 -0.006 ring -0.124 -1.374 -0.01
+knot -0.041 -0.7 -0.003
+knot -0.019 -0.331 -0.002
+knot -0.024 -0.423 -0.002
+hook 0.415 -0.014
+knot -0.058 -0.989 -0.005
+knot -0.068 -1.127 -0.006
+hook -0.471 -0.039
+spring 0 3 0.066 35.1
+cord 3 4 0.092
+spring 4 2 0.062 41.4
+spring 2 6 0.116 50.4
+cord 6 7 0.138
+spring 7 1 0.056 31.7
+cord 5 4 0.653
+cord 3 2 0.392
+spring 8 7 1.092 15
+cord 6 1 0.477
+
+puzzle Night 81
+cuts 2
+hook 0 0
+lamp 0 -1.791 -0 ring -0.084 -1.641 0.023
+knot 0 -0.815 -0
+knot 0 -0.343 -0
+knot 0 -0.483 -0
+hook -0.336 0.093
+knot 0 -1.137 -0
+knot 0 -1.443 -0
+knot 0 -1.549 -0
+hook 0.556 -0.085
+spring 0 3 0.09 43.4
+cord 3 4 0.139
+spring 4 2 0.11 43.4
+spring 2 6 0.117 50.7
+spring 6 7 0.099 43.7
+cord 7 8 0.105
+spring 8 1 0.084 60.4
+cord 5 4 0.619
+cord 3 2 0.472
+cord 6 8 0.411
+cord 7 1 0.348
+cord 9 8 1.708
+
+puzzle Night 82
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.179 0 ring -0.583 -1.075 0.055
+hook 0.42 0
+lamp 0.415 -1.487 -0.001 ring 0.358 -1.24 -0.022
+knot -0.42 -0.439 0
+knot -0.42 -0.558 0
+hook -0.813 0.116
+knot 0.416 -0.654 -0.001
+knot 0.415 -0.833 -0.001
+hook 0.827 -0.054
+hook 0.075 -0.073
+spring 0 4 0.096 29.7
+cord 4 5 0.118
+spring 5 1 0.108 19.1
+spring 2 7 0.094 18
+cord 7 8 0.179
+spring 8 3 0.116 18.2
+cord 6 5 0.733
+cord 4 1 0.796
+cord 9 8 0.992
+cord 7 3 0.856
+cord 4 7 0.918
+cord 4 8 0.944
+cord 10 8 0.903
+
+puzzle Night 83
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.346 0 ring -0.22 -1.203 -0
+hook 0.42 0
+lamp 0.428 -1.127 -0.002 ring 0.532 -0.96 -0.029
+knot -0.42 -0.607 0
+knot -0.42 -0.7 0
+hook -0.655 -0.02
+knot 0.426 -0.479 -0.002
+knot 0.428 -0.615 -0.002
+hook 0.633 -0.056
+hook 0.114 -0.001
+spring 0 4 0.068 18.9
+cord 4 5 0.092
+spring 5 1 0.092 17.7
+spring 2 7 0.117 27.1
+cord 7 8 0.135
+spring 8 3 0.094 23.4
+cord 6 5 0.763
+cord 4 1 0.809
+cord 9 8 0.651
+cord 7 3 0.668
+cord 5 8 0.884
+cord 5 3 1.047
+cord 10 5 0.944
+
+puzzle Night 84
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.144 0 ring -0.499 -1.076 -0.009
+hook 0 0
+lamp 0.002 -1.278 -0 ring 0.164 -1.184 -0.023
+hook 0.62 0
+lamp 0.618 -1.306 0 ring 0.672 -1.161 0.025
+knot -0.62 -0.596 0
+knot -0.62 -0.733 0
+hook -0.389 -0.018
+knot 0.002 -0.702 -0
+knot 0.002 -0.868 -0
+hook 0.362 -0.1
+knot 0.619 -0.511 0
+knot 0.618 -0.68 0
+hook 0.95 0.066
+spring 0 6 0.067 19.3
+cord 6 7 0.137
+spring 7 1 0.117 30.8
+spring 2 9 0.095 16.8
+cord 9 10 0.165
+spring 10 3 0.086 30.3
+spring 4 12 0.096 24.6
+cord 12 13 0.169
+spring 13 5 0.072 17.7
+cord 8 7 0.797
+spring 6 1 0.507 18.6
+cord 11 10 1.028
+cord 9 3 0.621
+cord 14 13 0.853
+cord 12 5 0.86
+cord 7 9 0.682
+cord 9 13 0.617
+
+puzzle Night 85
+cuts 1
+hook 0 0
+lamp 0 -1.913 0 ring 0.058 -1.789 0.019
+knot 0 -1.028 0
+knot 0 -0.483 0
+knot 0 -0.615 0
+hook 0.145 0.049
+knot 0 -1.374 0
+knot 0 -1.486 0
+spring 0 3 0.076 26.6
+cord 3 4 0.131
+spring 4 2 0.077 30.9
+spring 2 6 0.069 33.5
+cord 6 7 0.112
+spring 7 1 0.1 30
+cord 5 4 0.698
+cord 3 2 0.583
+spring 2 7 0.349 8.4
+cord 6 1 0.588
+
+puzzle Night 86
+cuts 1
+hook 0 0
+lamp -0 -1.685 0 ring -0.132 -1.436 -0.028
+knot -0 -0.704 0
+knot -0 -0.496 0
+knot -0 -1.035 0
+knot -0 -1.133 0
+hook -0.37 -0.078
+spring 0 3 0.077 25.3
+cord 3 2 0.208
+spring 2 4 0.054 36.8
+cord 4 5 0.098
+spring 5 1 0.06 18.8
+cord 6 5 1.209
+cord 4 1 0.65
+
+puzzle Night 87
+cuts 1
+hook 0 0
+lamp -0.073 -1.639 0.025 ring -0.073 -1.512 0.025
+knot -0.073 -0.763 0.025
+knot -0.055 -0.331 0.019
+knot -0.074 -0.438 0.025
+hook -0.336 0.115
+knot -0.073 -1.179 0.025
+knot -0.073 -1.296 0.025
+spring 0 3 0.094 35.5
+cord 3 4 0.109
+spring 4 2 0.083 39.7
+spring 2 6 0.081 30.4
+cord 6 7 0.117
+spring 7 1 0.064 35.2
+spring 5 4 0.376 19.4
+spring 3 2 0.364 11.8
+cord 2 7 0.564
+cord 6 1 0.478
+
+puzzle Night 88
+cuts 2
+hook 0 0
+lamp 0 -1.894 0 ring 0.067 -1.702 0.043
+knot 0 -1.039 0
+knot 0 -0.485 0
+knot 0 -0.616 0
+hook 0.181 0.118
+knot 0 -1.448 0
+knot 0 -1.571 0
+hook -0.203 -0.058
+spring 0 3 0.075 26.3
+cord 3 4 0.131
+spring 4 2 0.093 31.6
+spring 2 6 0.106 33.6
+cord 6 7 0.123
+spring 7 1 0.058 37
+cord 5 4 0.731
+cord 3 2 0.602
+cord 2 7 0.551
+cord 6 1 0.537
+cord 8 3 0.576
+
+puzzle Night 89
+cuts 2
+hook -0.42 0
+lamp -0.426 -1.13 0.002 ring -0.511 -0.989 0.025
+hook 0.42 0
+lamp 0.341 -1.177 -0.003 ring 0.28 -1.083 -0.005
+knot -0.424 -0.579 0.001
+knot -0.426 -0.767 0.002
+hook -0.695 0.075
+knot 0.355 -0.524 -0.002
+knot 0.341 -0.636 -0.003
+hook 0.052 -0.013
+spring 0 4 0.069 19.6
+cord 4 5 0.187
+spring 5 1 0.105 37.9
+spring 2 7 0.098 18.8
+cord 7 8 0.112
+spring 8 3 0.119 23
+cord 6 5 0.816
+cord 4 1 0.574
+spring 9 8 0.508 12.5
+cord 7 3 0.654
+cord 4 8 0.899
+
+puzzle Night 90
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.398 -0 ring -0.229 -1.292 -0
+hook 0.42 0
+lamp 0.42 -1.213 -0 ring 0.574 -1.097 -0.005
+knot -0.42 -0.577 -0
+knot -0.42 -0.74 -0
+hook -0.619 -0.107
+knot 0.42 -0.435 -0
+knot 0.42 -0.561 -0
+hook 0.706 -0.008
+spring 0 4 0.075 20.3
+cord 4 5 0.163
+spring 5 1 0.088 17
+spring 2 7 0.074 28.3
+cord 7 8 0.125
+spring 8 3 0.099 17.7
+cord 6 5 0.857
+cord 4 1 0.821
+cord 9 8 0.651
+cord 7 3 0.839
+cord 5 7 0.979
+
+puzzle Night 91
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.077 0 ring -0.565 -0.976 -0
+hook 0 0
+lamp -0 -1.121 -0 ring -0.049 -0.999 -0.006
+hook 0.62 0
+lamp 0.695 -1.188 0.008 ring 0.649 -1.123 0.014
+knot -0.62 -0.642 0
+knot -0.62 -0.726 0
+hook -0.352 -0.002
+knot -0 -0.394 -0
+knot -0 -0.505 -0
+hook -0.23 -0.015
+knot 0.675 -0.447 0.006
+knot 0.695 -0.602 0.008
+hook 0.95 0.037
+spring 0 6 0.093 18.6
+cord 6 7 0.083
+spring 7 1 0.091 37.7
+spring 2 9 0.056 30.1
+cord 9 10 0.11
+spring 10 3 0.065 17.8
+spring 4 12 0.064 20.6
+cord 12 13 0.156
+spring 13 5 0.074 19.2
+cord 8 7 0.856
+cord 6 1 0.447
+cord 11 10 0.609
+cord 9 3 0.818
+spring 14 13 0.506 16.8
+cord 12 5 0.831
+cord 6 10 0.668
+cord 10 13 0.742
+
+puzzle Night 92
+cuts 1
+hook 0 0
+lamp 0.038 -1.988 -0.005 ring 0.039 -1.868 -0.005
+knot 0.038 -0.974 -0.005
+knot 0.031 -0.43 -0.004
+knot 0.039 -0.527 -0.005
+hook 0.226 -0.032
+knot 0.038 -1.401 -0.005
+knot 0.038 -1.534 -0.005
+spring 0 3 0.112 28.1
+cord 3 4 0.097
+spring 4 2 0.092 27.7
+spring 2 6 0.111 32.3
+cord 6 7 0.132
+spring 7 1 0.111 28.6
+spring 5 4 0.414 13.3
+cord 3 2 0.544
+cord 2 7 0.597
+cord 6 1 0.637
+
+puzzle Night 93
+cuts 1
+hook 0 0
+lamp 0 -1.847 0 ring 0 -1.616 0
+knot 0 -0.509 0
+knot 0 -1.016 0
+knot 0 -1.165 0
+spring 0 2 0.082 24.3
+spring 2 3 0.081 22.5
+cord 3 4 0.149
+spring 4 1 0.105 16.4
+cord 2 4 0.655
+cord 3 1 0.832
+
+puzzle Night 94
+cuts 1
+hook 0 0
+lamp -0 -2.033 0 ring -0 -1.876 0
+knot -0 -1.031 0
+knot -0 -0.423 0
+knot -0 -0.567 0
+hook -0.162 0.022
+knot -0 -1.508 0
+knot -0 -1.591 0
+spring 0 3 0.1 33.4
+cord 3 4 0.143
+spring 4 2 0.062 25.8
+spring 2 6 0.078 25.6
+cord 6 7 0.082
+spring 7 1 0.093 26.7
+cord 5 4 0.634
+cord 3 2 0.703
+cord 2 7 0.607
+cord 6 1 0.526
+
+puzzle Night 95
+cuts 2
+hook 0 0
+lamp 0.013 -1.561 0.005 ring 0.062 -1.386 0.023
+knot 0.013 -0.815 0.005
+knot 0.009 -0.41 0.003
+knot 0.013 -0.553 0.005
+hook 0.171 0.062
+knot 0.013 -1.121 0.005
+knot 0.013 -1.219 0.005
+hook 0.929 0.022
+hook -0.592 0.109
+spring 0 3 0.08 30.4
+cord 3 4 0.143
+spring 4 2 0.06 45.9
+spring 2 6 0.066 42.6
+cord 6 7 0.097
+spring 7 1 0.055 34.2
+cord 5 4 0.578
+cord 3 2 0.406
+cord 2 7 0.469
+cord 6 1 0.495
+cord 8 1 1.849
+cord 9 2 1.127
+
+puzzle Night 96
+cuts 2
+hook -0.42 0
+lamp -0.41 -1.23 -0.002 ring -0.302 -1.04 -0.022
+hook 0.42 0
+lamp 0.42 -1.414 -0 ring 0.531 -1.177 -0.013
+knot -0.412 -0.535 -0.001
+knot -0.41 -0.727 -0.002
+hook -0.168 -0.048
+knot 0.42 -0.665 -0
+knot 0.42 -0.767 -0
+hook 0.668 -0.028
+spring 0 4 0.065 20.8
+cord 4 5 0.192
+spring 5 1 0.088 23.7
+spring 2 7 0.069 17.1
+cord 7 8 0.101
+spring 8 3 0.106 18.1
+cord 6 5 0.768
+cord 4 1 0.717
+cord 9 8 0.836
+cord 7 3 0.781
+cord 5 7 0.891
+
+puzzle Night 97
+cuts 3
+hook -0.42 0
+lamp -0.433 -1.316 -0.002 ring -0.538 -1.167 -0.02
+hook 0.42 0
+lamp 0.42 -1.5 0 ring 0.194 -1.414 -0.002
+knot -0.431 -0.58 -0.001
+knot -0.433 -0.691 -0.002
+hook -0.726 -0.035
+knot 0.42 -0.657 0
+knot 0.42 -0.837 0
+hook 0.265 0.052
+hook -0.269 0.101
+spring 0 4 0.067 19
+cord 4 5 0.11
+spring 5 1 0.109 19
+spring 2 7 0.077 17.6
+cord 7 8 0.18
+spring 8 3 0.102 17.5
+cord 6 5 0.751
+cord 4 1 0.803
+cord 9 8 0.944
+cord 7 3 0.874
+cord 4 8 0.968
+cord 5 7 0.921
+cord 10 1 1.425
+
+puzzle Night 98
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.174 -0 ring -0.74 -1.044 0.024
+hook 0 0
+lamp 0 -1.435 -0 ring -0.159 -1.237 -0.001
+hook 0.62 0
+lamp 0.62 -1.284 0 ring 0.441 -1.175 0.011
+knot -0.62 -0.693 -0
+knot -0.62 -0.804 -0
+hook -0.95 0.065
+knot 0 -0.68 -0
+knot 0 -0.781 -0
+hook -0.437 -0.002
+knot 0.62 -0.518 0
+knot 0.62 -0.684 0
+hook 0.199 0.026
+spring 0 6 0.09 16.9
+cord 6 7 0.11
+spring 7 1 0.059 31.5
+spring 2 9 0.058 16.4
+cord 9 10 0.1
+spring 10 3 0.083 17.2
+spring 4 12 0.088 23.7
+cord 12 13 0.165
+spring 13 5 0.107 19.9
+cord 8 7 0.893
+cord 6 1 0.572
+cord 11 10 0.976
+cord 9 3 0.788
+cord 14 13 0.881
+cord 12 5 0.849
+cord 6 9 0.693
+cord 9 12 0.704
+
+puzzle Night 99
+cuts 1
+hook 0 0
+lamp 0.007 -1.718 -0.001 ring 0.145 -1.616 -0.029
+knot 0.007 -0.993 -0.001
+knot 0.005 -0.424 -0.001
+knot 0.007 -0.56 -0.001
+hook 0.265 -0.054
+knot 0.007 -1.334 -0.001
+knot 0.007 -1.431 -0.001
+spring 0 3 0.103 32.7
+cord 3 4 0.135
+spring 4 2 0.095 30.9
+spring 2 6 0.109 38.6
+cord 6 7 0.096
+spring 7 1 0.064 39.6
+cord 5 4 0.619
+cord 3 2 0.646
+spring 2 7 0.374 19.1
+spring 6 1 0.343 23.4
+
+puzzle Night 100
+cuts 1
+hook 0 0
+lamp 0.006 -1.912 0.002 ring 0.102 -1.689 0.037
+knot 0.006 -1.337 0.002
+knot 0.005 -0.705 0.002
+knot 0.006 -0.827 0.002
+hook 0.244 0.089
+spring 0 3 0.113 17.1
+cord 3 4 0.121
+spring 4 2 0.079 23.2
+cord 2 1 0.574
+cord 5 4 0.865
+cord 3 2 0.65
+
+puzzle Night 101
+cuts 1
+hook 0 0
+lamp 0.054 -1.878 -0 ring -0.122 -1.774 -0.048
+knot 0.017 -0.422 -0
+knot 0.024 -0.569 -0
+hook -0.287 -0.071
+knot 0.048 -1.141 -0
+knot 0.054 -1.272 -0
+hook 0.429 -0.002
+spring 0 2 0.106 29.4
+cord 2 3 0.147
+spring 3 5 0.093 18.6
+cord 5 6 0.131
+spring 6 1 0.1 18.7
+cord 4 3 0.652
+cord 2 1 1.609
+spring 7 6 1.238 15.3
+cord 5 1 0.737
+
+puzzle Night 102
+cuts 2
+hook 0 0
+lamp 0 -1.844 0 ring -0.018 -1.703 -0.022
+knot 0 -0.723 0
+knot 0 -0.326 0
+knot 0 -0.459 0
+hook 0.399 -0.106
+knot 0 -1.099 0
+knot 0 -1.409 0
+knot 0 -1.504 0
+hook -0.294 -0.03
+spring 0 3 0.087 45.9
+cord 3 4 0.132
+spring 4 2 0.083 58.3
+spring 2 6 0.108 39
+spring 6 7 0.062 41.1
+cord 7 8 0.095
+spring 8 1 0.091 39.4
+cord 5 4 0.66
+cord 3 2 0.415
+cord 6 8 0.475
+cord 7 1 0.478
+cord 9 4 0.568
+
+puzzle Night 103
+cuts 2
+hook -0.42 0
+lamp -0.413 -1.156 -0.002 ring -0.271 -1.002 -0.048
+hook 0.42 0
+lamp 0.459 -1.247 -0 ring 0.591 -1.191 -0.002
+knot -0.415 -0.502 -0.002
+knot -0.413 -0.688 -0.002
+hook -0.114 -0.098
+knot 0.448 -0.471 -0
+knot 0.459 -0.655 -0
+hook 0.866 -0.005
+spring 0 4 0.057 22.4
+cord 4 5 0.186
+spring 5 1 0.057 23.9
+spring 2 7 0.051 22.2
+cord 7 8 0.185
+spring 8 3 0.114 20.5
+cord 6 5 0.757
+cord 4 1 0.719
+spring 9 8 0.717 19.3
+cord 7 3 0.865
+cord 5 7 0.904
+
+puzzle Night 104
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.212 -0 ring -0.297 -1.077 -0.028
+hook 0.42 0
+lamp 0.42 -1.269 -0 ring 0.264 -1.215 -0.001
+knot -0.42 -0.411 -0
+knot -0.42 -0.568 -0
+hook -0.255 -0.044
+knot 0.42 -0.656 -0
+knot 0.42 -0.781 -0
+hook 0.068 0.036
+hook 0.601 -0.052
+spring 0 4 0.086 31.4
+cord 4 5 0.157
+spring 5 1 0.105 18.2
+spring 2 7 0.118 19
+cord 7 8 0.124
+spring 8 3 0.058 22.8
+cord 6 5 0.625
+cord 4 1 0.825
+cord 9 8 0.955
+cord 7 3 0.655
+cord 4 8 1.004
+cord 10 3 1.375
+
+puzzle Night 105
+cuts 3
+hook -0.62 0
+lamp -0.647 -1.404 -0.001 ring -0.627 -1.293 0.004
+hook 0 0
+lamp 0.018 -1.225 0 ring 0.034 -1.086 0.042
+hook 0.62 0
+lamp 0.706 -1.289 0.005 ring 0.794 -1.224 0.009
+knot -0.64 -0.535 -0.001
+knot -0.647 -0.734 -0.001
+hook -0.95 -0.012
+knot 0.018 -0.49 0
+knot 0.018 -0.586 0
+hook 0.207 0.082
+knot 0.671 -0.417 0.004
+knot 0.706 -0.606 0.005
+hook 0.922 0.016
+spring 0 6 0.102 21.6
+cord 6 7 0.199
+spring 7 1 0.107 17.4
+spring 2 9 0.099 26
+cord 9 10 0.095
+spring 10 3 0.087 17.8
+spring 4 12 0.097 21.4
+cord 12 13 0.192
+spring 13 5 0.099 16.8
+spring 8 7 0.744 18
+cord 6 1 0.933
+cord 11 10 0.703
+cord 9 3 0.819
+spring 14 13 0.399 14.7
+cord 12 5 0.932
+cord 7 10 0.718
+cord 9 12 0.658
+
+puzzle Night 106
+cuts 1
+hook 0 0
+lamp -0.005 -2.026 -0.001 ring -0.104 -1.778 -0.01
+knot -0.005 -1.444 -0.001
+knot -0.004 -0.628 -0
+knot -0.005 -0.762 -0.001
+hook -0.188 -0.018
+spring 0 3 0.087 18.7
+cord 3 4 0.133
+spring 4 2 0.08 16.6
+spring 2 1 0.055 18.6
+cord 5 4 0.784
+cord 3 2 0.862
+
+puzzle Night 107
+cuts 1
+hook 0 0
+lamp -0 -2.024 0 ring 0.078 -1.789 0.005
+knot -0 -1.383 0
+knot -0 -0.713 0
+knot -0 -0.835 0
+hook 0.189 0.013
+knot -0 -1.546 0
+spring 0 3 0.11 17.6
+cord 3 4 0.122
+spring 4 2 0.095 22.5
+cord 2 6 0.163
+cord 6 1 0.478
+cord 5 4 0.87
+cord 3 2 0.685
+
+puzzle Night 108
+cuts 1
+hook 0 0
+lamp -0.006 -1.793 -0.001 ring -0.08 -1.547 -0.012
+knot -0.002 -0.49 -0
+knot -0.006 -1.135 -0.001
+knot -0.006 -1.228 -0.001
+hook -0.492 -0.075
+spring 0 2 0.116 27.5
+spring 2 3 0.066 17.4
+cord 3 4 0.092
+spring 4 1 0.069 19.8
+cord 2 4 0.83
+cord 3 1 0.72
+cord 5 4 1.322
+
+puzzle Night 109
+cuts 2
+hook 0 0
+lamp 0 -1.783 -0 ring -0.085 -1.642 0.045
+knot 0 -0.738 -0
+knot 0 -0.33 -0
+knot 0 -0.426 -0
+hook -0.186 0.098
+knot 0 -1.015 -0
+knot 0 -1.379 -0
+knot 0 -1.516 -0
+hook -0.331 -0.007
+spring 0 3 0.054 39.8
+cord 3 4 0.095
+spring 4 2 0.058 41.6
+spring 2 6 0.056 47.2
+spring 6 7 0.119 41.7
+cord 7 8 0.137
+spring 8 1 0.057 46.7
+cord 5 4 0.497
+cord 3 2 0.463
+cord 6 8 0.528
+cord 7 1 0.477
+cord 9 2 0.861
+
+puzzle Night 110
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.173 0 ring -0.494 -1.025 0.007
+hook 0.42 0
+lamp 0.412 -1.337 0.001 ring 0.272 -1.111 0.016
+knot -0.42 -0.697 0
+knot -0.42 -0.799 0
+hook -0.645 0.022
+knot 0.413 -0.629 0.001
+knot 0.412 -0.744 0.001
+hook 0.1 0.035
+spring 0 4 0.09 16.8
+cord 4 5 0.101
+spring 5 1 0.064 31.6
+spring 2 7 0.072 17.9
+cord 7 8 0.115
+spring 8 3 0.079 19.1
+cord 6 5 0.872
+cord 4 1 0.527
+cord 9 8 0.807
+cord 7 3 0.737
+cord 5 8 0.929
+
+puzzle Night 111
+cuts 3
+hook -0.42 0
+lamp -0.423 -1.39 0.001 ring -0.275 -1.24 -0.028
+hook 0.42 0
+lamp 0.42 -1.314 0 ring 0.586 -1.136 0.049
+knot -0.422 -0.686 0
+knot -0.423 -0.869 0.001
+hook -0.563 0.032
+knot 0.42 -0.529 0
+knot 0.42 -0.666 0
+hook 0.81 0.114
+hook -0.001 -0.08
+spring 0 4 0.077 16.4
+cord 4 5 0.182
+spring 5 1 0.071 21.8
+spring 2 7 0.098 23.6
+cord 7 8 0.136
+spring 8 3 0.108 18.2
+cord 6 5 0.88
+cord 4 1 0.761
+cord 9 8 0.819
+cord 7 3 0.799
+cord 5 7 1.006
+cord 1 7 1.293
+cord 10 5 1.044
+
+puzzle Night 112
+cuts 3
+hook -0.62 0
+lamp -0.53 -1.199 -0.015 ring -0.437 -1.148 -0.028
+hook 0 0
+lamp 0 -1.187 -0 ring 0.026 -1.118 -0.038
+hook 0.62 0
+lamp 0.619 -1.204 0 ring 0.543 -1.032 0.015
+knot -0.553 -0.493 -0.011
+knot -0.53 -0.659 -0.015
+hook -0.261 -0.06
+knot 0 -0.527 -0
+knot 0 -0.665 -0
+hook 0.148 -0.081
+knot 0.619 -0.62 0
+knot 0.619 -0.808 0
+hook 0.396 0.043
+spring 0 6 0.078 18.4
+cord 6 7 0.167
+spring 7 1 0.062 20.5
+spring 2 9 0.083 23
+cord 9 10 0.137
+spring 10 3 0.099 17.7
+spring 4 12 0.056 18
+cord 12 13 0.187
+spring 13 5 0.105 33.7
+spring 8 7 0.45 10.5
+cord 6 1 0.749
+cord 11 10 0.744
+spring 9 3 0.508 15.3
+cord 14 13 0.839
+cord 12 5 0.605
+cord 6 10 0.655
+cord 9 12 0.661
+
+puzzle Night 113
+cuts 1
+hook 0 0
+lamp 0 -1.66 0 ring 0 -1.45 0
+knot 0 -0.495 0
+knot 0 -1.023 0
+knot 0 -1.143 0
+spring 0 2 0.052 23.5
+spring 2 3 0.061 21
+cord 3 4 0.12
+spring 4 1 0.107 23.2
+cord 2 4 0.649
+cord 3 1 0.637
+
+puzzle Night 114
+cuts 1
+hook 0 0
+lamp 0 -1.966 0 ring 0.096 -1.735 -0.015
+knot 0 -1.421 0
+knot 0 -0.607 0
+knot 0 -0.805 0
+hook 0.226 -0.036
+knot 0 -1.687 0
+spring 0 3 0.068 19.7
+cord 3 4 0.198
+spring 4 2 0.054 17.7
+spring 2 6 0.101 60.5
+spring 6 1 0.068 46.5
+cord 5 4 0.899
+cord 3 2 0.814
+
+puzzle Night 115
+cuts 1
+hook 0 0
+lamp -0.012 -1.764 0.005 ring -0.12 -1.542 0.051
+knot -0.012 -1.282 0.005
+knot -0.01 -0.643 0.004
+knot -0.012 -0.756 0.005
+hook -0.279 0.118
+hook 0.478 0.058
+spring 0 3 0.109 18.7
+cord 3 4 0.113
+spring 4 2 0.057 20.9
+spring 2 1 0.112 26.5
+cord 5 4 0.81
+cord 3 2 0.639
+cord 6 3 0.87
+
+puzzle Night 116
+cuts 2
+hook 0 0
+lamp -0 -1.796 -0 ring 0.059 -1.661 -0.032
+knot -0 -0.816 -0
+knot -0 -0.377 -0
+knot -0 -0.47 -0
+hook 0.161 -0.088
+knot -0 -1.15 -0
+knot -0 -1.47 -0
+knot -0 -1.583 -0
+hook -0.188 -0.098
+spring 0 3 0.113 41.5
+cord 3 4 0.093
+spring 4 2 0.081 39.9
+spring 2 6 0.071 39.5
+spring 6 7 0.105 47.6
+cord 7 8 0.112
+spring 8 1 0.056 62.3
+cord 5 4 0.573
+cord 3 2 0.464
+cord 6 8 0.454
+cord 7 1 0.366
+cord 9 6 1.236
+
+puzzle Night 117
+cuts 2
+hook -0.42 0
+lamp -0.434 -1.234 -0.002 ring -0.436 -1.029 -0.018
+hook 0.42 0
+lamp 0.42 -1.193 0 ring 0.422 -1.075 0.046
+knot -0.432 -0.607 -0.002
+knot -0.434 -0.693 -0.002
+hook -0.719 -0.052
+knot 0.42 -0.558 0
+knot 0.42 -0.741 0
+hook 0.586 0.097
+hook -0.586 -0.036
+spring 0 4 0.102 19.3
+cord 4 5 0.086
+spring 5 1 0.106 22.5
+spring 2 7 0.12 23.3
+cord 7 8 0.183
+spring 8 3 0.084 26.7
+cord 6 5 0.751
+cord 4 1 0.671
+cord 9 8 0.806
+cord 7 3 0.735
+cord 5 7 0.88
+cord 5 8 0.891
+cord 10 1 1.268
+
+puzzle Night 118
+cuts 3
+hook -0.42 0
+lamp -0.409 -1.112 -0 ring -0.245 -0.984 -0.042
+hook 0.42 0
+lamp 0.41 -1.307 0 ring 0.619 -1.166 0.011
+knot -0.412 -0.351 -0
+knot -0.409 -0.479 -0
+hook -0.25 -0.08
+knot 0.41 -0.466 0
+knot 0.41 -0.638 0
+hook 0.838 0.023
+hook 0.019 -0.105
+spring 0 4 0.06 35
+cord 4 5 0.128
+spring 5 1 0.051 16.7
+spring 2 7 0.062 25.2
+cord 7 8 0.171
+spring 8 3 0.076 16.5
+cord 6 5 0.539
+cord 4 1 0.761
+cord 9 8 0.826
+cord 7 3 0.904
+cord 5 8 0.947
+cord 5 7 0.819
+cord 10 5 0.731
+
+puzzle Night 119
+cuts 3
+hook -0.62 0
+lamp -0.561 -1.051 -0.002 ring -0.699 -0.936 -0.011
+hook 0 0
+lamp 0.067 -1.196 -0 ring -0.055 -1.106 0.006
+hook 0.62 0
+lamp 0.477 -1.088 -0 ring 0.552 -1.027 0.001
+knot -0.552 -0.419 -0.001
+knot -0.561 -0.612 -0.002
+hook -0.848 -0.022
+knot 0.048 -0.488 -0
+knot 0.067 -0.683 -0
+hook 0.315 0.032
+knot 0.477 -0.546 -0
+spring 0 6 0.065 28.7
+cord 6 7 0.193
+spring 7 1 0.051 25.3
+spring 2 9 0.068 19.8
+cord 9 10 0.195
+spring 10 3 0.076 22.5
+spring 4 12 0.068 22.9
+spring 12 5 0.105 22.5
+cord 8 7 0.676
+cord 6 1 0.65
+cord 11 10 0.913
+cord 9 3 0.763
+spring 6 10 0.551 18.4
+spring 10 12 0.303 23.6
+cord 10 5 0.654
+
+puzzle Night 120
+cuts 1
+hook 0 0
+lamp 0.005 -1.776 -0 ring 0.115 -1.564 -0.002
+knot 0.005 -1.253 -0
+knot 0.004 -0.584 -0
+knot 0.005 -0.704 -0
+hook 0.223 -0.004
+hook -0.21 0.085
+spring 0 3 0.105 21.2
+cord 3 4 0.12
+spring 4 2 0.053 20.2
+spring 2 1 0.063 21.3
+cord 5 4 0.737
+cord 3 2 0.702
+cord 6 1 1.84
+
+puzzle Night 121
+cuts 1
+hook 0 0
+lamp -0 -1.87 0 ring 0.078 -1.64 -0.013
+knot -0 -1.352 0
+knot -0 -0.595 0
+knot -0 -0.726 0
+hook 0.149 -0.025
+knot -0 -1.622 0
+spring 0 3 0.117 22.2
+cord 3 4 0.13
+spring 4 2 0.071 18.4
+spring 2 6 0.1 59.1
+cord 6 1 0.248
+cord 5 4 0.763
+cord 3 2 0.778
+
+puzzle Night 122
+cuts 1
+hook 0 0
+lamp 0.019 -1.685 0.002 ring 0.034 -1.476 0.004
+knot 0.008 -0.454 0.001
+knot 0.017 -0.933 0.002
+knot 0.019 -1.05 0.002
+hook 0.163 0.019
+spring 0 2 0.05 22.7
+spring 2 3 0.067 21.8
+cord 3 4 0.116
+spring 4 1 0.09 18
+cord 2 4 0.695
+cord 3 1 0.766
+spring 5 4 0.987 16.9
+
+puzzle Night 123
+cuts 2
+hook 0 0
+lamp -0 -1.659 0 ring 0.056 -1.525 0.001
+knot -0 -0.635 0
+knot -0 -0.27 0
+knot -0 -0.346 0
+hook 0.167 0.003
+knot -0 -0.96 0
+knot -0 -1.266 0
+knot -0 -1.412 0
+hook -0.479 0.036
+spring 0 3 0.069 54.7
+cord 3 4 0.076
+spring 4 2 0.064 43
+spring 2 6 0.096 45.6
+spring 6 7 0.1 49.5
+cord 7 8 0.146
+spring 8 1 0.11 59.5
+cord 5 4 0.43
+cord 3 2 0.366
+cord 6 8 0.473
+cord 7 1 0.393
+cord 9 3 0.621
+
+puzzle Night 124
+cuts 2
+hook -0.42 0
+lamp -0.433 -1.173 -0.003 ring -0.598 -1.006 -0.048
+hook 0.42 0
+lamp 0.418 -1.272 0.001 ring 0.335 -1.045 0.049
+knot -0.43 -0.402 -0.003
+knot -0.433 -0.522 -0.003
+hook -0.757 -0.091
+knot 0.418 -0.607 0.001
+knot 0.418 -0.703 0.001
+hook 0.238 0.105
+spring 0 4 0.101 32.5
+cord 4 5 0.12
+spring 5 1 0.097 17.3
+spring 2 7 0.117 20.6
+cord 7 8 0.096
+spring 8 3 0.08 19.1
+cord 6 5 0.621
+cord 4 1 0.77
+cord 9 8 0.733
+cord 7 3 0.665
+cord 4 7 0.921
+
+puzzle Night 125
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.451 0 ring -0.312 -1.313 0
+hook 0.42 0
+lamp 0.42 -1.951 0 ring 0.466 -1.754 -0.104
+knot -0.42 -0.602 0
+knot -0.42 -0.792 0
+hook -0.74 0.06
+knot 0.42 -0.465 0
+knot 0.42 -0.568 0
+knot 0.42 -1.162 0
+knot 0.42 -1.274 0
+hook 0.192 -0.106
+hook 0.759 -0.102
+spring 0 4 0.099 20.3
+cord 4 5 0.189
+spring 5 1 0.095 17.4
+spring 2 7 0.081 27.6
+cord 7 8 0.102
+spring 8 9 0.061 19.1
+cord 9 10 0.112
+spring 10 3 0.11 16.9
+cord 6 5 0.896
+cord 4 1 0.906
+cord 11 8 0.646
+cord 12 10 1.383
+cord 7 3 1.499
+cord 9 3 0.79
+cord 1 7 1.364
+
+puzzle Night 126
+cuts 3
+hook -0.62 0
+lamp -0.442 -1.292 -0.017 ring -0.375 -1.178 -0.023
+hook 0 0
+lamp 0 -1.415 -0 ring 0.137 -1.17 -0.054
+hook 0.62 0
+lamp 0.62 -1.225 0 ring 0.704 -1.146 0.018
+knot -0.5 -0.395 -0.011
+knot -0.442 -0.58 -0.017
+hook -0.243 -0.036
+knot 0 -0.64 -0
+knot 0 -0.764 -0
+hook 0.296 -0.116
+knot 0.62 -0.658 0
+knot 0.62 -0.806 0
+hook 0.767 0.031
+spring 0 6 0.089 17.4
+cord 6 7 0.194
+spring 7 1 0.116 16.5
+spring 2 9 0.091 18.6
+cord 9 10 0.124
+spring 10 3 0.071 16.9
+spring 4 12 0.06 17.1
+cord 12 13 0.147
+spring 13 5 0.073 23.7
+spring 8 7 0.386 22.3
+cord 6 1 0.9
+cord 11 10 0.842
+cord 9 3 0.79
+cord 14 13 0.838
+spring 12 5 0.403 9.9
+cord 1 10 1.125
+cord 10 13 0.666
+
+puzzle Night 127
+cuts 1
+hook 0 0
+lamp 0.019 -1.889 0.003 ring 0.083 -1.689 -0.008
+knot 0.019 -1.41 0.003
+knot 0.016 -0.671 0.002
+knot 0.019 -0.819 0.003
+hook 0.178 -0.018
+hook 0.798 0.12
+spring 0 3 0.085 17.3
+cord 3 4 0.148
+spring 4 2 0.092 20.1
+spring 2 1 0.109 26.5
+cord 5 4 0.89
+cord 3 2 0.805
+cord 6 4 1.136
+
+puzzle Night 128
+cuts 1
+hook 0 0
+lamp 0.004 -1.581 0.001 ring 0.066 -1.365 0.018
+knot 0.004 -1.201 0.001
+knot 0.004 -0.603 0.001
+knot 0.004 -0.69 0.001
+hook 0.14 0.039
+hook -0.473 0.083
+spring 0 3 0.085 19.4
+cord 3 4 0.087
+spring 4 2 0.083 23.4
+spring 2 1 0.083 33.1
+cord 5 4 0.705
+cord 3 2 0.616
+cord 6 1 1.763
+
+puzzle Night 129
+cuts 1
+hook 0 0
+lamp 0.005 -1.764 -0.003 ring 0.088 -1.591 -0.058
+knot 0.005 -1.179 -0.003
+knot 0.004 -0.573 -0.003
+knot 0.005 -0.691 -0.003
+hook 0.18 -0.119
+spring 0 3 0.073 20.2
+cord 3 4 0.117
+spring 4 2 0.102 25.9
+spring 2 1 0.094 20
+cord 5 4 0.722
+cord 3 2 0.672
+cord 0 1 1.854
+
+puzzle Night 130
+cuts 2
+hook 0 0
+lamp -0.001 -1.765 -0.001 ring 0.136 -1.566 0.011
+knot -0.001 -0.848 -0.001
+knot -0.005 -0.317 -0.001
+knot -0.001 -0.435 -0.001
+hook 0.275 0.023
+knot -0.001 -1.299 -0.001
+knot -0.001 -1.39 -0.001
+hook -0.472 -0.059
+spring 0 3 0.052 37.5
+cord 3 4 0.118
+spring 4 2 0.109 34.1
+spring 2 6 0.109 29.8
+cord 6 7 0.09
+spring 7 1 0.075 32.7
+cord 5 4 0.516
+cord 3 2 0.589
+cord 2 7 0.592
+cord 6 1 0.492
+spring 8 3 0.512 10.8
+
+puzzle Night 131
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.424 -0 ring -0.407 -1.165 0.043
+hook 0.42 0
+lamp 0.42 -1.31 -0 ring 0.335 -1.136 0.033
+knot -0.42 -0.671 -0
+knot -0.42 -0.802 -0
+hook -0.04 0.109
+knot 0.42 -0.668 -0
+knot 0.42 -0.768 -0
+hook 0.202 0.085
+hook -0.893 0.082
+spring 0 4 0.077 17.2
+cord 4 5 0.131
+spring 5 1 0.076 17.3
+spring 2 7 0.102 18
+cord 7 8 0.099
+spring 8 3 0.054 20.1
+cord 6 5 0.919
+cord 4 1 0.753
+cord 9 8 0.903
+cord 7 3 0.688
+cord 5 7 0.912
+cord 4 8 0.871
+cord 10 5 0.976
+
+puzzle Night 132
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.496 -0 ring -0.239 -1.318 -0.009
+hook 0.42 0
+lamp 0.42 -1.435 0 ring 0.229 -1.279 -0.019
+knot -0.42 -0.666 -0
+knot -0.42 -0.864 -0
+hook 0.019 -0.022
+knot 0.42 -0.65 0
+knot 0.42 -0.739 0
+hook 0.619 0.1
+hook -0.241 -0.065
+spring 0 4 0.091 17.7
+cord 4 5 0.197
+spring 5 1 0.059 17.1
+spring 2 7 0.056 17.2
+cord 7 8 0.088
+spring 8 3 0.106 16.6
+cord 6 5 1.046
+cord 4 1 0.895
+cord 9 8 0.785
+cord 7 3 0.81
+cord 4 8 0.932
+cord 10 8 1.08
+
+puzzle Night 133
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.132 -0 ring -0.708 -1.045 0.02
+hook 0 0
+lamp 0.064 -1.224 0 ring 0 -1.145 0
+hook 0.62 0
+lamp 0.457 -1.239 0 ring 0.53 -1.149 0.05
+knot -0.62 -0.568 -0
+knot -0.62 -0.732 -0
+hook -0.95 0.075
+knot 0.064 -0.675 0
+knot 0.546 -0.577 0
+knot 0.534 -0.666 0
+hook 0.449 0.094
+spring 0 6 0.105 22
+cord 6 7 0.163
+spring 7 1 0.084 31.1
+spring 2 9 0.108 20.5
+spring 9 3 0.117 22.7
+spring 4 10 0.089 17.6
+cord 10 11 0.09
+spring 11 5 0.083 16.7
+cord 8 7 0.906
+cord 6 1 0.602
+cord 12 11 0.759
+cord 10 5 0.788
+cord 1 9 0.913
+spring 9 5 0.46 8.5
+
+puzzle Night 134
+cuts 1
+hook 0 0
+lamp 0 -1.757 0 ring 0 -1.603 0
+knot 0 -0.563 0
+knot 0 -1.18 0
+knot 0 -1.282 0
+spring 0 2 0.056 20.5
+spring 2 3 0.079 18.8
+cord 3 4 0.102
+spring 4 1 0.051 20.5
+cord 2 4 0.719
+spring 3 1 0.529 22.3
+
+puzzle Night 135
+cuts 1
+hook 0 0
+lamp -0 -1.918 0 ring -0 -1.665 0
+knot -0 -0.434 0
+knot -0 -1.05 0
+knot -0 -1.234 0
+cord 0 2 0.433
+spring 2 3 0.093 19.5
+cord 3 4 0.183
+spring 4 1 0.092 16.6
+cord 2 4 0.82
+cord 3 1 0.897
+
+puzzle Night 136
+cuts 1
+hook 0 0
+lamp -0 -1.744 0 ring 0.197 -1.608 -0.027
+knot -0 -0.592 0
+knot -0 -0.703 0
+hook 0.356 -0.05
+knot -0 -1.178 0
+knot -0 -1.274 0
+hook -0.192 0.033
+hook 0.672 -0.003
+spring 0 2 0.105 21.7
+cord 2 3 0.11
+spring 3 5 0.077 23.4
+cord 5 6 0.095
+spring 6 1 0.099 24.1
+cord 4 3 0.826
+spring 2 1 1.09 14.2
+cord 7 6 1.318
+cord 5 1 0.597
+cord 8 3 1.063
+
+puzzle Night 137
+cuts 2
+hook 0 0
+lamp 0.018 -1.814 -0.001 ring 0.114 -1.658 -0.003
+knot 0.018 -0.772 -0.001
+knot 0.014 -0.378 -0
+knot 0.018 -0.472 -0.001
+hook 0.282 -0.008
+knot 0.018 -1.103 -0.001
+knot 0.018 -1.467 -0.001
+knot 0.018 -1.546 -0.001
+hook 0.734 -0.119
+spring 0 3 0.1 37
+cord 3 4 0.094
+spring 4 2 0.106 54.7
+spring 2 6 0.106 46.1
+spring 6 7 0.085 36.6
+cord 7 8 0.079
+spring 8 1 0.052 45.5
+cord 5 4 0.541
+cord 3 2 0.437
+cord 6 8 0.477
+cord 7 1 0.372
+cord 9 1 2.072
+
+puzzle Night 138
+cuts 2
+hook -0.42 0
+lamp -0.355 -1.226 -0.011 ring -0.239 -1.163 -0.03
+hook 0.42 0
+lamp 0.42 -1.354 0 ring 0.334 -1.139 0.045
+knot -0.376 -0.374 -0.007
+knot -0.355 -0.552 -0.011
+hook -0.094 -0.055
+knot 0.42 -0.656 0
+knot 0.42 -0.756 0
+hook 0.234 0.097
+spring 0 4 0.066 26.5
+cord 4 5 0.179
+spring 5 1 0.107 17.3
+spring 2 7 0.093 18.1
+cord 7 8 0.099
+spring 8 3 0.069 18.5
+spring 6 5 0.521 24.6
+cord 4 1 0.935
+cord 9 8 0.833
+cord 7 3 0.743
+cord 4 8 0.945
+cord 4 7 0.913
+
+puzzle Night 139
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.204 0 ring -0.207 -1.116 -0.023
+hook 0.42 0
+lamp 0.42 -1.109 -0 ring 0.53 -0.957 -0.037
+knot -0.42 -0.49 0
+knot -0.42 -0.604 0
+hook -0.063 0.037
+knot 0.42 -0.492 -0
+knot 0.42 -0.587 -0
+hook 0.642 -0.075
+hook 0.235 -0.072
+spring 0 4 0.099 26.1
+cord 4 5 0.113
+spring 5 1 0.05 17.9
+spring 2 7 0.07 24.2
+cord 7 8 0.094
+spring 8 3 0.105 23.5
+cord 6 5 0.767
+cord 4 1 0.768
+cord 9 8 0.653
+cord 7 3 0.677
+cord 5 7 0.915
+cord 4 7 0.887
+cord 10 5 0.963
+
+puzzle Night 140
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.236 -0 ring -0.609 -1.093 -0.025
+hook 0 0
+lamp 0.007 -1.428 0 ring 0.144 -1.246 0.007
+hook 0.62 0
+lamp 0.62 -1.328 -0 ring 0.736 -1.171 -0.015
+knot -0.62 -0.703 -0
+knot -0.62 -0.887 -0
+hook -0.895 -0.083
+knot 0.006 -0.719 0
+knot 0.007 -0.89 0
+hook 0.374 0.017
+knot 0.62 -0.639 -0
+knot 0.62 -0.817 -0
+hook 0.95 -0.044
+spring 0 6 0.119 17.5
+cord 6 7 0.183
+spring 7 1 0.095 38.6
+spring 2 9 0.114 16.5
+cord 9 10 0.17
+spring 10 3 0.065 20.7
+spring 4 12 0.111 19.3
+cord 12 13 0.178
+spring 13 5 0.085 23.1
+cord 8 7 0.955
+cord 6 1 0.626
+cord 11 10 0.963
+cord 9 3 0.778
+cord 14 13 0.957
+cord 12 5 0.721
+cord 1 9 0.866
+cord 10 13 0.695
+
+puzzle Night 141
+cuts 1
+hook 0 0
+lamp -0.008 -1.727 -0.002 ring -0.131 -1.559 -0.031
+knot -0.008 -1.222 -0.002
+knot -0.007 -0.606 -0.002
+knot -0.008 -0.748 -0.002
+hook -0.266 -0.064
+hook -0.849 -0.012
+spring 0 3 0.072 18.8
+cord 3 4 0.142
+spring 4 2 0.07 24.8
+spring 2 1 0.067 22.4
+cord 5 4 0.794
+cord 3 2 0.705
+cord 6 2 1.531
+
+puzzle Night 142
+cuts 1
+hook 0 0
+lamp 0 -2.043 0 ring 0 -1.843 0
+knot 0 -0.792 0
+knot 0 -0.519 0
+knot 0 -1.411 0
+knot 0 -1.5 0
+cord 0 3 0.519
+spring 3 2 0.097 59.3
+spring 2 4 0.104 19.8
+cord 4 5 0.089
+spring 5 1 0.071 20.8
+cord 2 5 0.743
+cord 4 1 0.69
+
+puzzle Night 143
+cuts 1
+hook 0 0
+lamp 0 -1.446 -0 ring 0 -1.28 -0
+knot 0 -0.451 -0
+knot 0 -0.817 -0
+knot 0 -0.898 -0
+hook -0.789 0.096
+spring 0 2 0.102 29.8
+spring 2 3 0.073 32.1
+cord 3 4 0.081
+spring 4 1 0.108 21.7
+cord 2 4 0.447
+cord 3 1 0.629
+cord 5 3 1.236
+
+puzzle Night 144
+cuts 2
+hook 0 0
+lamp 0 -1.802 -0 ring 0.088 -1.589 -0.032
+knot 0 -0.831 -0
+knot 0 -0.351 -0
+knot 0 -0.494 -0
+hook 0.186 -0.067
+knot 0 -1.304 -0
+knot 0 -1.393 -0
+hook -0.207 0.1
+hook 0.759 0.061
+spring 0 3 0.11 44.9
+cord 3 4 0.143
+spring 4 2 0.078 40.1
+spring 2 6 0.097 27.2
+cord 6 7 0.089
+spring 7 1 0.106 32.4
+cord 5 4 0.556
+cord 3 2 0.517
+cord 2 7 0.604
+cord 6 1 0.528
+cord 8 1 1.894
+cord 9 7 1.626
+
+puzzle Night 145
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.094 -0 ring -0.448 -1.005 0.031
+hook 0.42 0
+lamp 0.42 -1.215 0 ring 0.413 -1.043 -0.036
+knot -0.42 -0.494 -0
+knot -0.42 -0.665 -0
+hook -0.815 0.027
+knot 0.42 -0.497 0
+knot 0.42 -0.605 0
+hook 0.838 -0.109
+hook -0.95 0.115
+hook 0.184 -0.065
+spring 0 4 0.089 25.2
+cord 4 5 0.17
+spring 5 1 0.11 30.7
+spring 2 7 0.091 25.1
+cord 7 8 0.107
+spring 8 3 0.086 18.7
+cord 6 5 0.846
+cord 4 1 0.682
+cord 9 8 0.811
+cord 7 3 0.756
+cord 5 8 0.888
+cord 4 8 0.888
+cord 10 5 0.894
+cord 11 3 1.271
+
+puzzle Night 146
+cuts 3
+hook -0.42 0
+lamp -0.412 -1.318 0 ring -0.326 -1.092 0.005
+hook 0.42 0
+lamp 0.42 -1.416 -0 ring 0.24 -1.256 0.009
+knot -0.414 -0.503 0
+knot -0.412 -0.665 0
+hook -0.24 0.01
+knot 0.42 -0.635 -0
+knot 0.42 -0.762 -0
+hook 0.157 -0.018
+hook -0.119 0.026
+spring 0 4 0.051 21.6
+cord 4 5 0.162
+spring 5 1 0.112 17.2
+spring 2 7 0.053 17.5
+cord 7 8 0.126
+spring 8 3 0.095 17.5
+cord 6 5 0.687
+cord 4 1 0.815
+cord 9 8 0.83
+cord 7 3 0.822
+cord 5 3 1.207
+cord 10 8 1.021
+
+puzzle Night 147
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.348 0 ring -0.455 -1.19 0.047
+hook 0 0
+lamp -0 -1.2 -0 ring 0.12 -1.062 -0.003
+hook 0.62 0
+lamp 0.616 -1.282 0.001 ring 0.546 -1.099 0.025
+knot -0.62 -0.652 0
+knot -0.62 -0.814 0
+hook -0.219 0.115
+knot -0 -0.581 -0
+knot -0 -0.732 -0
+hook 0.341 -0.008
+knot 0.616 -0.666 0.001
+knot 0.616 -0.801 0.001
+hook 0.471 0.05
+spring 0 6 0.086 18
+cord 6 7 0.161
+spring 7 1 0.099 22.5
+spring 2 9 0.1 21.2
+cord 9 10 0.151
+spring 10 3 0.067 24.5
+spring 4 12 0.074 16.7
+cord 12 13 0.135
+spring 13 5 0.099 25.8
+cord 8 7 0.935
+cord 6 1 0.777
+cord 11 10 0.876
+cord 9 3 0.654
+cord 14 13 0.816
+cord 12 5 0.715
+cord 7 9 0.755
+cord 10 5 0.889
+
+puzzle Night 148
+cuts 1
+hook 0 0
+lamp 0.017 -1.861 0.001 ring 0.092 -1.705 -0.009
+knot 0.017 -1.331 0.001
+knot 0.015 -0.598 0.001
+knot 0.017 -0.677 0.001
+hook 0.156 0.006
+hook 0.312 -0.061
+spring 0 3 0.063 17.3
+cord 3 4 0.079
+spring 4 2 0.102 18.1
+spring 2 1 0.072 21.4
+spring 5 4 0.571 9.7
+cord 3 2 0.766
+cord 6 4 0.864
+
+puzzle Night 149
+cuts 1
+hook 0 0
+lamp -0.011 -1.86 -0.007 ring 0.084 -1.669 0.02
+knot -0.011 -1.385 -0.007
+knot -0.011 -0.639 -0.007
+knot -0.011 -0.733 -0.007
+hook 0.218 0.051
+hook -0.153 -0.097
+spring 0 3 0.074 17
+cord 3 4 0.093
+spring 4 2 0.066 16.7
+spring 2 1 0.101 26.2
+cord 5 4 0.905
+cord 3 2 0.745
+spring 6 3 0.602 13.6
+
+puzzle Night 150
+cuts 1
+hook 0 0
+lamp -0.037 -1.699 -0.015 ring -0.11 -1.564 -0.044
+knot -0.037 -1.203 -0.015
+knot -0.031 -0.556 -0.012
+knot -0.037 -0.661 -0.015
+hook -0.301 -0.12
+spring 0 3 0.074 18.9
+cord 3 4 0.105
+spring 4 2 0.097 21.2
+spring 2 1 0.066 22.8
+spring 5 4 0.663 24.7
+cord 3 2 0.648
+
+puzzle Night 151
+cuts 2
+hook 0 0
+lamp -0 -1.664 -0 ring 0.048 -1.464 -0.028
+knot -0 -0.806 -0
+knot -0 -0.411 -0
+knot -0 -0.502 -0
+hook 0.164 -0.095
+knot -0 -1.169 -0
+knot -0 -1.27 -0
+hook -0.542 -0.046
+hook 0.521 -0.106
+spring 0 3 0.083 33
+cord 3 4 0.091
+spring 4 2 0.064 43.4
+spring 2 6 0.097 38.2
+cord 6 7 0.101
+spring 7 1 0.081 31.3
+cord 5 4 0.599
+cord 3 2 0.408
+cord 2 7 0.504
+cord 6 1 0.513
+cord 8 1 1.821
+cord 9 1 1.811
+
+puzzle Night 152
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.165 -0 ring -0.346 -0.984 -0.004
+hook 0.42 0
+lamp 0.42 -1.179 0 ring 0.461 -1.116 -0.004
+knot -0.42 -0.543 -0
+knot -0.42 -0.66 -0
+hook -0.218 -0.01
+knot 0.42 -0.613 0
+knot 0.42 -0.697 0
+hook 0.659 -0.06
+hook 0.252 0.078
+spring 0 4 0.051 20.8
+cord 4 5 0.117
+spring 5 1 0.055 20.8
+spring 2 7 0.073 18.9
+cord 7 8 0.084
+spring 8 3 0.106 18.8
+cord 6 5 0.766
+cord 4 1 0.623
+cord 9 8 0.78
+spring 7 3 0.327 11.5
+cord 5 7 0.857
+cord 4 7 0.882
+cord 10 8 0.793
+
+puzzle Night 153
+cuts 3
+hook -0.42 0
+lamp -0.322 -1.366 0.005 ring -0.541 -1.243 0.042
+hook 0.42 0
+lamp 0.277 -1.221 0.001 ring 0.149 -1.133 0.004
+knot -0.316 -0.631 0.004
+knot -0.322 -0.748 0.005
+hook -0.787 0.085
+knot 0.311 -0.526 0.001
+knot 0.277 -0.689 0.001
+hook 0.246 0.068
+spring 0 4 0.064 17
+cord 4 5 0.117
+spring 5 1 0.105 19.1
+spring 2 7 0.062 21.5
+cord 7 8 0.167
+spring 8 3 0.056 20.6
+cord 6 5 0.884
+cord 4 1 0.779
+cord 9 8 0.758
+cord 7 3 0.728
+spring 4 8 0.506 23.2
+
+puzzle Night 154
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.372 -0 ring -0.458 -1.219 0.058
+hook 0 0
+lamp 0.017 -1.118 0.004 ring 0.174 -0.996 0.044
+hook 0.62 0
+lamp 0.62 -1.307 -0 ring 0.775 -1.167 -0.039
+knot -0.62 -0.505 -0
+knot -0.62 -0.695 -0
+hook -0.288 0.118
+knot 0.012 -0.492 0.003
+knot 0.017 -0.681 0.004
+hook 0.424 0.108
+knot 0.62 -0.517 -0
+knot 0.62 -0.715 -0
+hook 0.95 -0.083
+spring 0 6 0.085 24.2
+cord 6 7 0.189
+spring 7 1 0.079 16.4
+spring 2 9 0.067 23.1
+cord 9 10 0.189
+spring 10 3 0.079 27.4
+spring 4 12 0.102 24.6
+cord 12 13 0.198
+spring 13 5 0.11 20.3
+cord 8 7 0.86
+cord 6 1 0.927
+cord 11 10 0.8
+cord 9 3 0.68
+cord 14 13 0.843
+cord 12 5 0.853
+cord 7 3 0.849
+cord 10 12 0.726
+
+puzzle Night 155
+cuts 1
+hook 0 0
+lamp 0.003 -1.851 0 ring 0.035 -1.707 0.004
+knot 0.001 -0.661 0
+knot 0.002 -1.294 0
+knot 0.003 -1.422 0
+hook 0.211 0.024
+spring 0 2 0.09 18
+spring 2 3 0.065 17.7
+cord 3 4 0.127
+spring 4 1 0.074 24.8
+cord 2 4 0.854
+spring 3 1 0.492 15.6
+cord 5 4 1.437
+
+puzzle Night 156
+cuts 1
+hook 0 0
+lamp -0.027 -1.781 0.012 ring -0.075 -1.628 0.033
+knot -0.013 -0.628 0.006
+knot -0.014 -0.724 0.006
+knot -0.023 -1.127 0.01
+knot -0.027 -1.318 0.012
+hook 0.242 0.055
+hook -0.267 0.119
+spring 0 2 0.116 18.7
+cord 2 3 0.095
+spring 3 4 0.058 26.5
+cord 4 5 0.19
+spring 5 1 0.099 26.9
+cord 6 3 0.815
+spring 7 5 1.287 18.9
+cord 2 1 1.189
+cord 4 1 0.671
+
+puzzle Night 157
+cuts 1
+hook 0 0
+lamp -0.082 -1.582 -0.002 ring 0.04 -1.433 -0.032
+knot -0.082 -1.048 -0.002
+knot -0.084 -0.432 -0.001
+knot -0.082 -0.546 -0.002
+hook 0.161 -0.063
+hook -0.78 0.005
+hook 0.356 -0.022
+spring 0 3 0.103 26.8
+cord 3 4 0.113
+spring 4 2 0.104 25.1
+spring 2 1 0.076 21.4
+cord 5 4 0.601
+cord 3 2 0.632
+spring 6 3 0.685 16.7
+cord 7 1 1.707
+
+puzzle Night 158
+cuts 2
+hook 0 0
+lamp -0 -1.666 0 ring -0.052 -1.47 0.017
+knot -0 -0.869 0
+knot -0 -0.446 0
+knot -0 -0.584 0
+hook -0.403 -0.019
+knot -0 -1.181 0
+knot -0 -1.273 0
+hook -0.176 0.056
+hook 0.164 -0.112
+spring 0 3 0.051 27.3
+cord 3 4 0.137
+spring 4 2 0.051 44.4
+spring 2 6 0.113 46.2
+cord 6 7 0.092
+spring 7 1 0.051 28.7
+cord 5 4 0.743
+cord 3 2 0.447
+cord 2 7 0.405
+cord 6 1 0.511
+cord 8 4 0.668
+cord 9 6 1.261
+
+puzzle Night 159
+cuts 2
+hook -0.42 0
+lamp -0.41 -1.428 0.001 ring -0.314 -1.186 0.006
+hook 0.42 0
+lamp 0.42 -1.393 -0 ring 0.41 -1.146 -0.002
+knot -0.412 -0.699 0
+knot -0.41 -0.844 0.001
+hook -0.195 0.012
+knot 0.42 -0.588 -0
+knot 0.42 -0.749 -0
+hook 0.243 0.006
+hook 0.055 0.084
+hook 0.575 -0.015
+spring 0 4 0.105 16.4
+cord 4 5 0.145
+spring 5 1 0.089 19.9
+spring 2 7 0.056 19.2
+cord 7 8 0.16
+spring 8 3 0.109 18.2
+cord 6 5 0.871
+cord 4 1 0.753
+cord 9 8 0.805
+cord 7 3 0.805
+cord 4 8 0.905
+cord 5 8 0.876
+cord 10 3 1.494
+cord 11 8 0.806
+
+puzzle Night 160
+cuts 3
+hook -0.42 0
+lamp -0.398 -1.308 -0 ring -0.264 -1.206 0
+hook 0.42 0
+lamp 0.381 -1.366 -0 ring 0.234 -1.25 0.009
+knot -0.403 -0.655 -0
+knot -0.398 -0.83 -0
+hook -0.151 -0.043
+knot 0.404 -0.563 -0
+knot 0.399 -0.748 -0
+hook 0.104 0.02
+spring 0 4 0.075 17.9
+cord 4 5 0.174
+spring 5 1 0.073 23.4
+spring 2 7 0.071 20.4
+cord 7 8 0.185
+spring 8 3 0.063 17.3
+cord 6 5 0.893
+cord 4 1 0.653
+cord 9 8 0.912
+cord 7 3 0.857
+spring 5 3 0.909 9.2
+cord 5 7 0.852
+
+puzzle Night 161
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.085 -0 ring -0.74 -0.986 -0.005
+hook 0 0
+lamp -0.01 -1.106 -0.001 ring -0.081 -1.004 -0.015
+hook 0.62 0
+lamp 0.622 -1.402 -0 ring 0.62 -1.188 -0.02
+knot -0.62 -0.486 -0
+knot -0.62 -0.644 -0
+hook -0.95 -0.013
+knot -0.008 -0.388 -0.001
+knot -0.01 -0.472 -0.001
+hook -0.28 -0.02
+knot 0.622 -0.692 -0
+knot 0.622 -0.8 -0
+hook 0.889 -0.039
+spring 0 6 0.063 24.1
+cord 6 7 0.157
+spring 7 1 0.099 28.7
+spring 2 9 0.107 34.9
+cord 9 10 0.083
+spring 10 3 0.052 16.9
+spring 4 12 0.118 17.6
+cord 12 13 0.107
+spring 13 5 0.12 20.3
+cord 8 7 0.784
+cord 6 1 0.658
+cord 11 10 0.544
+cord 9 3 0.807
+cord 14 13 0.844
+cord 12 5 0.805
+cord 7 10 0.728
+cord 3 5 0.725
+
+puzzle Night 162
+cuts 1
+hook 0 0
+lamp -0 -1.179 0 ring -0 -1.03 0
+knot -0 -0.326 0
+knot -0 -0.673 0
+knot -0 -0.759 0
+hook -0.644 0.018
+hook 0.845 -0.02
+spring 0 2 0.066 40
+spring 2 3 0.068 34.3
+cord 3 4 0.085
+spring 4 1 0.053 25.4
+cord 2 4 0.433
+cord 3 1 0.505
+cord 5 2 0.74
+cord 6 3 1.156
+
+puzzle Night 163
+cuts 1
+hook 0 0
+lamp 0 -1.545 -0 ring 0 -1.359 -0
+knot 0 -0.358 -0
+knot 0 -1.029 -0
+knot 0 -1.142 -0
+hook -0.797 0.039
+spring 0 2 0.073 36.5
+spring 2 3 0.117 17.6
+cord 3 4 0.113
+spring 4 1 0.103 31.5
+cord 2 4 0.785
+cord 3 1 0.516
+cord 5 2 0.969
+
+puzzle Night 164
+cuts 1
+hook 0 0
+lamp 0.011 -1.483 0.003 ring 0.123 -1.344 0.035
+knot 0.011 -0.955 0.003
+knot 0.008 -0.363 0.002
+knot 0.011 -0.494 0.003
+hook 0.26 0.075
+hook -0.245 -0.011
+hook -0.95 -0.08
+spring 0 3 0.072 34.2
+cord 3 4 0.13
+spring 4 2 0.089 25.9
+spring 2 1 0.081 22
+cord 5 4 0.557
+cord 3 2 0.592
+cord 6 1 1.559
+cord 7 1 1.883
+
+puzzle Night 165
+cuts 2
+hook 0 0
+lamp 0.041 -1.736 0.026 ring 0.075 -1.578 0.047
+knot 0.041 -0.851 0.026
+knot 0.029 -0.33 0.019
+knot 0.041 -0.452 0.026
+hook 0.159 0.1
+knot 0.041 -1.241 0.026
+knot 0.041 -1.368 0.026
+hook -0.456 0.066
+spring 0 3 0.087 33.1
+cord 3 4 0.123
+spring 4 2 0.059 30.6
+spring 2 6 0.096 34.8
+cord 6 7 0.126
+spring 7 1 0.104 37.1
+spring 5 4 0.323 19.2
+cord 3 2 0.546
+cord 2 7 0.56
+cord 6 1 0.511
+cord 8 3 0.677
+
+puzzle Night 166
+cuts 2
+hook -0.42 0
+lamp -0.427 -1.161 0.002 ring -0.566 -0.986 0.033
+hook 0.42 0
+lamp 0.427 -1.196 0.002 ring 0.564 -1.005 0.04
+knot -0.426 -0.496 0.001
+knot -0.427 -0.615 0.002
+hook -0.722 0.068
+knot 0.425 -0.412 0.001
+knot 0.427 -0.589 0.002
+hook 0.848 -0.02
+hook 0.674 0.071
+spring 0 4 0.067 23.2
+cord 4 5 0.119
+spring 5 1 0.093 21.6
+spring 2 7 0.055 27.8
+cord 7 8 0.176
+spring 8 3 0.059 17.9
+cord 6 5 0.685
+cord 4 1 0.699
+cord 9 8 0.735
+cord 7 3 0.798
+cord 4 7 0.92
+cord 10 8 0.642
+
+puzzle Night 167
+cuts 3
+hook -0.42 0
+lamp -0.375 -1.08 -0 ring -0.448 -0.968 -0.044
+hook 0.42 0
+lamp 0.347 -1.438 -0 ring 0.21 -1.35 -0.004
+knot -0.375 -0.527 -0
+knot -0.375 -0.691 -0
+hook -0.562 -0.098
+knot 0.359 -0.67 -0
+knot 0.347 -0.801 -0
+hook 0.224 0.022
+spring 0 4 0.101 24.7
+cord 4 5 0.163
+spring 5 1 0.056 29.5
+spring 2 7 0.107 17.5
+cord 7 8 0.131
+spring 8 3 0.074 17.4
+cord 6 5 0.758
+cord 4 1 0.576
+cord 9 8 0.937
+cord 7 3 0.787
+spring 4 8 0.674 9.7
+cord 4 7 0.935
+
+puzzle Night 168
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.094 -0 ring -0.522 -0.946 0.03
+hook 0 0
+lamp 0 -1.363 0 ring -0.034 -1.168 0.019
+hook 0.62 0
+lamp 0.62 -1.096 -0 ring 0.67 -1.035 0.016
+knot -0.62 -0.418 -0
+knot -0.62 -0.545 -0
+hook -0.446 0.053
+knot 0 -0.735 0
+knot 0 -0.859 0
+hook -0.174 0.044
+knot 0.62 -0.503 -0
+knot 0.62 -0.697 -0
+hook 0.873 0.039
+spring 0 6 0.091 31.2
+cord 6 7 0.127
+spring 7 1 0.052 19.7
+spring 2 9 0.116 16.5
+cord 9 10 0.124
+spring 10 3 0.061 22.1
+spring 4 12 0.061 23.1
+cord 12 13 0.194
+spring 13 5 0.11 23.5
+cord 8 7 0.617
+cord 6 1 0.715
+cord 11 10 0.935
+cord 9 3 0.671
+cord 14 13 0.765
+spring 12 5 0.428 18.4
+cord 1 3 0.723
+cord 9 13 0.708
+
+puzzle Night 169
+cuts 1
+hook 0 0
+lamp -0.012 -1.679 0 ring 0.047 -1.516 0.013
+knot -0.012 -0.833 0
+knot -0.01 -0.432 0
+knot -0.012 -0.532 0
+hook -0.285 0.008
+knot -0.012 -1.211 0
+knot -0.012 -1.292 0
+hook 0.219 0.059
+spring 0 3 0.068 28.3
+cord 3 4 0.1
+spring 4 2 0.064 38.9
+spring 2 6 0.104 37.3
+cord 6 7 0.081
+spring 7 1 0.09 31.2
+cord 5 4 0.598
+spring 3 2 0.319 14.7
+cord 8 7 1.371
+cord 6 1 0.468
+
+puzzle Night 170
+cuts 1
+hook 0 0
+lamp -0.02 -1.775 -0.003 ring -0.221 -1.599 -0.035
+knot -0.02 -1.338 -0.003
+knot -0.015 -0.475 -0.002
+knot -0.02 -0.657 -0.003
+hook -0.422 -0.067
+hook 0.479 -0.097
+spring 0 3 0.083 25.3
+cord 3 4 0.182
+spring 4 2 0.099 17.2
+spring 2 1 0.054 25.6
+cord 5 4 0.773
+cord 3 2 0.898
+cord 6 3 0.768
+
+puzzle Night 171
+cuts 1
+hook 0 0
+lamp 0 -1.593 0 ring 0 -1.476 0
+knot 0 -0.457 0
+knot 0 -0.916 0
+knot 0 -1.029 0
+hook 0.224 0.097
+spring 0 2 0.114 30.3
+spring 2 3 0.089 25.7
+cord 3 4 0.113
+spring 4 1 0.103 19.2
+cord 2 4 0.572
+spring 3 1 0.626 18.8
+cord 5 1 1.73
+
+puzzle Night 172
+cuts 2
+hook 0 0
+lamp -0.018 -1.783 -0.001 ring -0.14 -1.667 -0.008
+knot -0.018 -0.799 -0.001
+knot -0.013 -0.352 -0.001
+knot -0.018 -0.489 -0.001
+hook -0.358 -0.021
+knot -0.018 -1.073 -0.001
+knot -0.018 -1.389 -0.001
+knot -0.018 -1.49 -0.001
+hook -0.692 0.038
+spring 0 3 0.119 44.7
+cord 3 4 0.137
+spring 4 2 0.086 47.5
+spring 2 6 0.088 55.8
+spring 6 7 0.088 44.7
+cord 7 8 0.101
+spring 8 1 0.056 41.4
+cord 5 4 0.597
+cord 3 2 0.483
+cord 6 8 0.464
+cord 7 1 0.46
+cord 9 7 1.644
+
+puzzle Night 173
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.133 0 ring -0.587 -1.02 0.013
+hook 0.42 0
+lamp 0.414 -1.479 -0.001 ring 0.28 -1.229 -0.024
+knot -0.42 -0.442 0
+knot -0.42 -0.621 0
+hook -0.842 0.031
+knot 0.415 -0.663 -0.001
+knot 0.414 -0.788 -0.001
+hook 0.2 -0.047
+spring 0 4 0.064 27
+cord 4 5 0.179
+spring 5 1 0.067 22
+spring 2 7 0.08 17
+cord 7 8 0.125
+spring 8 3 0.103 16.7
+cord 6 5 0.784
+cord 4 1 0.756
+cord 9 8 0.818
+cord 7 3 0.87
+cord 1 3 0.989
+cord 5 8 0.883
+
+puzzle Night 174
+cuts 3
+hook -0.42 0
+lamp -0.408 -1.195 -0 ring -0.475 -1.083 0.009
+hook 0.42 0
+lamp 0.403 -1.517 0 ring 0.174 -1.403 0.001
+knot -0.408 -0.624 -0
+knot -0.408 -0.795 -0
+hook -0.686 0.029
+knot 0.406 -0.703 0
+knot 0.403 -0.849 0
+hook 0.148 0.1
+hook -0.259 -0.047
+spring 0 4 0.102 19.7
+cord 4 5 0.171
+spring 5 1 0.1 32.7
+spring 2 7 0.11 17.1
+cord 7 8 0.146
+spring 8 3 0.09 17
+cord 6 5 0.851
+cord 4 1 0.614
+cord 9 8 0.971
+cord 7 3 0.846
+cord 1 8 1
+cord 4 8 0.842
+cord 10 5 0.873
+
+puzzle Night 175
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.151 0 ring -0.436 -1.044 -0.018
+hook 0 0
+lamp 0.002 -1.051 -0.001 ring 0.09 -0.901 -0.026
+hook 0.62 0
+lamp 0.62 -1.062 -0 ring 0.734 -0.994 -0.036
+knot -0.62 -0.353 0
+knot -0.62 -0.487 0
+hook -0.298 -0.031
+knot 0.002 -0.546 -0.001
+knot 0.002 -0.669 -0.001
+hook 0.231 -0.067
+knot 0.62 -0.44 -0
+knot 0.62 -0.527 -0
+hook 0.792 -0.054
+spring 0 6 0.064 35.3
+cord 6 7 0.133
+spring 7 1 0.114 17.9
+spring 2 9 0.073 21.4
+cord 9 10 0.122
+spring 10 3 0.089 33.5
+spring 4 12 0.116 31.5
+cord 12 13 0.086
+spring 13 5 0.074 19.3
+cord 8 7 0.624
+cord 6 1 0.869
+cord 11 10 0.71
+cord 9 3 0.539
+cord 14 13 0.585
+spring 12 5 0.566 16.2
+cord 7 9 0.646
+cord 3 13 0.844
+
+puzzle Night 176
+cuts 1
+hook 0 0
+lamp 0.135 -1.804 -0.001 ring -0.029 -1.69 0.005
+knot 0.135 -1.188 -0.001
+knot 0.135 -0.474 -0.001
+knot 0.135 -0.582 -0.001
+hook -0.319 0.016
+hook 0.565 -0.003
+spring 0 3 0.082 20
+cord 3 4 0.107
+spring 4 2 0.119 20.5
+spring 2 1 0.12 19.8
+cord 5 4 0.82
+cord 3 2 0.738
+spring 6 3 0.443 17.1
+
+puzzle Night 177
+cuts 1
+hook 0 0
+lamp -0 -2.031 0 ring 0.141 -1.785 0.05
+knot -0 -0.702 0
+knot -0 -0.513 0
+knot -0 -1.178 0
+knot -0 -1.372 0
+hook 0.325 0.116
+hook -0.188 0.106
+spring 0 3 0.109 26.2
+cord 3 2 0.188
+spring 2 4 0.115 28.2
+cord 4 5 0.193
+spring 5 1 0.07 16.7
+cord 6 5 1.469
+cord 4 1 0.938
+cord 7 2 0.801
+
+puzzle Night 178
+cuts 1
+hook 0 0
+lamp -0.035 -1.553 -0.018 ring -0.071 -1.443 -0.037
+knot -0.035 -1.112 -0.018
+knot -0.028 -0.443 -0.015
+knot -0.035 -0.541 -0.018
+hook -0.162 -0.086
+hook -0.729 -0.071
+spring 0 3 0.051 20.8
+cord 3 4 0.097
+spring 4 2 0.079 20.1
+spring 2 1 0.082 27.3
+spring 5 4 0.402 14.6
+cord 3 2 0.669
+cord 6 2 1.484
+
+puzzle Night 179
+cuts 2
+hook 0 0
+lamp 0.036 -1.569 -0.005 ring 0.084 -1.425 -0.01
+knot 0.036 -0.769 -0.005
+knot 0.025 -0.289 -0.003
+knot 0.037 -0.414 -0.005
+hook 0.229 -0.028
+knot 0.036 -1.101 -0.005
+knot 0.036 -1.202 -0.005
+hook -0.649 -0.053
+spring 0 3 0.105 49.3
+cord 3 4 0.125
+spring 4 2 0.088 38
+spring 2 6 0.076 39.9
+cord 6 7 0.101
+spring 7 1 0.072 33.1
+spring 5 4 0.379 23.9
+cord 3 2 0.479
+cord 2 7 0.493
+cord 6 1 0.495
+cord 8 1 1.768
+
+puzzle Night 180
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.128 0 ring -0.437 -0.963 -0.043
+hook 0.42 0
+lamp 0.429 -1.223 0.002 ring 0.464 -1.029 0.02
+knot -0.42 -0.417 0
+knot -0.42 -0.51 0
+hook -0.564 -0.08
+knot 0.428 -0.658 0.002
+knot 0.429 -0.796 0.002
+hook 0.674 0.059
+spring 0 4 0.071 29.6
+cord 4 5 0.093
+spring 5 1 0.064 17.7
+spring 2 7 0.057 16.4
+cord 7 8 0.138
+spring 8 3 0.073 27.7
+cord 6 5 0.576
+cord 4 1 0.754
+cord 9 8 0.834
+cord 7 3 0.595
+cord 5 7 0.869
+cord 1 3 0.906
+
+puzzle Night 181
+cuts 3
+hook -0.42 0
+lamp -0.411 -1.297 -0 ring -0.487 -1.177 0.045
+hook 0.42 0
+lamp 0.419 -1.365 -0.001 ring 0.181 -1.287 0.002
+knot -0.411 -0.509 -0
+knot -0.411 -0.645 -0
+hook -0.575 0.073
+knot 0.419 -0.588 -0.001
+knot 0.419 -0.73 -0.001
+hook 0.747 -0.025
+spring 0 4 0.084 24.1
+cord 4 5 0.136
+spring 5 1 0.086 17.4
+spring 2 7 0.111 20.6
+cord 7 8 0.142
+spring 8 3 0.091 18.1
+cord 6 5 0.726
+cord 4 1 0.849
+cord 9 8 0.801
+cord 7 3 0.817
+cord 1 7 1.139
+cord 4 8 0.859
+
+puzzle Night 182
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.168 0 ring -0.553 -1.053 0.038
+hook 0 0
+lamp 0 -1.266 0 ring 0.107 -1.12 -0.011
+hook 0.62 0
+lamp 0.62 -1.325 0 ring 0.741 -1.264 0.035
+knot -0.62 -0.564 0
+knot -0.62 -0.673 0
+hook -0.465 0.087
+knot 0 -0.708 0
+knot 0 -0.873 0
+hook 0.299 -0.032
+knot 0.62 -0.679 0
+knot 0.62 -0.837 0
+hook 0.896 0.079
+spring 0 6 0.111 22.5
+cord 6 7 0.109
+spring 7 1 0.092 24.4
+spring 2 9 0.117 17.3
+cord 9 10 0.164
+spring 10 3 0.072 30.6
+spring 4 12 0.101 17.6
+cord 12 13 0.157
+spring 13 5 0.119 18.9
+cord 8 7 0.794
+cord 6 1 0.685
+cord 11 10 0.951
+cord 9 3 0.626
+cord 14 13 0.928
+spring 12 5 0.443 14
+cord 1 9 0.85
+cord 10 13 0.707
+
+puzzle Night 183
+cuts 1
+hook 0 0
+lamp 0.026 -1.512 -0.004 ring 0.067 -1.4 -0.011
+knot 0.026 -0.982 -0.004
+knot 0.022 -0.424 -0.004
+knot 0.026 -0.508 -0.004
+hook 0.166 -0.028
+hook -0.285 -0.056
+spring 0 3 0.05 23.5
+cord 3 4 0.084
+spring 4 2 0.071 23.4
+spring 2 1 0.073 21.5
+spring 5 4 0.457 23.9
+cord 3 2 0.558
+cord 6 3 0.632
+
+puzzle Night 184
+cuts 1
+hook 0 0
+lamp 0 -2.038 0 ring 0.033 -1.798 0.007
+knot 0 -0.758 0
+knot 0 -0.404 0
+knot 0 -1.243 0
+knot 0 -1.35 0
+hook 0.275 0.055
+spring 0 3 0.12 37.3
+spring 3 2 0.06 35.4
+spring 2 4 0.063 24.1
+cord 4 5 0.106
+spring 5 1 0.11 17
+cord 2 5 0.685
+cord 4 1 0.851
+cord 6 5 1.395
+
+puzzle Night 185
+cuts 1
+hook 0 0
+lamp 0.018 -1.817 -0.003 ring -0.176 -1.636 0.023
+knot 0.018 -1.36 -0.003
+knot 0.018 -0.644 -0.003
+knot 0.018 -0.749 -0.003
+hook -0.415 0.055
+hook 0.643 -0.118
+hook -0.24 -0.094
+spring 0 3 0.096 18.4
+cord 3 4 0.104
+spring 4 2 0.098 19.5
+spring 2 1 0.067 25.2
+cord 5 4 0.886
+cord 3 2 0.766
+cord 6 3 0.905
+cord 7 3 0.735
+
+puzzle Night 186
+cuts 2
+hook 0 0
+lamp 0 -1.784 -0 ring 0.109 -1.614 -0.007
+knot 0 -0.83 -0
+knot 0 -0.315 -0
+knot 0 -0.45 -0
+hook 0.331 -0.021
+knot 0 -1.299 -0
+knot 0 -1.406 -0
+hook -0.357 0.013
+hook 0.72 -0.101
+spring 0 3 0.051 40.9
+cord 3 4 0.135
+spring 4 2 0.057 30.3
+spring 2 6 0.106 28.2
+cord 6 7 0.107
+spring 7 1 0.117 37.6
+cord 5 4 0.599
+cord 3 2 0.516
+cord 2 7 0.639
+cord 6 1 0.574
+cord 8 2 0.998
+cord 9 7 1.645
+
+puzzle Night 187
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.505 -0 ring -0.574 -1.305 -0.049
+hook 0.42 0
+lamp 0.407 -1.114 0.002 ring 0.316 -0.971 0.015
+knot -0.42 -0.671 -0
+knot -0.42 -0.844 -0
+hook -0.736 -0.1
+knot 0.41 -0.539 0.001
+knot 0.407 -0.684 0.002
+hook 0.196 0.032
+spring 0 4 0.07 17
+cord 4 5 0.172
+spring 5 1 0.095 17.3
+spring 2 7 0.102 22
+cord 7 8 0.145
+spring 8 3 0.115 31.1
+cord 6 5 0.945
+cord 4 1 0.932
+cord 9 8 0.717
+cord 7 3 0.624
+cord 4 8 0.859
+cord 1 8 1.198
+
+puzzle Night 188
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.371 0 ring -0.259 -1.238 0.006
+hook 0.42 0
+lamp 0.42 -1.194 -0 ring 0.54 -1.057 0.033
+knot -0.42 -0.661 0
+knot -0.42 -0.856 0
+hook -0.679 -0.037
+knot 0.42 -0.475 -0
+knot 0.42 -0.636 -0
+hook 0.678 0.069
+hook -0.219 -0.032
+hook 0.196 0.026
+spring 0 4 0.064 17.1
+cord 4 5 0.195
+spring 5 1 0.092 23.2
+spring 2 7 0.056 24.3
+cord 7 8 0.16
+spring 8 3 0.081 20.6
+cord 6 5 0.923
+cord 4 1 0.728
+cord 9 8 0.753
+cord 7 3 0.78
+cord 1 3 0.954
+cord 5 7 0.992
+cord 10 3 1.446
+cord 11 5 1.12
+
+puzzle Night 189
+cuts 3
+hook -0.62 0
+lamp -0.636 -1.168 0.016 ring -0.692 -1.083 0.04
+hook 0 0
+lamp -0.035 -1.237 0.001 ring -0.126 -1.096 0.044
+hook 0.62 0
+lamp 0.62 -1.418 0 ring 0.757 -1.209 0.023
+knot -0.63 -0.555 0.013
+knot -0.636 -0.675 0.016
+hook -0.797 0.097
+knot -0.015 -0.525 0
+knot -0.02 -0.696 0
+hook -0.305 0.104
+knot 0.62 -0.664 0
+knot 0.62 -0.801 0
+hook 0.95 0.054
+spring 0 6 0.112 19.7
+cord 6 7 0.12
+spring 7 1 0.083 24
+spring 2 9 0.113 24
+cord 9 10 0.171
+spring 10 3 0.112 22.2
+spring 4 12 0.081 17.5
+cord 12 13 0.137
+spring 13 5 0.114 19.5
+spring 8 7 0.587 16.4
+cord 6 1 0.665
+cord 11 10 0.812
+cord 9 3 0.743
+cord 14 13 0.897
+cord 12 5 0.798
+cord 6 3 0.904
+cord 9 12 0.701
+
+puzzle Night 190
+cuts 1
+hook 0 0
+lamp -0 -1.571 0 ring -0 -1.462 0
+knot -0 -0.427 0
+knot -0 -0.988 0
+knot -0 -1.09 0
+hook -0.147 0.055
+spring 0 2 0.087 30.6
+spring 2 3 0.071 20.8
+cord 3 4 0.101
+spring 4 1 0.079 21.1
+cord 2 4 0.689
+spring 3 1 0.501 16.6
+cord 5 2 0.551
+
+puzzle Night 191
+cuts 1
+hook 0 0
+lamp 0.009 -2.002 0.003 ring 0.103 -1.697 0.041
+knot 0.004 -0.698 0.002
+knot 0.003 -0.492 0.001
+knot 0.007 -1.146 0.003
+knot 0.009 -1.308 0.003
+hook 0.239 0.096
+hook -0.863 -0.063
+spring 0 3 0.074 24.5
+cord 3 2 0.205
+spring 2 4 0.114 29.4
+cord 4 5 0.161
+spring 5 1 0.117 16.6
+cord 6 5 1.331
+cord 4 1 0.856
+cord 7 5 1.678
+
+puzzle Night 192
+cuts 1
+hook 0 0
+lamp -0.023 -1.485 -0.005 ring 0.122 -1.376 0.047
+knot -0.023 -1.057 -0.005
+knot -0.009 -0.428 -0.002
+knot -0.012 -0.574 -0.003
+hook 0.257 0.097
+hook -0.328 -0.072
+spring 0 3 0.084 28.1
+cord 3 4 0.146
+spring 4 2 0.112 25.1
+spring 2 1 0.104 30.4
+cord 5 4 0.644
+cord 3 2 0.699
+spring 6 2 1.024 9.5
+
+puzzle Night 193
+cuts 2
+hook 0 0
+lamp -0 -1.756 0 ring 0.046 -1.59 -0.018
+knot -0 -0.953 0
+knot -0 -0.441 0
+knot -0 -0.519 0
+hook 0.329 -0.03
+knot -0 -1.291 0
+knot -0 -1.378 0
+hook -0.157 -0.038
+hook 0.538 -0.102
+spring 0 3 0.098 31.4
+cord 3 4 0.077
+spring 4 2 0.067 28.3
+spring 2 6 0.086 40.6
+cord 6 7 0.086
+spring 7 1 0.104 35.7
+cord 5 4 0.648
+cord 3 2 0.581
+cord 2 7 0.473
+cord 6 1 0.559
+cord 8 4 0.628
+cord 9 2 1.135
+
+puzzle Night 194
+cuts 2
+hook -0.42 0
+lamp -0.419 -1.222 0 ring -0.357 -1.049 0.007
+hook 0.42 0
+lamp 0.419 -1.249 -0 ring 0.44 -1.081 -0.013
+knot -0.419 -0.699 0
+knot -0.419 -0.816 0
+hook -0.65 0.029
+knot 0.419 -0.554 -0
+knot 0.419 -0.722 -0
+hook 0.581 -0.029
+hook 0.028 0.027
+spring 0 4 0.078 16.4
+cord 4 5 0.116
+spring 5 1 0.07 29.2
+spring 2 7 0.056 20.5
+cord 7 8 0.167
+spring 8 3 0.06 21
+cord 6 5 0.909
+cord 4 1 0.574
+cord 9 8 0.794
+cord 7 3 0.737
+cord 5 7 0.878
+cord 4 8 0.903
+cord 10 7 0.756
+
+puzzle Night 195
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.097 0 ring -0.434 -1.002 -0.028
+hook 0.42 0
+lamp 0.42 -1.383 -0 ring 0.219 -1.267 -0.001
+knot -0.42 -0.35 0
+knot -0.42 -0.485 0
+hook -0.806 -0.094
+knot 0.42 -0.657 -0
+knot 0.42 -0.752 -0
+hook 0.086 -0.054
+hook 0.541 0.099
+spring 0 4 0.084 38.4
+cord 4 5 0.134
+spring 5 1 0.108 19.5
+spring 2 7 0.101 18.4
+cord 7 8 0.094
+spring 8 3 0.076 17.6
+cord 6 5 0.68
+cord 4 1 0.764
+cord 9 8 0.841
+cord 7 3 0.741
+cord 4 8 0.98
+cord 10 5 1.156
+
+puzzle Night 196
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.159 0 ring -0.749 -0.991 0.04
+hook 0 0
+lamp 0 -1.193 -0 ring 0.07 -1.063 0.049
+hook 0.62 0
+lamp 0.62 -1.059 -0 ring 0.747 -0.958 -0.052
+knot -0.62 -0.419 0
+knot -0.62 -0.541 0
+hook -0.87 0.071
+knot 0 -0.339 -0
+knot 0 -0.535 -0
+hook 0.177 0.072
+knot 0.62 -0.419 -0
+knot 0.62 -0.507 -0
+hook 0.844 -0.091
+spring 0 6 0.069 29.1
+cord 6 7 0.121
+spring 7 1 0.073 18
+spring 2 9 0.059 36.5
+cord 9 10 0.196
+spring 10 3 0.1 17.6
+spring 4 12 0.094 31.5
+cord 12 13 0.088
+spring 13 5 0.075 20.6
+cord 8 7 0.616
+cord 6 1 0.758
+cord 11 10 0.589
+cord 9 3 0.931
+cord 14 13 0.617
+cord 12 5 0.731
+cord 6 3 1.078
+cord 10 13 0.708
+
+puzzle Night 197
+cuts 1
+hook 0 0
+lamp -0.039 -1.866 0.018 ring -0.102 -1.759 0.047
+knot -0.039 -1.263 0.018
+knot -0.034 -0.551 0.016
+knot -0.039 -0.628 0.018
+hook -0.257 0.118
+hook 0.131 -0.007
+spring 0 3 0.103 19.7
+cord 3 4 0.076
+spring 4 2 0.113 19.2
+spring 2 1 0.106 19.8
+spring 5 4 0.551 13.8
+cord 3 2 0.739
+cord 6 1 2.041
+
+puzzle Night 198
+cuts 1
+hook 0 0
+lamp -0 -1.949 0 ring -0 -1.718 0
+knot -0 -0.529 0
+knot -0 -0.26 0
+knot -0 -1.174 0
+knot -0 -1.351 0
+hook -0.157 0.026
+spring 0 3 0.061 53.3
+spring 3 2 0.053 48.2
+spring 2 4 0.054 17.3
+cord 4 5 0.177
+spring 5 1 0.074 18.7
+cord 2 5 0.894
+cord 4 1 0.795
+cord 6 2 0.608
+
+puzzle Night 199
+cuts 1
+hook 0 0
+lamp -0.096 -1.664 0.003 ring -0.046 -1.571 0.001
+knot -0.05 -0.473 0.001
+knot -0.096 -0.893 0.003
+knot -0.096 -1.03 0.003
+hook -0.677 0.018
+spring 0 2 0.109 24.5
+spring 2 3 0.082 25.8
+cord 3 4 0.137
+spring 4 1 0.116 18.9
+cord 2 4 0.709
+cord 3 1 0.801
+spring 5 3 0.905 10.9
+
+puzzle Night 200
+cuts 2
+hook 0 0
+lamp -0 -1.796 -0 ring -0.083 -1.63 -0.05
+knot -0 -0.902 -0
+knot -0 -0.39 -0
+knot -0 -0.492 -0
+hook -0.155 -0.094
+knot -0 -1.268 -0
+knot -0 -1.388 -0
+hook 0.405 -0.082
+hook 0.724 0.009
+spring 0 3 0.108 38.3
+cord 3 4 0.101
+spring 4 2 0.112 34.9
+spring 2 6 0.079 34.1
+cord 6 7 0.12
+spring 7 1 0.106 32.5
+cord 5 4 0.566
+cord 3 2 0.598
+cord 2 7 0.486
+cord 6 1 0.618
+cord 8 2 1.029
+cord 9 2 1.235
+
+puzzle Night 201
+cuts 2
+hook -0.42 0
+lamp -0.226 -1.108 0.018 ring -0.271 -1.003 0.053
+hook 0.42 0
+lamp 0.42 -1.349 -0 ring 0.243 -1.176 -0.035
+knot -0.281 -0.333 0.013
+knot -0.226 -0.461 0.018
+hook -0.711 0.089
+knot 0.42 -0.521 -0
+knot 0.42 -0.714 -0
+hook 0.033 -0.076
+hook 0.227 0.061
+spring 0 4 0.082 27.8
+cord 4 5 0.139
+spring 5 1 0.077 17.2
+spring 2 7 0.061 22.2
+cord 7 8 0.193
+spring 8 3 0.079 17.6
+cord 6 5 0.697
+cord 4 1 0.826
+cord 9 8 0.86
+cord 7 3 0.874
+cord 5 7 0.939
+cord 5 8 0.893
+spring 10 5 0.417 18.5
+
+puzzle Night 202
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.448 -0 ring -0.206 -1.299 -0.033
+hook 0.42 0
+lamp 0.42 -1.308 -0 ring 0.545 -1.129 -0.056
+knot -0.42 -0.606 -0
+knot -0.42 -0.769 -0
+hook -0.672 -0.001
+knot 0.42 -0.555 -0
+knot 0.42 -0.705 -0
+hook 0.671 -0.113
+hook 0.112 -0.081
+spring 0 4 0.064 18.8
+cord 4 5 0.162
+spring 5 1 0.116 17.4
+spring 2 7 0.072 21.1
+cord 7 8 0.149
+spring 8 3 0.074 18.5
+cord 6 5 0.856
+cord 4 1 0.922
+cord 9 8 0.798
+cord 7 3 0.819
+cord 5 8 0.922
+cord 10 5 0.992
+
+puzzle Night 203
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.239 0 ring -0.734 -1.094 -0.011
+hook 0 0
+lamp 0.006 -1.219 -0.001 ring 0.093 -1.038 -0.031
+hook 0.62 0
+lamp 0.614 -1.142 -0 ring 0.662 -1.073 -0.002
+knot -0.62 -0.534 0
+knot -0.62 -0.703 0
+hook -0.927 -0.026
+knot 0.005 -0.645 -0
+knot 0.006 -0.784 -0.001
+hook 0.319 -0.086
+knot 0.617 -0.638 -0
+knot 0.616 -0.826 -0
+hook 0.774 -0.007
+spring 0 6 0.069 21.9
+cord 6 7 0.169
+spring 7 1 0.1 22.5
+spring 2 9 0.105 18.8
+cord 9 10 0.138
+spring 10 3 0.09 28.4
+spring 4 12 0.077 18.1
+cord 12 13 0.187
+spring 13 5 0.087 42.8
+cord 8 7 0.824
+cord 6 1 0.759
+cord 11 10 0.848
+cord 9 3 0.594
+cord 14 13 0.932
+cord 12 5 0.585
+cord 6 9 0.663
+cord 10 5 0.706
+
+puzzle Night 204
+cuts 1
+hook 0 0
+lamp -0 -1.882 0 ring 0 -1.653 -0
+knot -0 -0.482 0
+knot -0 -1.16 0
+knot -0 -1.264 0
+hook -0.664 0.041
+spring 0 2 0.065 24.9
+spring 2 3 0.069 16.7
+cord 3 4 0.103
+spring 4 1 0.068 17.8
+cord 2 4 0.85
+cord 3 1 0.77
+cord 5 2 0.844
+
+puzzle Night 205
+cuts 1
+hook 0 0
+lamp -0.014 -1.788 -0.004 ring -0.175 -1.632 -0.052
+knot -0.014 -1.339 -0.004
+knot -0.011 -0.683 -0.003
+knot -0.014 -0.832 -0.004
+hook -0.4 -0.119
+hook -0.159 0.032
+spring 0 3 0.094 17.1
+cord 3 4 0.148
+spring 4 2 0.103 24.8
+cord 2 1 0.449
+cord 5 4 0.924
+cord 3 2 0.755
+cord 6 3 0.755
+
+puzzle Night 206
+cuts 1
+hook 0 0
+lamp 0.012 -1.592 -0.002 ring 0.065 -1.484 -0.011
+knot 0.005 -0.542 -0.001
+knot 0.011 -1.08 -0.002
+knot 0.012 -1.177 -0.002
+hook 0.494 -0.088
+hook 0.326 0.023
+spring 0 2 0.115 23.8
+spring 2 3 0.053 20.5
+cord 3 4 0.096
+spring 4 1 0.093 22.3
+cord 2 4 0.709
+spring 3 1 0.391 21.5
+cord 5 4 1.274
+cord 6 4 1.277
+
+puzzle Night 207
+cuts 2
+hook 0 0
+lamp 0 -1.759 0 ring 0.101 -1.602 0.005
+knot 0 -0.896 0
+knot 0 -0.486 0
+knot 0 -0.577 0
+hook 0.39 0.02
+knot 0 -1.319 0
+knot 0 -1.403 0
+hook -0.487 -0.07
+hook 0.162 -0.051
+spring 0 3 0.11 28.7
+cord 3 4 0.091
+spring 4 2 0.08 43.6
+spring 2 6 0.057 27.9
+cord 6 7 0.083
+spring 7 1 0.078 35.3
+cord 5 4 0.721
+cord 3 2 0.431
+cord 2 7 0.58
+cord 6 1 0.532
+cord 8 2 1.117
+cord 9 3 0.536
+
+puzzle Night 208
+cuts 2
+hook -0.42 0
+lamp -0.436 -1.211 -0.004 ring -0.541 -1.039 -0.044
+hook 0.42 0
+lamp 0.42 -1.173 0 ring 0.434 -1.038 -0.007
+knot -0.434 -0.573 -0.004
+knot -0.436 -0.688 -0.004
+hook -0.823 -0.11
+knot 0.42 -0.417 0
+knot 0.42 -0.544 0
+hook 0.158 0.077
+hook 0.61 -0.026
+spring 0 4 0.058 19
+cord 4 5 0.115
+spring 5 1 0.108 23.7
+spring 2 7 0.092 31.4
+cord 7 8 0.127
+spring 8 3 0.057 17.1
+cord 6 5 0.797
+cord 4 1 0.66
+cord 9 8 0.647
+cord 7 3 0.847
+cord 4 8 0.875
+cord 10 8 0.603
+
+puzzle Night 209
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.261 0 ring -0.414 -1.076 0.005
+hook 0.42 0
+lamp 0.42 -1.241 -0 ring 0.219 -1.138 0.022
+knot -0.42 -0.598 0
+knot -0.42 -0.713 0
+hook -0.807 -0.053
+knot 0.42 -0.533 -0
+knot 0.42 -0.637 -0
+hook 0.634 -0.041
+hook 0.29 0.117
+hook -0.259 0.074
+spring 0 4 0.085 19.9
+cord 4 5 0.115
+spring 5 1 0.093 21.6
+spring 2 7 0.056 21.4
+cord 7 8 0.103
+spring 8 3 0.105 19.6
+cord 6 5 0.846
+cord 4 1 0.744
+cord 9 8 0.752
+cord 7 3 0.758
+cord 4 7 0.896
+cord 10 5 1.031
+cord 11 8 0.973
+
+puzzle Night 210
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.215 -0 ring -0.736 -1.048 -0.005
+hook 0 0
+lamp -0 -1.139 0 ring -0.123 -1.051 0.013
+hook 0.62 0
+lamp 0.62 -1.293 -0 ring 0.468 -1.154 -0.043
+knot -0.62 -0.614 -0
+knot -0.62 -0.739 -0
+hook -0.877 -0.011
+knot -0 -0.546 0
+knot -0 -0.715 0
+hook -0.422 0.043
+knot 0.62 -0.498 -0
+knot 0.62 -0.694 -0
+hook 0.265 -0.1
+spring 0 6 0.098 19.8
+cord 6 7 0.124
+spring 7 1 0.08 24.8
+spring 2 9 0.097 22.7
+cord 9 10 0.169
+spring 10 3 0.066 27.5
+spring 4 12 0.111 26.4
+cord 12 13 0.195
+spring 13 5 0.059 18.2
+cord 8 7 0.799
+cord 6 1 0.671
+cord 11 10 0.922
+cord 9 3 0.64
+cord 14 13 0.883
+cord 12 5 0.829
+cord 7 10 0.675
+cord 3 13 0.818
+
+puzzle Night 211
+cuts 1
+hook 0 0
+lamp 0.142 -1.363 -0.014 ring 0.163 -1.256 -0.017
+knot 0.154 -0.37 -0.016
+knot 0.142 -0.827 -0.014
+knot 0.142 -0.945 -0.014
+hook 0.52 -0.053
+hook -0.134 0.022
+spring 0 2 0.112 24.9
+spring 2 3 0.06 23.8
+cord 3 4 0.117
+spring 4 1 0.087 29.6
+cord 2 4 0.593
+cord 3 1 0.617
+spring 5 2 0.3 19.3
+spring 6 3 0.823 15.7
+
+puzzle Night 212
+cuts 1
+hook 0 0
+lamp 0.037 -1.698 -0.016 ring 0.087 -1.545 -0.036
+knot 0.037 -1.326 -0.016
+knot 0.033 -0.564 -0.014
+knot 0.037 -0.645 -0.016
+hook 0.178 -0.074
+hook 0.592 0.061
+spring 0 3 0.077 16.9
+cord 3 4 0.081
+spring 4 2 0.1 17.2
+spring 2 1 0.11 37.4
+spring 5 4 0.559 21.7
+cord 3 2 0.782
+cord 6 1 2.008
+
+puzzle Night 213
+cuts 1
+hook 0 0
+lamp 0.049 -1.748 -0.02 ring 0.088 -1.649 -0.036
+knot 0.049 -1.203 -0.02
+knot 0.039 -0.486 -0.016
+knot 0.049 -0.604 -0.02
+hook 0.21 -0.086
+hook 0.739 -0.067
+hook -0.217 0.11
+spring 0 3 0.089 20.1
+cord 3 4 0.118
+spring 4 2 0.08 18.5
+spring 2 1 0.093 21.7
+spring 5 4 0.397 10.7
+cord 3 2 0.716
+cord 6 2 1.512
+cord 7 1 1.98
+
+puzzle Night 214
+cuts 2
+hook 0 0
+lamp 0 -1.772 0 ring 0.073 -1.529 -0.02
+knot 0 -0.86 0
+knot 0 -0.473 0
+knot 0 -0.564 0
+hook 0.282 -0.076
+knot 0 -1.231 0
+knot 0 -1.345 0
+hook -0.584 -0.01
+hook -0.422 0.029
+spring 0 3 0.093 28.5
+cord 3 4 0.091
+spring 4 2 0.08 42.6
+spring 2 6 0.065 32.5
+cord 6 7 0.113
+spring 7 1 0.103 30.2
+cord 5 4 0.647
+cord 3 2 0.388
+cord 2 7 0.484
+cord 6 1 0.564
+cord 8 1 1.917
+cord 9 3 0.691
+
+puzzle Night 215
+cuts 2
+hook -0.42 0
+lamp -0.193 -1.186 -0.008 ring -0.177 -1.038 -0.021
+hook 0.42 0
+lamp 0.359 -1.878 -0.027 ring 0.266 -1.801 0.022
+knot -0.305 -0.607 -0.004
+knot 0.434 -0.498 -0.023
+knot 0.438 -0.653 -0.03
+knot 0.359 -1.106 -0.027
+knot 0.359 -1.191 -0.027
+hook 0.846 -0.112
+hook 0.061 0.052
+spring 0 4 0.119 19.9
+spring 4 1 0.119 20.6
+spring 2 5 0.089 18.5
+cord 5 6 0.154
+spring 6 7 0.081 28
+cord 7 8 0.085
+spring 8 3 0.116 17.2
+spring 9 6 0.397 10.4
+cord 10 8 1.455
+cord 5 3 1.4
+cord 7 3 0.805
+cord 4 3 1.714
+spring 1 7 0.423 13.8
+
+puzzle Night 216
+cuts 3
+hook -0.42 0
+lamp -0.16 -1.393 0.003 ring -0.001 -1.308 0.022
+hook 0.42 0
+lamp 0.326 -1.079 0.01 ring 0.512 -0.979 0.038
+knot -0.212 -0.627 0.003
+knot -0.16 -0.781 0.003
+hook -0.263 -0.033
+knot 0.355 -0.399 0.007
+knot 0.326 -0.576 0.01
+hook 0.815 0.081
+spring 0 4 0.114 17.2
+cord 4 5 0.163
+spring 5 1 0.08 18.5
+spring 2 7 0.071 29.9
+cord 7 8 0.179
+spring 8 3 0.074 22.9
+cord 6 5 0.873
+cord 4 1 0.801
+cord 9 8 0.759
+cord 7 3 0.729
+spring 5 8 0.385 22.7
+
+puzzle Night 217
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.258 0 ring -0.517 -1.112 0.006
+hook 0 0
+lamp 0 -1.146 -0 ring -0.067 -1.038 0.021
+hook 0.62 0
+lamp 0.62 -1.078 -0 ring 0.538 -0.95 -0.015
+knot -0.62 -0.632 0
+knot -0.62 -0.759 0
+hook -0.374 0.015
+knot 0 -0.649 -0
+knot 0 -0.825 -0
+hook -0.24 0.076
+knot 0.62 -0.564 -0
+knot 0.62 -0.7 -0
+hook 0.414 -0.039
+spring 0 6 0.106 19.4
+cord 6 7 0.126
+spring 7 1 0.058 22.2
+spring 2 9 0.084 18.1
+cord 9 10 0.175
+spring 10 3 0.096 43.4
+spring 4 12 0.098 21.9
+cord 12 13 0.136
+spring 13 5 0.064 31.2
+cord 8 7 0.878
+cord 6 1 0.703
+cord 11 10 0.895
+cord 9 3 0.549
+cord 14 13 0.771
+cord 12 5 0.572
+cord 1 10 0.771
+cord 10 13 0.653
+
+puzzle Night 218
+cuts 1
+hook 0 0
+lamp 0 -1.953 0 ring 0 -1.731 0
+knot 0 -0.582 0
+knot 0 -1.215 0
+knot 0 -1.335 0
+hook -0.326 -0.073
+spring 0 2 0.113 22.2
+spring 2 3 0.082 18.5
+cord 3 4 0.12
+spring 4 1 0.079 18.2
+cord 2 4 0.769
+cord 3 1 0.823
+cord 5 1 2.07
+
+puzzle Night 219
+cuts 1
+hook 0 0
+lamp 0 -2.036 0 ring 0 -1.813 0
+knot 0 -0.652 0
+knot 0 -0.172 0
+knot 0 -1.237 0
+knot 0 -1.375 0
+hook -0.609 0.032
+cord 0 3 0.171
+spring 3 2 0.073 25.5
+spring 2 4 0.114 21.2
+cord 4 5 0.138
+spring 5 1 0.071 16.6
+cord 2 5 0.723
+cord 4 1 0.862
+cord 6 5 1.584
+
+puzzle Night 220
+cuts 1
+hook 0 0
+lamp -0 -1.555 0 ring -0 -1.462 0
+knot -0 -0.448 0
+knot -0 -1.058 0
+knot -0 -1.183 0
+hook 0.814 -0.064
+hook -0.262 0.099
+spring 0 2 0.054 26.4
+spring 2 3 0.051 17.6
+cord 3 4 0.125
+spring 4 1 0.1 22.3
+cord 2 4 0.735
+spring 3 1 0.278 17
+cord 5 4 1.449
+cord 6 1 1.779
+
+puzzle Night 221
+cuts 2
+hook 0 0
+lamp 0 -2.031 0 ring 0.105 -1.802 0.038
+knot 0 -1.261 0
+knot 0 -0.389 0
+knot 0 -0.511 0
+hook 0.189 0.069
+knot 0 -0.839 0
+knot 0 -0.918 0
+hook 0.33 0.018
+knot 0 -1.579 0
+knot 0 -1.727 0
+spring 0 3 0.116 41
+cord 3 4 0.122
+spring 4 6 0.064 39
+cord 6 7 0.079
+spring 7 2 0.106 41.8
+spring 2 9 0.086 43.9
+cord 9 10 0.148
+spring 10 1 0.087 45.2
+cord 5 4 0.568
+cord 3 2 0.872
+cord 8 7 1.062
+cord 6 2 0.449
+cord 2 10 0.522
+cord 9 1 0.474
+
+puzzle Night 222
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.372 -0 ring -0.238 -1.221 -0.008
+hook 0.42 0
+lamp 0.41 -1.053 0.003 ring 0.286 -0.9 0.033
+knot -0.42 -0.57 -0
+knot -0.42 -0.712 -0
+hook -0.06 -0.016
+knot 0.412 -0.331 0.002
+knot 0.41 -0.421 0.003
+hook 0.217 0.05
+spring 0 4 0.104 21.9
+cord 4 5 0.142
+spring 5 1 0.094 17.4
+spring 2 7 0.086 39.6
+cord 7 8 0.09
+spring 8 3 0.056 17
+cord 6 5 0.854
+cord 4 1 0.895
+cord 9 8 0.465
+cord 7 3 0.734
+cord 1 8 1.308
+cord 5 8 0.95
+
+puzzle Night 223
+cuts 3
+hook -0.42 0
+lamp -0.414 -1.387 -0 ring -0.202 -1.303 -0.012
+hook 0.42 0
+lamp 0.42 -1.406 -0 ring 0.242 -1.309 -0.001
+knot -0.415 -0.636 -0
+knot -0.414 -0.834 -0
+hook -0.099 -0.02
+knot 0.42 -0.628 -0
+knot 0.42 -0.798 -0
+hook 0.276 -0.009
+hook -0.592 -0.024
+spring 0 4 0.053 17.2
+cord 4 5 0.198
+spring 5 1 0.108 19.4
+spring 2 7 0.065 18.1
+cord 7 8 0.17
+spring 8 3 0.116 19.9
+cord 6 5 0.892
+spring 4 1 0.681 16.8
+cord 9 8 0.878
+cord 7 3 0.792
+cord 4 8 0.851
+cord 1 8 1.083
+cord 10 7 1.27
+
+puzzle Night 224
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.273 -0 ring -0.497 -1.191 0.027
+hook 0 0
+lamp -0 -1.47 -0 ring 0.089 -1.26 -0.029
+hook 0.62 0
+lamp 0.62 -1.365 -0 ring 0.774 -1.182 -0.042
+knot -0.62 -0.689 -0
+knot -0.62 -0.841 -0
+hook -0.344 0.06
+knot -0 -0.666 -0
+knot -0 -0.85 -0
+hook 0.203 -0.067
+knot 0.62 -0.634 -0
+knot 0.62 -0.762 -0
+hook 0.95 -0.091
+spring 0 6 0.102 17.4
+cord 6 7 0.151
+spring 7 1 0.087 20.7
+spring 2 9 0.105 18.2
+cord 9 10 0.183
+spring 10 3 0.054 17.3
+spring 4 12 0.099 19.1
+cord 12 13 0.128
+spring 13 5 0.096 19.3
+cord 8 7 0.904
+spring 6 1 0.413 15.6
+cord 11 10 0.964
+cord 9 3 0.842
+cord 14 13 0.863
+cord 12 5 0.804
+cord 1 9 1.061
+cord 9 12 0.71
+
+puzzle Night 225
+cuts 1
+hook 0 0
+lamp 0.012 -1.436 0 ring 0.158 -1.287 0.003
+knot 0.012 -1.113 0
+knot 0.009 -0.485 0
+knot 0.012 -0.621 0
+hook 0.408 0.007
+hook -0.95 0.097
+hook -0.816 0.027
+spring 0 3 0.105 26.6
+cord 3 4 0.136
+spring 4 2 0.086 23
+spring 2 1 0.059 37.1
+cord 5 4 0.737
+cord 3 2 0.628
+cord 6 1 1.808
+cord 7 2 1.469
+
+puzzle Night 226
+cuts 1
+hook 0 0
+lamp -0.01 -1.995 0.004 ring -0.102 -1.837 0.038
+knot -0.01 -1.097 0.004
+knot -0.007 -0.433 0.003
+knot -0.01 -0.632 0.004
+hook -0.184 0.069
+knot -0.01 -1.536 0.004
+hook 0.397 -0.042
+spring 0 3 0.074 27.9
+cord 3 4 0.199
+spring 4 2 0.055 24.9
+spring 2 6 0.076 27.5
+spring 6 1 0.055 24.3
+cord 5 4 0.659
+cord 3 2 0.699
+cord 7 1 2.139
+
+puzzle Night 227
+cuts 1
+hook 0 0
+lamp 0.207 -1.372 -0.013 ring 0.302 -1.281 -0.027
+knot 0.047 -0.304 0.008
+knot 0.178 -0.752 -0.009
+knot 0.207 -0.849 -0.013
+hook -0.214 0.107
+hook 0.6 -0.064
+spring 0 2 0.116 27.8
+spring 2 3 0.099 17.7
+cord 3 4 0.101
+spring 4 1 0.085 22.4
+cord 2 4 0.798
+cord 3 1 0.666
+spring 5 2 0.326 18.4
+spring 6 4 0.725 20.6
+
+puzzle Night 228
+cuts 2
+hook 0 0
+lamp -0.036 -1.369 -0.013 ring 0.019 -1.258 -0.056
+knot -0.036 -0.735 -0.013
+knot -0.025 -0.283 -0.009
+knot -0.036 -0.402 -0.013
+hook 0.308 -0.109
+knot -0.036 -1.017 -0.013
+knot -0.036 -1.102 -0.013
+hook -0.542 -0.064
+spring 0 3 0.081 44.9
+cord 3 4 0.119
+spring 4 2 0.073 39.9
+spring 2 6 0.066 47.4
+cord 6 7 0.085
+spring 7 1 0.104 60.2
+cord 5 4 0.537
+cord 3 2 0.5
+cord 2 7 0.416
+cord 6 1 0.376
+spring 8 4 0.56 19.8
+
+puzzle Night 229
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.234 0 ring -0.329 -1.042 -0.029
+hook 0.42 0
+lamp 0.42 -1.446 0 ring 0.298 -1.339 0.033
+knot -0.42 -0.533 0
+knot -0.42 -0.657 0
+hook -0.236 -0.058
+knot 0.42 -0.649 0
+knot 0.42 -0.843 0
+hook 0.209 0.057
+hook -0.733 -0.097
+spring 0 4 0.079 22.5
+cord 4 5 0.124
+spring 5 1 0.111 21.1
+spring 2 7 0.076 17.8
+cord 7 8 0.193
+spring 8 3 0.072 16.6
+cord 6 5 0.705
+cord 4 1 0.736
+cord 9 8 0.929
+spring 7 3 0.73 14.3
+cord 5 8 0.919
+cord 10 4 0.702
+
+puzzle Night 230
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.196 0 ring -0.2 -1.1 -0.023
+hook 0.42 0
+lamp 0.42 -1.42 0 ring 0.595 -1.212 0.023
+knot -0.42 -0.441 0
+knot -0.42 -0.549 0
+hook 0.01 0.094
+knot 0.42 -0.618 0
+knot 0.42 -0.777 0
+hook 0.863 0.058
+hook 0.259 -0.072
+spring 0 4 0.095 29.5
+cord 4 5 0.108
+spring 5 1 0.05 16.4
+spring 2 7 0.067 18.5
+cord 7 8 0.159
+spring 8 3 0.068 17.1
+cord 6 5 0.725
+cord 4 1 0.788
+cord 9 8 0.946
+cord 7 3 0.819
+cord 1 3 0.919
+cord 5 8 0.896
+cord 10 5 0.937
+
+puzzle Night 231
+cuts 3
+hook -0.62 0
+lamp -0.528 -1.07 0 ring -0.509 -0.967 -0.033
+hook 0 0
+lamp -0.145 -1.244 0 ring -0.256 -1.123 -0.003
+hook 0.62 0
+lamp 0.582 -1.513 -0 ring 0.739 -1.298 0.012
+knot -0.528 -0.442 0
+knot -0.528 -0.619 0
+hook -0.463 -0.066
+knot -0.111 -0.542 0
+knot -0.145 -0.665 0
+hook -0.145 0.007
+knot 0.582 -0.656 -0
+knot 0.582 -0.821 -0
+hook 0.922 0.028
+spring 0 6 0.072 31.2
+cord 6 7 0.177
+spring 7 1 0.062 24.6
+spring 2 9 0.101 20.1
+cord 9 10 0.127
+spring 10 3 0.104 20.7
+spring 4 12 0.051 16.7
+cord 12 13 0.165
+spring 13 5 0.097 16.5
+cord 8 7 0.689
+cord 6 1 0.628
+cord 11 10 0.832
+cord 9 3 0.772
+cord 14 13 0.951
+cord 12 5 0.91
+spring 6 10 0.312 21.3
+cord 9 12 0.702
+
+puzzle Night 232
+cuts 1
+hook 0 0
+lamp 0.04 -1.693 -0.006 ring 0.058 -1.545 -0.009
+knot 0.016 -0.472 -0.003
+knot 0.036 -1.03 -0.006
+knot 0.04 -1.132 -0.006
+hook 0.353 -0.054
+hook -0.179 -0.098
+spring 0 2 0.072 23.1
+spring 2 3 0.103 19.9
+cord 3 4 0.101
+spring 4 1 0.102 21.4
+cord 2 4 0.75
+cord 3 1 0.753
+spring 5 4 1.041 9
+cord 6 2 0.65
+
+puzzle Night 233
+cuts 1
+hook 0 0
+lamp 0 -1.624 0 ring 0 -1.496 0
+knot 0 -0.229 0
+knot 0 -0.897 0
+knot 0 -1.092 0
+spring 0 2 0.053 59.1
+spring 2 3 0.111 18.3
+cord 3 4 0.195
+spring 4 1 0.082 19.2
+cord 2 4 0.918
+spring 3 1 0.67 21.3
+
+puzzle Night 234
+cuts 1
+hook 0 0
+lamp -0.036 -1.758 -0.002 ring 0.036 -1.644 0.002
+knot -0.036 -0.886 -0.002
+knot -0.027 -0.369 -0.002
+knot -0.038 -0.489 -0.002
+hook -0.338 -0.022
+knot -0.036 -1.223 -0.002
+knot -0.036 -1.368 -0.002
+hook 0.279 0.018
+spring 0 3 0.107 36.7
+cord 3 4 0.12
+spring 4 2 0.106 28.2
+spring 2 6 0.075 39
+cord 6 7 0.145
+spring 7 1 0.054 29.2
+spring 5 4 0.405 8
+spring 3 2 0.325 11.4
+cord 8 7 1.533
+cord 6 1 0.596
+
+puzzle Night 235
+cuts 2
+hook 0 0
+lamp -0 -1.965 0 ring -0.001 -1.728 0.015
+knot -0 -0.937 0
+knot -0 -0.451 0
+knot -0 -0.541 0
+hook 0.381 -0.009
+knot -0 -1.381 0
+knot -0 -1.489 0
+hook -0.33 0.068
+hook 0.652 -0.069
+spring 0 3 0.083 29.4
+cord 3 4 0.09
+spring 4 2 0.072 32
+spring 2 6 0.062 26.8
+cord 6 7 0.108
+spring 7 1 0.114 26.1
+cord 5 4 0.737
+cord 3 2 0.564
+cord 2 7 0.622
+cord 6 1 0.584
+cord 8 4 0.712
+cord 9 3 0.823
+
+puzzle Night 236
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.109 0 ring -0.489 -0.975 0.017
+hook 0.42 0
+lamp 0.409 -1.06 0.002 ring 0.295 -0.905 0.02
+knot -0.42 -0.503 0
+knot -0.42 -0.65 0
+hook -0.619 0.048
+knot 0.411 -0.439 0.001
+knot 0.409 -0.554 0.002
+hook 0.201 0.035
+spring 0 4 0.083 24.3
+cord 4 5 0.147
+spring 5 1 0.101 27.4
+spring 2 7 0.11 29.5
+cord 7 8 0.115
+spring 8 3 0.064 22.2
+cord 6 5 0.76
+cord 4 1 0.619
+cord 9 8 0.593
+cord 7 3 0.652
+cord 4 8 0.916
+cord 4 3 1.092
+
+puzzle Night 237
+cuts 3
+hook -0.42 0
+lamp -0.381 -1.172 0.018 ring -0.546 -1.059 0.059
+hook 0.42 0
+lamp 0.205 -1.354 0.005 ring 0.04 -1.286 0.028
+knot -0.392 -0.356 0.014
+knot -0.381 -0.483 0.018
+hook -0.756 0.099
+knot 0.259 -0.565 0.004
+knot 0.205 -0.749 0.005
+hook 0.079 0.035
+spring 0 4 0.119 37.8
+cord 4 5 0.127
+spring 5 1 0.104 16.8
+spring 2 7 0.091 18.9
+cord 7 8 0.192
+spring 8 3 0.072 18.4
+cord 6 5 0.616
+cord 4 1 0.846
+cord 9 8 0.89
+cord 7 3 0.829
+cord 1 3 0.903
+spring 5 8 0.442 14
+
+puzzle Night 238
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.412 -0 ring -0.75 -1.22 0.042
+hook 0 0
+lamp 0.013 -1.256 0.006 ring 0.061 -1.167 0.027
+hook 0.62 0
+lamp 0.62 -1.273 -0 ring 0.718 -1.118 0.002
+knot -0.62 -0.711 -0
+knot -0.62 -0.888 -0
+hook -0.95 0.102
+knot 0.01 -0.463 0.005
+knot 0.013 -0.586 0.006
+hook 0.184 0.081
+knot 0.62 -0.577 -0
+knot 0.62 -0.757 -0
+hook 0.95 0.007
+spring 0 6 0.111 17
+cord 6 7 0.177
+spring 7 1 0.073 21.8
+spring 2 9 0.067 23.9
+cord 9 10 0.123
+spring 10 3 0.112 17.6
+spring 4 12 0.087 20.8
+cord 12 13 0.18
+spring 13 5 0.106 23.9
+cord 8 7 0.978
+cord 6 1 0.763
+spring 11 10 0.539 10.1
+cord 9 3 0.811
+cord 14 13 0.899
+cord 12 5 0.713
+cord 6 9 0.687
+cord 9 5 1.035
+
+puzzle Night 239
+cuts 1
+hook 0 0
+lamp -0 -1.626 0 ring -0.105 -1.526 0.007
+knot -0 -0.688 0
+knot -0 -0.767 0
+hook -0.291 0.018
+knot -0 -1.141 0
+knot -0 -1.222 0
+hook 0.316 -0.11
+spring 0 2 0.087 17.6
+cord 2 3 0.078
+spring 3 5 0.09 20
+cord 5 6 0.081
+spring 6 1 0.099 17.4
+cord 4 3 0.888
+spring 2 1 0.653 15.9
+cord 7 6 1.544
+spring 5 1 0.527 18.9
+
+puzzle Night 240
+cuts 1
+hook 0 0
+lamp 0.006 -1.717 -0.005 ring 0.085 -1.469 -0.061
+knot 0.006 -1.453 -0.005
+knot 0.005 -0.68 -0.004
+knot 0.006 -0.805 -0.005
+hook 0.163 -0.117
+hook 0.752 0.028
+spring 0 3 0.09 16.9
+cord 3 4 0.125
+spring 4 2 0.094 18.1
+spring 2 1 0.071 50.8
+cord 5 4 0.828
+cord 3 2 0.821
+cord 6 4 1.217
+
+puzzle Night 241
+cuts 1
+hook 0 0
+lamp -0.039 -1.756 -0.006 ring -0.12 -1.615 -0.001
+knot -0.039 -1.162 -0.006
+knot -0.032 -0.46 -0.005
+knot -0.039 -0.56 -0.006
+hook -0.326 -0.049
+hook -0.198 0.049
+hook 0.142 0.047
+spring 0 3 0.055 22.7
+cord 3 4 0.1
+spring 4 2 0.066 18.7
+spring 2 1 0.09 19.5
+spring 5 4 0.502 10.8
+cord 3 2 0.72
+cord 6 4 0.72
+cord 7 3 0.561
+
+puzzle Night 242
+cuts 2
+hook 0 0
+lamp 0 -1.858 -0 ring 0.073 -1.675 -0.019
+knot 0 -0.751 -0
+knot 0 -0.372 -0
+knot 0 -0.509 -0
+hook 0.208 -0.054
+knot 0 -1.042 -0
+knot 0 -1.119 -0
+knot 0 -1.417 -0
+knot 0 -1.559 -0
+spring 0 3 0.113 43.2
+cord 3 4 0.137
+spring 4 2 0.057 58.4
+spring 2 6 0.093 53.6
+cord 6 7 0.076
+spring 7 8 0.066 43.9
+cord 8 9 0.141
+spring 9 1 0.112 45.7
+cord 5 4 0.567
+cord 3 2 0.396
+cord 2 7 0.409
+cord 6 1 0.902
+cord 2 9 0.836
+cord 8 1 0.441
+
+puzzle Night 243
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.27 0 ring -0.313 -1.097 -0.02
+hook 0.42 0
+lamp 0.42 -1.289 0 ring 0.227 -1.17 0.012
+knot -0.42 -0.69 0
+knot -0.42 -0.854 0
+hook -0.142 -0.052
+knot 0.42 -0.485 0
+knot 0.42 -0.663 0
+hook 0.021 0.025
+hook -0.783 -0.053
+spring 0 4 0.083 16.8
+cord 4 5 0.163
+spring 5 1 0.055 27.1
+spring 2 7 0.098 26.3
+cord 7 8 0.177
+spring 8 3 0.063 17.4
+cord 6 5 0.917
+cord 4 1 0.642
+cord 9 8 0.85
+cord 7 3 0.883
+cord 4 7 0.934
+cord 5 7 0.936
+cord 10 4 0.81
+
+puzzle Night 244
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.457 0 ring -0.249 -1.239 -0.026
+hook 0.42 0
+lamp 0.413 -1.153 -0.001 ring 0.576 -1.098 0.005
+knot -0.42 -0.653 0
+knot -0.42 -0.804 0
+hook -0.036 -0.058
+knot 0.414 -0.587 -0.001
+knot 0.413 -0.723 -0.001
+hook 0.265 -0.014
+hook 0.95 0.018
+hook 0.108 -0.048
+spring 0 4 0.075 17.6
+cord 4 5 0.15
+spring 5 1 0.102 17.8
+spring 2 7 0.072 18.9
+cord 7 8 0.136
+spring 8 3 0.086 28.5
+cord 6 5 0.909
+cord 4 1 0.85
+cord 9 8 0.738
+cord 7 3 0.652
+cord 4 7 0.931
+cord 1 8 1.178
+cord 10 8 0.97
+cord 11 1 1.578
+
+puzzle Night 245
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.105 0 ring -0.785 -0.979 0.039
+hook 0 0
+lamp 0.011 -1.301 0 ring -0.077 -1.096 0.032
+hook 0.62 0
+lamp 0.722 -1.214 0.001 ring 0.803 -1.122 0.002
+knot -0.62 -0.337 0
+knot -0.62 -0.471 0
+hook -0.95 0.078
+knot 0.011 -0.57 0
+knot 0.011 -0.659 0
+hook -0.189 0.076
+knot 0.686 -0.42 0.001
+knot 0.722 -0.609 0.001
+hook 0.95 0.004
+spring 0 6 0.06 36.8
+cord 6 7 0.133
+spring 7 1 0.057 17
+spring 2 9 0.079 20.7
+cord 9 10 0.088
+spring 10 3 0.11 18
+spring 4 12 0.083 20.3
+cord 12 13 0.193
+spring 13 5 0.102 19.5
+cord 8 7 0.646
+cord 6 1 0.791
+cord 11 10 0.767
+cord 9 3 0.731
+spring 14 13 0.486 21.9
+cord 12 5 0.827
+cord 6 3 1.21
+cord 9 12 0.692
+
+puzzle Night 246
+cuts 1
+hook 0 0
+lamp -0.219 -1.671 0.006 ring -0.219 -1.481 0.006
+knot -0.219 -0.511 0.006
+knot -0.219 -0.962 0.006
+knot -0.219 -1.069 0.006
+hook -0.812 0.021
+spring 0 2 0.106 18.4
+spring 2 3 0.051 24.4
+cord 3 4 0.106
+spring 4 1 0.082 18.9
+cord 2 4 0.558
+cord 3 1 0.766
+spring 5 2 0.587 22
+
+puzzle Night 247
+cuts 1
+hook 0 0
+lamp 0 -1.759 0 ring -0.093 -1.596 0.031
+knot 0 -0.748 0
+knot 0 -0.905 0
+knot 0 -1.334 0
+knot 0 -1.426 0
+hook -0.176 0.059
+hook 0.296 -0.031
+spring 0 2 0.106 16.5
+cord 2 3 0.156
+spring 3 4 0.107 26.8
+cord 4 5 0.092
+spring 5 1 0.085 29.1
+cord 6 3 0.938
+cord 7 5 1.594
+spring 2 1 0.923 17.9
+spring 4 1 0.383 24.6
+
+puzzle Night 248
+cuts 1
+hook 0 0
+lamp 0.009 -1.41 -0.005 ring 0 -1.286 -0
+knot 0.004 -0.332 -0.002
+knot 0.009 -0.848 -0.005
+knot 0.009 -0.943 -0.005
+hook 0.13 -0.076
+hook -0.751 -0.049
+spring 0 2 0.057 35.1
+spring 2 3 0.059 20.7
+cord 3 4 0.095
+spring 4 1 0.072 24.8
+cord 2 4 0.688
+cord 3 1 0.596
+spring 5 3 0.797 11.9
+cord 6 1 1.671
+
+puzzle Night 249
+cuts 2
+hook 0 0
+lamp -0.006 -1.934 0.002 ring -0.107 -1.68 0.034
+knot -0.006 -1.068 0.002
+knot -0.005 -0.467 0.002
+knot -0.006 -0.578 0.002
+hook -0.187 0.059
+knot -0.006 -1.457 0.002
+knot -0.006 -1.576 0.002
+hook 0.49 -0.08
+hook -0.496 0.017
+spring 0 3 0.078 26.8
+cord 3 4 0.11
+spring 4 2 0.102 26.8
+spring 2 6 0.067 30.3
+cord 6 7 0.119
+spring 7 1 0.078 35.1
+cord 5 4 0.608
+cord 3 2 0.681
+cord 2 7 0.508
+cord 6 1 0.545
+cord 8 6 1.644
+cord 9 6 1.612
+
+puzzle Night 250
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.241 0 ring -0.432 -1.08 0.036
+hook 0.42 0
+lamp 0.42 -1.322 -0 ring 0.457 -1.227 0.023
+knot -0.42 -0.51 0
+knot -0.42 -0.652 0
+hook -0.595 0.069
+knot 0.42 -0.681 -0
+knot 0.42 -0.791 -0
+hook 0.719 0.044
+spring 0 4 0.114 25.7
+cord 4 5 0.141
+spring 5 1 0.105 20.3
+spring 2 7 0.078 16.9
+cord 7 8 0.11
+spring 8 3 0.085 17.9
+cord 6 5 0.732
+cord 4 1 0.782
+cord 9 8 0.909
+spring 7 3 0.527 15.9
+cord 5 8 0.918
+cord 1 8 1.019
+
+puzzle Night 251
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.15 -0 ring -0.503 -1.008 -0.017
+hook 0.42 0
+lamp 0.42 -1.441 -0 ring 0.191 -1.322 0.024
+knot -0.42 -0.483 -0
+knot -0.42 -0.648 -0
+hook -0.585 -0.034
+knot 0.42 -0.665 -0
+knot 0.42 -0.798 -0
+hook 0.101 -0.112
+hook -0.205 0.066
+spring 0 4 0.114 27.6
+cord 4 5 0.164
+spring 5 1 0.083 23.4
+spring 2 7 0.115 18.5
+cord 7 8 0.133
+spring 8 3 0.1 18.1
+cord 6 5 0.719
+cord 4 1 0.71
+cord 9 8 0.882
+cord 7 3 0.871
+cord 4 3 1.349
+cord 10 8 1.076
+
+puzzle Night 252
+cuts 3
+hook -0.62 0
+lamp -0.634 -1.098 0.004 ring -0.822 -1.003 0.055
+hook 0 0
+lamp 0 -1.403 -0 ring -0.142 -1.237 0.037
+hook 0.62 0
+lamp 0.62 -1.103 -0 ring 0.535 -0.947 -0.035
+knot -0.63 -0.388 0.003
+knot -0.634 -0.519 0.004
+hook -0.947 0.09
+knot 0 -0.657 -0
+knot 0 -0.79 -0
+hook -0.373 0.095
+knot 0.62 -0.595 -0
+knot 0.62 -0.723 -0
+hook 0.356 -0.117
+spring 0 6 0.099 33.8
+cord 6 7 0.131
+spring 7 1 0.108 20.9
+spring 2 9 0.075 17.5
+cord 9 10 0.132
+spring 10 3 0.111 19.5
+spring 4 12 0.089 20.2
+cord 12 13 0.128
+spring 13 5 0.069 30
+cord 8 7 0.612
+cord 6 1 0.805
+cord 11 10 0.95
+cord 9 3 0.814
+cord 14 13 0.798
+cord 12 5 0.509
+cord 6 9 0.747
+cord 3 5 0.74
+
+puzzle Night 253
+cuts 1
+hook 0 0
+lamp 0.171 -1.528 -0.014 ring 0.232 -1.405 -0.019
+knot 0.074 -0.414 -0.006
+knot 0.15 -0.831 -0.012
+knot 0.171 -0.943 -0.014
+hook -0.282 0.116
+hook 0.623 -0.051
+spring 0 2 0.078 22.5
+spring 2 3 0.1 23.2
+cord 3 4 0.113
+spring 4 1 0.061 18.7
+cord 2 4 0.718
+cord 3 1 0.745
+cord 5 1 1.819
+spring 6 4 0.805 13
+
+puzzle Night 254
+cuts 1
+hook 0 0
+lamp -0.072 -1.864 -0.012 ring -0.135 -1.733 -0.022
+knot -0.072 -1.304 -0.012
+knot -0.054 -0.482 -0.009
+knot -0.073 -0.642 -0.012
+hook -0.251 -0.041
+hook 0.562 -0.006
+spring 0 3 0.12 20.4
+cord 3 4 0.161
+spring 4 2 0.081 16.7
+spring 2 1 0.115 22
+spring 5 4 0.536 23.5
+cord 3 2 0.822
+cord 6 3 0.926
+
+puzzle Night 255
+cuts 1
+hook 0 0
+lamp 0.071 -1.439 -0.012 ring 0.118 -1.344 -0.021
+knot 0.043 -0.681 -0.008
+knot 0.023 -0.373 -0.004
+knot 0.03 -0.485 -0.005
+hook -0.245 -0.028
+knot 0.061 -0.955 -0.011
+knot 0.071 -1.09 -0.012
+hook 0.354 -0.062
+spring 0 3 0.118 34.2
+cord 3 4 0.112
+spring 4 2 0.059 46.1
+spring 2 6 0.084 42.6
+cord 6 7 0.135
+spring 7 1 0.074 35.5
+cord 5 4 0.596
+spring 3 2 0.214 20.8
+spring 8 7 1.015 19.2
+cord 6 1 0.484
+
+puzzle Night 256
+cuts 2
+hook 0 0
+lamp -0 -1.894 -0 ring 0.074 -1.684 0.029
+knot 0 -0.942 -0
+knot 0 -0.448 -0
+knot 0 -0.558 -0
+hook 0.197 0.078
+knot -0 -1.313 -0
+knot -0 -1.445 -0
+hook -0.608 0.017
+hook -0.145 -0.065
+spring 0 3 0.057 27.6
+cord 3 4 0.11
+spring 4 2 0.085 34.8
+spring 2 6 0.119 40.6
+cord 6 7 0.131
+spring 7 1 0.113 29.2
+cord 5 4 0.629
+cord 3 2 0.515
+cord 2 7 0.539
+cord 6 1 0.659
+cord 8 2 1.182
+cord 9 6 1.361
+
+puzzle Night 257
+cuts 2
+hook -0.42 0
+lamp -0.41 -1.43 0.003 ring -0.359 -1.204 0.032
+hook 0.42 0
+lamp 0.424 -1.097 -0.001 ring 0.526 -1.007 -0.025
+knot -0.411 -0.647 0.002
+knot -0.41 -0.745 0.003
+hook -0.784 0.017
+knot 0.423 -0.598 -0.001
+knot 0.424 -0.679 -0.001
+hook 0.647 -0.053
+hook -0.17 0.068
+spring 0 4 0.104 18
+cord 4 5 0.098
+spring 5 1 0.108 17
+spring 2 7 0.052 18.4
+cord 7 8 0.081
+spring 8 3 0.11 24.4
+cord 6 5 0.884
+cord 4 1 0.857
+cord 9 8 0.717
+spring 7 3 0.372 18.2
+cord 5 7 0.93
+cord 10 5 0.785
+
+puzzle Night 258
+cuts 3
+hook -0.42 0
+lamp -0.416 -1.119 -0.001 ring -0.258 -1.034 0.005
+hook 0.42 0
+lamp 0.42 -1.089 0 ring 0.547 -0.976 0.008
+knot -0.417 -0.434 -0.001
+knot -0.416 -0.541 -0.001
+hook -0.018 0.013
+knot 0.42 -0.524 0
+knot 0.42 -0.679 0
+hook 0.841 0.025
+hook -0.234 -0.029
+spring 0 4 0.092 29.2
+cord 4 5 0.107
+spring 5 1 0.09 20.1
+spring 2 7 0.051 21.6
+cord 7 8 0.155
+spring 8 3 0.102 31.8
+cord 6 5 0.772
+cord 4 1 0.743
+cord 9 8 0.823
+cord 7 3 0.6
+cord 1 3 0.934
+cord 10 5 0.572
+
+puzzle Night 259
+cuts 3
+hook -0.62 0
+lamp -0.624 -1.196 -0.005 ring -0.655 -1.043 -0.047
+hook 0 0
+lamp -0.009 -1.268 -0 ring -0.038 -1.091 -0.03
+hook 0.62 0
+lamp 0.62 -1.108 0 ring 0.706 -1.04 0.032
+knot -0.625 -0.533 -0.004
+knot -0.627 -0.698 -0.005
+hook -0.836 -0.091
+knot -0.004 -0.524 -0
+knot -0.004 -0.614 -0
+hook -0.225 -0.083
+knot 0.62 -0.474 0
+knot 0.62 -0.604 0
+hook 0.89 0.071
+spring 0 6 0.082 21.4
+cord 6 7 0.164
+spring 7 1 0.109 25.2
+spring 2 9 0.07 22.4
+cord 9 10 0.089
+spring 10 3 0.082 17.1
+spring 4 12 0.083 26.1
+cord 12 13 0.129
+spring 13 5 0.077 23
+cord 8 7 0.734
+cord 6 1 0.741
+cord 11 10 0.753
+cord 9 3 0.803
+cord 14 13 0.757
+cord 12 5 0.73
+cord 1 3 0.619
+cord 10 12 0.685
+
+puzzle Night 260
+cuts 1
+hook 0 0
+lamp 0.007 -1.442 0.003 ring 0.061 -1.253 0.034
+knot 0.007 -1.104 0.003
+knot 0.005 -0.512 0.003
+knot 0.007 -0.633 0.003
+hook 0.161 0.079
+hook 0.535 -0.062
+hook -0.647 -0.066
+spring 0 3 0.087 23.4
+cord 3 4 0.12
+spring 4 2 0.064 23.1
+spring 2 1 0.054 34.5
+cord 5 4 0.656
+cord 3 2 0.592
+cord 6 1 1.628
+cord 7 4 0.983
+
+puzzle Night 261
+cuts 1
+hook 0 0
+lamp -0.101 -2.084 0.008 ring -0.207 -1.922 0.006
+knot -0.101 -1.427 0.008
+knot -0.086 -0.654 0.007
+knot -0.101 -0.768 0.008
+hook -0.197 -0.049
+knot -0.101 -1.703 0.008
+hook 0.665 0.09
+hook -0.683 0.057
+spring 0 3 0.114 16.7
+cord 3 4 0.115
+spring 4 2 0.078 17.6
+spring 2 6 0.064 47.1
+spring 6 1 0.088 33.5
+cord 5 4 0.95
+cord 3 2 0.797
+cord 7 3 1.062
+spring 8 4 0.833 14.9
+
+puzzle Night 262
+cuts 1
+hook 0 0
+lamp -0.124 -1.389 0.043 ring -0.164 -1.298 0.056
+knot -0.039 -0.287 0.013
+knot -0.059 -0.432 0.02
+hook -0.152 -0.061
+knot -0.101 -0.726 0.035
+knot -0.125 -0.874 0.043
+hook -0.314 0.108
+hook 0.327 0.069
+spring 0 2 0.079 31.3
+cord 2 3 0.146
+spring 3 5 0.08 28.6
+cord 5 6 0.15
+spring 6 1 0.116 23.5
+cord 4 3 0.577
+cord 2 1 1.317
+spring 7 6 0.649 16.8
+cord 5 1 0.664
+cord 8 2 0.586
+
+puzzle Night 263
+cuts 2
+hook 0 0
+lamp -0 -1.526 -0 ring 0.006 -1.346 0.03
+knot -0 -0.81 -0
+knot -0 -0.393 -0
+knot -0 -0.519 -0
+hook -0.325 0.058
+knot -0 -1.148 -0
+knot -0 -1.263 -0
+hook 0.703 0.118
+hook 0.526 -0.088
+spring 0 3 0.084 35
+cord 3 4 0.126
+spring 4 2 0.07 47.2
+spring 2 6 0.061 36.9
+cord 6 7 0.115
+spring 7 1 0.077 46.1
+cord 5 4 0.653
+cord 3 2 0.441
+cord 2 7 0.49
+cord 6 1 0.379
+cord 8 4 0.896
+cord 9 7 1.458
+
+puzzle Night 264
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.3 0 ring -0.489 -1.096 0.003
+hook 0.42 0
+lamp 0.436 -1.123 0.001 ring 0.439 -1.023 0.006
+knot -0.42 -0.631 0
+knot -0.42 -0.73 0
+hook -0.645 0.006
+knot 0.432 -0.365 0.001
+knot 0.436 -0.464 0.001
+hook 0.632 0.019
+hook 0.101 -0.034
+spring 0 4 0.12 19.9
+cord 4 5 0.098
+spring 5 1 0.066 19.5
+spring 2 7 0.051 30
+cord 7 8 0.099
+spring 8 3 0.092 16.6
+cord 6 5 0.817
+cord 4 1 0.681
+spring 9 8 0.434 11.8
+cord 7 3 0.757
+cord 4 8 0.91
+cord 10 7 0.598
+
+puzzle Night 265
+cuts 3
+hook -0.42 0
+lamp -0.365 -1.239 0 ring -0.247 -1.165 0.001
+hook 0.42 0
+lamp 0.375 -1.087 0 ring 0.477 -0.964 0.009
+knot -0.373 -0.555 0
+knot -0.365 -0.645 0
+hook 0.013 0.096
+knot 0.374 -0.596 0
+knot 0.375 -0.684 0
+hook 0.698 0.025
+spring 0 4 0.065 20.7
+cord 4 5 0.089
+spring 5 1 0.058 17.6
+spring 2 7 0.072 19.3
+cord 7 8 0.088
+spring 8 3 0.112 33.7
+cord 6 5 0.845
+cord 4 1 0.684
+cord 9 8 0.757
+cord 7 3 0.508
+spring 5 7 0.698 20
+cord 1 7 1.163
+
+puzzle Night 266
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.064 0 ring -0.461 -0.955 0.01
+hook 0 0
+lamp 0 -1.371 -0 ring 0.143 -1.187 -0.033
+hook 0.62 0
+lamp 0.62 -1.266 0 ring 0.715 -1.184 0.04
+knot -0.62 -0.354 0
+knot -0.62 -0.526 0
+hook -0.331 0.019
+knot 0 -0.555 -0
+knot 0 -0.75 -0
+hook 0.289 -0.066
+knot 0.62 -0.7 0
+knot 0.62 -0.824 0
+hook 0.847 0.095
+spring 0 6 0.057 34.4
+cord 6 7 0.172
+spring 7 1 0.112 23
+spring 2 9 0.061 20.6
+cord 9 10 0.194
+spring 10 3 0.109 19.1
+spring 4 12 0.104 17.1
+cord 12 13 0.123
+spring 13 5 0.084 21.3
+cord 8 7 0.616
+cord 6 1 0.775
+cord 11 10 0.832
+cord 9 3 0.881
+cord 14 13 0.917
+spring 12 5 0.463 21.2
+cord 6 9 0.741
+cord 3 5 0.655
+
+puzzle Night 267
+cuts 1
+hook 0 0
+lamp -0.01 -1.24 0.001 ring -0.046 -1.126 0.003
+knot -0.005 -0.429 0
+knot -0.009 -0.807 0.001
+knot -0.01 -0.883 0.001
+hook 0.364 -0.062
+hook -0.378 0.026
+spring 0 2 0.112 31.9
+spring 2 3 0.117 38.1
+cord 3 4 0.075
+spring 4 1 0.12 41.3
+cord 2 4 0.503
+cord 3 1 0.461
+cord 5 3 0.99
+cord 6 4 0.957
+
+puzzle Night 268
+cuts 1
+hook 0 0
+lamp -0.026 -1.971 0.005 ring -0.076 -1.841 0.015
+knot -0.026 -1.269 0.005
+knot -0.021 -0.633 0.004
+knot -0.026 -0.793 0.005
+hook -0.205 0.041
+knot -0.026 -1.539 0.005
+spring 0 3 0.114 17.8
+cord 3 4 0.16
+spring 4 2 0.06 24.5
+spring 2 6 0.1 59
+spring 6 1 0.111 30.6
+spring 5 4 0.75 21.3
+cord 3 2 0.652
+
+puzzle Night 269
+cuts 1
+hook 0 0
+lamp 0.046 -1.658 0.003 ring 0.131 -1.556 0.01
+knot 0.046 -1.142 0.003
+knot 0.036 -0.529 0.003
+knot 0.046 -0.67 0.003
+hook 0.364 0.027
+hook 0.928 0.08
+hook -0.481 0.043
+spring 0 3 0.098 21
+cord 3 4 0.141
+spring 4 2 0.055 24
+spring 2 1 0.08 22.5
+spring 5 4 0.67 20.1
+cord 3 2 0.63
+cord 6 1 2.007
+cord 7 1 1.817
+
+puzzle Night 270
+cuts 2
+hook 0 0
+lamp 0 -1.897 0 ring 0.13 -1.727 -0.009
+knot 0 -0.997 0
+knot 0 -0.42 0
+knot 0 -0.564 0
+hook 0.4 -0.027
+knot 0 -1.43 0
+knot 0 -1.522 0
+hook 0.216 -0.099
+hook -0.557 0.106
+spring 0 3 0.107 34.4
+cord 3 4 0.143
+spring 4 2 0.093 30.5
+spring 2 6 0.079 28.8
+cord 6 7 0.092
+spring 7 1 0.101 35.8
+cord 5 4 0.758
+cord 3 2 0.613
+cord 2 7 0.584
+cord 6 1 0.52
+cord 8 6 1.494
+cord 9 3 0.785
+
+puzzle Night 271
+cuts 2
+hook -0.42 0
+lamp -0.427 -1.191 -0.001 ring -0.521 -0.992 -0.008
+hook 0.42 0
+lamp 0.349 -1.3 -0.024 ring 0.253 -1.197 -0.058
+knot -0.426 -0.517 -0
+knot -0.427 -0.674 -0.001
+hook -0.615 -0.015
+knot 0.369 -0.487 -0.018
+knot 0.349 -0.672 -0.024
+hook 0.096 -0.112
+spring 0 4 0.087 22.8
+cord 4 5 0.156
+spring 5 1 0.06 21.4
+spring 2 7 0.072 19.3
+cord 7 8 0.186
+spring 8 3 0.074 17.7
+cord 6 5 0.699
+cord 4 1 0.692
+spring 9 8 0.62 22.9
+cord 7 3 0.876
+cord 4 7 0.942
+cord 4 3 1.238
+
+puzzle Night 272
+cuts 3
+hook -0.42 0
+lamp -0.413 -1.198 -0.003 ring -0.349 -1.029 -0.029
+hook 0.42 0
+lamp 0.415 -1.25 -0.003 ring 0.282 -1.111 0.002
+knot -0.414 -0.607 -0.002
+knot -0.413 -0.772 -0.003
+hook -0.274 -0.06
+knot 0.415 -0.629 -0.003
+knot 0.415 -0.725 -0.003
+hook 0.256 -0.105
+hook 0.064 0.004
+spring 0 4 0.053 17.5
+cord 4 5 0.165
+spring 5 1 0.076 28
+spring 2 7 0.079 18
+cord 7 8 0.096
+spring 8 3 0.111 23.7
+cord 6 5 0.786
+cord 4 1 0.678
+cord 9 8 0.749
+cord 7 3 0.689
+cord 1 8 0.991
+cord 5 7 0.908
+cord 10 8 0.86
+
+puzzle Night 273
+cuts 3
+hook -0.62 0
+lamp -0.622 -1.237 -0.001 ring -0.775 -1.176 -0.051
+hook 0 0
+lamp -0 -1.213 -0 ring -0.067 -1.118 -0.004
+hook 0.62 0
+lamp 0.62 -1.418 0 ring 0.597 -1.203 0.01
+knot -0.622 -0.618 -0.001
+knot -0.623 -0.727 -0.001
+hook -0.95 -0.101
+knot -0 -0.58 -0
+knot -0 -0.736 -0
+hook -0.273 -0.011
+knot 0.62 -0.656 0
+knot 0.62 -0.742 0
+hook 0.849 0.029
+spring 0 6 0.078 18.7
+cord 6 7 0.109
+spring 7 1 0.108 18.2
+spring 2 9 0.058 19.5
+cord 9 10 0.155
+spring 10 3 0.093 25.5
+spring 4 12 0.064 17.2
+cord 12 13 0.086
+spring 13 5 0.09 16.7
+cord 8 7 0.804
+spring 6 1 0.363 9.8
+cord 11 10 0.884
+cord 9 3 0.702
+cord 14 13 0.871
+cord 12 5 0.831
+cord 1 9 1.101
+cord 9 13 0.697
+
+puzzle Night 274
+cuts 1
+hook 0 0
+lamp 0 -1.375 -0 ring 0 -1.238 -0
+knot 0 -0.442 -0
+knot 0 -0.799 -0
+knot 0 -0.914 -0
+hook 0.429 -0.103
+hook 0.18 0.038
+spring 0 2 0.056 26.9
+spring 2 3 0.103 36.4
+cord 3 4 0.114
+spring 4 1 0.106 26.7
+cord 2 4 0.472
+cord 3 1 0.576
+cord 5 4 1.031
+cord 6 4 0.971
+
+puzzle Night 275
+cuts 1
+hook 0 0
+lamp 0.006 -1.516 0 ring 0.06 -1.371 0.004
+knot 0.003 -0.585 0
+knot 0.001 -0.254 0
+knot 0.005 -1.048 0
+knot 0.006 -1.219 0
+hook 0.23 0.015
+hook -0.759 0.036
+spring 0 3 0.066 54.8
+cord 3 2 0.33
+spring 2 4 0.05 24.1
+cord 4 5 0.171
+spring 5 1 0.081 41.2
+cord 6 5 1.24
+cord 4 1 0.468
+cord 7 1 1.781
+
+puzzle Night 276
+cuts 1
+hook 0 0
+lamp 0 -1.769 -0 ring 0 -1.673 -0
+knot 0 -0.62 -0
+knot 0 -1.142 -0
+knot 0 -1.236 -0
+hook 0.586 -0.087
+hook -0.207 0.023
+spring 0 2 0.083 19.4
+spring 2 3 0.085 23.3
+cord 3 4 0.094
+spring 4 1 0.098 19.9
+cord 2 4 0.688
+spring 3 1 0.578 23.6
+cord 5 2 0.906
+cord 6 3 1.226
+
+puzzle Night 277
+cuts 2
+hook 0 0
+lamp 0 -1.949 0 ring -0.096 -1.782 -0.03
+knot 0 -1.048 0
+knot 0 -0.487 0
+knot 0 -0.612 0
+hook -0.335 -0.105
+knot 0 -1.45 0
+knot 0 -1.593 0
+hook 0.221 -0.107
+hook -0.7 -0.042
+spring 0 3 0.104 28.2
+cord 3 4 0.125
+spring 4 2 0.111 30.5
+spring 2 6 0.111 35.2
+cord 6 7 0.142
+spring 7 1 0.115 40.7
+cord 5 4 0.76
+cord 3 2 0.562
+cord 2 7 0.638
+cord 6 1 0.558
+cord 8 3 0.618
+cord 9 3 0.922
+
+puzzle Night 278
+cuts 2
+hook -0.42 0
+lamp -0.171 -1.194 0.003 ring -0.349 -1.138 0.034
+hook 0.42 0
+lamp 0.295 -1.39 0.009 ring 0.205 -1.151 0.048
+knot -0.303 -0.575 0.001
+knot -0.284 -0.664 0.002
+hook -0.678 0.042
+knot 0.315 -0.601 0.008
+knot 0.295 -0.708 0.009
+hook 0.226 0.086
+spring 0 4 0.072 16.7
+cord 4 5 0.091
+spring 5 1 0.059 17
+spring 2 7 0.117 21.8
+cord 7 8 0.109
+spring 8 3 0.094 16.7
+cord 6 5 0.853
+cord 4 1 0.817
+cord 9 8 0.715
+cord 7 3 0.858
+spring 1 8 0.553 20.5
+cord 5 8 0.887
+
+puzzle Night 279
+cuts 3
+hook -0.42 0
+lamp -0.251 -1.43 -0.005 ring -0.285 -1.276 -0.017
+hook 0.42 0
+lamp 0.282 -1.267 -0.002 ring 0.548 -1.11 -0.012
+knot -0.255 -0.623 -0.004
+knot -0.251 -0.78 -0.005
+hook -0.112 -0.041
+knot 0.307 -0.57 -0.002
+knot 0.282 -0.693 -0.002
+hook 0.732 -0.028
+spring 0 4 0.093 17.3
+cord 4 5 0.156
+spring 5 1 0.056 16.5
+spring 2 7 0.086 19.3
+cord 7 8 0.126
+spring 8 3 0.101 20.8
+spring 6 5 0.712 15.9
+cord 4 1 0.846
+cord 9 8 0.827
+cord 7 3 0.717
+cord 5 7 0.907
+spring 4 8 0.383 14.1
+
+puzzle Night 280
+cuts 3
+hook -0.62 0
+lamp -0.574 -1.156 0.028 ring -0.539 -1.076 0.049
+hook 0 0
+lamp 0.004 -1.152 0 ring 0.15 -1.011 0.005
+hook 0.62 0
+lamp 0.62 -1.169 -0 ring 0.69 -1.051 -0.022
+knot -0.585 -0.497 0.021
+knot -0.574 -0.662 0.028
+hook -0.47 0.091
+knot 0.003 -0.606 0
+knot 0.004 -0.75 0
+hook 0.38 0.012
+knot 0.62 -0.629 -0
+knot 0.62 -0.811 -0
+hook 0.95 -0.104
+spring 0 6 0.081 17
+cord 6 7 0.165
+spring 7 1 0.054 22.3
+spring 2 9 0.087 19.5
+cord 9 10 0.144
+spring 10 3 0.062 28.9
+spring 4 12 0.082 18.7
+cord 12 13 0.182
+spring 13 5 0.103 36.8
+spring 8 7 0.516 20.3
+cord 6 1 0.72
+cord 11 10 0.839
+cord 9 3 0.613
+cord 14 13 0.927
+cord 12 5 0.54
+cord 7 10 0.719
+cord 10 5 0.833
+
+puzzle Night 281
+cuts 1
+hook 0 0
+lamp 0.01 -1.705 0.003 ring -0.13 -1.612 0.035
+knot 0.01 -1.177 0.003
+knot 0.01 -0.548 0.003
+knot 0.01 -0.652 0.003
+hook -0.404 0.109
+hook -0.805 -0.019
+hook 0.481 0.116
+spring 0 3 0.078 21.6
+cord 3 4 0.104
+spring 4 2 0.102 23.6
+spring 2 1 0.09 22.4
+cord 5 4 0.88
+cord 3 2 0.685
+cord 6 4 1.067
+cord 7 3 0.731
+
+puzzle Night 282
+cuts 1
+hook 0 0
+lamp 0 -1.956 0 ring -0.089 -1.753 0.046
+knot 0 -1.308 0
+knot 0 -0.722 0
+knot 0 -0.845 0
+hook -0.228 0.118
+knot 0 -1.684 0
+hook -0.41 -0.034
+spring 0 3 0.074 16.4
+cord 3 4 0.123
+spring 4 2 0.057 25.2
+spring 2 6 0.114 38.1
+spring 6 1 0.103 58.1
+cord 5 4 0.902
+cord 3 2 0.638
+cord 7 6 1.814
+
+puzzle Night 283
+cuts 1
+hook 0 0
+lamp 0 -1.525 0 ring 0 -1.433 0
+knot 0 -0.362 0
+knot 0 -0.901 0
+knot 0 -1.03 0
+hook 0.761 0.112
+hook -0.414 0.047
+spring 0 2 0.075 36.2
+spring 2 3 0.091 22.8
+cord 3 4 0.129
+spring 4 1 0.105 22.9
+cord 2 4 0.68
+spring 3 1 0.548 11.7
+cord 5 3 1.237
+cord 6 1 1.649
+
+puzzle Night 284
+cuts 2
+hook 0 0
+lamp -0.055 -1.912 -0.031 ring -0.05 -1.749 -0.046
+knot -0.055 -0.957 -0.031
+knot -0.041 -0.369 -0.023
+knot -0.055 -0.483 -0.031
+hook -0.19 -0.107
+knot -0.055 -1.37 -0.031
+knot -0.055 -1.511 -0.031
+hook 0.284 0.001
+hook -0.622 -0.118
+spring 0 3 0.087 27.3
+cord 3 4 0.115
+spring 4 2 0.117 29.1
+spring 2 6 0.087 31.2
+cord 6 7 0.14
+spring 7 1 0.063 29.1
+spring 5 4 0.334 18.6
+cord 3 2 0.622
+cord 2 7 0.638
+cord 6 1 0.604
+cord 8 4 0.675
+cord 9 4 0.852
+
+puzzle Night 285
+cuts 2
+hook -0.42 0
+lamp -0.408 -1.162 0 ring -0.401 -1.02 -0.028
+hook 0.42 0
+lamp 0.412 -1.097 -0 ring 0.419 -0.979 0.021
+knot -0.412 -0.445 0
+knot -0.408 -0.613 0
+hook -0.654 -0.056
+knot 0.412 -0.42 -0
+knot 0.412 -0.533 -0
+hook 0.608 0.044
+hook 0.943 -0.056
+spring 0 4 0.081 27.9
+cord 4 5 0.167
+spring 5 1 0.068 20.4
+spring 2 7 0.081 30.2
+cord 7 8 0.112
+spring 8 3 0.102 21.2
+cord 6 5 0.674
+cord 4 1 0.801
+cord 9 8 0.614
+cord 7 3 0.74
+cord 5 7 0.843
+cord 4 8 0.89
+cord 10 3 1.243
+
+puzzle Night 286
+cuts 3
+hook -0.42 0
+lamp -0.261 -1.293 0 ring -0.566 -1.193 0.024
+hook 0.42 0
+lamp 0.299 -1.143 0.001 ring 0.421 -1.015 0.009
+knot -0.3 -0.554 0
+knot -0.261 -0.735 0
+hook -0.846 0.058
+knot 0.296 -0.644 0.001
+knot 0.299 -0.813 0.001
+hook 0.648 0.036
+spring 0 4 0.114 22.3
+cord 4 5 0.185
+spring 5 1 0.052 19.4
+spring 2 7 0.061 17.4
+cord 7 8 0.168
+spring 8 3 0.092 41.1
+cord 6 5 0.964
+cord 4 1 0.801
+cord 9 8 0.885
+cord 7 3 0.539
+spring 5 7 0.474 23.9
+cord 4 8 0.97
+
+puzzle Night 287
+cuts 3
+hook -0.62 0
+lamp -0.469 -1.234 -0.001 ring -0.511 -1.158 0.038
+hook 0 0
+lamp -0.082 -1.188 -0.004 ring -0.109 -1.089 -0.031
+hook 0.62 0
+lamp 0.605 -1.056 0.002 ring 0.441 -0.924 0.036
+knot -0.562 -0.482 -0
+knot -0.544 -0.633 -0.001
+hook -0.382 0.088
+knot -0.062 -0.601 -0.003
+knot -0.088 -0.793 -0.004
+hook -0.234 -0.069
+knot 0.608 -0.391 0.001
+knot 0.605 -0.509 0.002
+hook 0.315 0.062
+spring 0 6 0.094 23.1
+cord 6 7 0.151
+spring 7 1 0.101 17.1
+spring 2 9 0.117 21.9
+cord 9 10 0.194
+spring 10 3 0.072 20.5
+spring 4 12 0.108 35.2
+cord 12 13 0.117
+spring 13 5 0.056 20
+cord 8 7 0.814
+cord 6 1 0.821
+cord 11 10 0.809
+spring 9 3 0.403 17.3
+cord 14 13 0.588
+cord 12 5 0.71
+spring 1 10 0.514 24
+cord 10 13 0.749
+
+puzzle Night 288
+cuts 1
+hook 0 0
+lamp -0.008 -1.862 -0.002 ring -0.073 -1.632 -0.021
+knot -0.004 -0.572 -0.001
+knot -0.007 -1.069 -0.002
+knot -0.008 -1.201 -0.002
+hook -0.418 -0.118
+hook 0.834 0.074
+spring 0 2 0.06 19.9
+spring 2 3 0.077 23.8
+cord 3 4 0.131
+spring 4 1 0.106 17.7
+cord 2 4 0.736
+cord 3 1 0.864
+cord 5 4 1.274
+cord 6 1 2.147
+
+puzzle Night 289
+cuts 1
+hook 0 0
+lamp 0 -1.896 0 ring 0 -1.696 0
+knot 0 -0.697 0
+knot 0 -0.344 0
+knot 0 -1.197 0
+knot 0 -1.313 0
+hook -0.833 0.066
+spring 0 3 0.095 42.7
+spring 3 2 0.105 41.8
+spring 2 4 0.102 25.7
+cord 4 5 0.116
+spring 5 1 0.052 17.8
+cord 2 5 0.669
+cord 4 1 0.7
+cord 6 1 2.112
+
+puzzle Night 290
+cuts 1
+hook 0 0
+lamp -0 -1.879 -0 ring -0 -1.652 -0
+knot -0 -0.536 -0
+knot -0 -1.147 -0
+knot -0 -1.234 -0
+hook 0.425 0.061
+hook -0.589 0.058
+spring 0 2 0.058 21.8
+spring 2 3 0.073 18.2
+cord 3 4 0.086
+spring 4 1 0.094 17.8
+cord 2 4 0.698
+cord 3 1 0.812
+cord 5 3 1.242
+cord 6 3 1.38
+
+puzzle Night 291
+cuts 2
+hook 0 0
+lamp -0.22 -1.544 -0.032 ring -0.196 -1.383 -0.05
+knot -0.22 -0.734 -0.032
+knot -0.155 -0.305 -0.023
+knot -0.22 -0.431 -0.032
+hook 0.219 -0.069
+knot -0.22 -1.11 -0.032
+knot -0.22 -1.205 -0.032
+hook -0.778 -0.113
+hook 0.494 -0.069
+spring 0 3 0.089 34.3
+cord 3 4 0.142
+spring 4 2 0.097 50.6
+spring 2 6 0.09 35.6
+cord 6 7 0.095
+spring 7 1 0.11 42.8
+cord 5 4 0.666
+cord 3 2 0.46
+cord 2 7 0.496
+cord 6 1 0.459
+spring 8 4 0.486 22.3
+cord 9 2 1.055
+
+puzzle Night 292
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.165 0 ring -0.453 -1.037 0.002
+hook 0.42 0
+lamp 0.442 -1.347 0.011 ring 0.459 -1.258 0.046
+knot -0.42 -0.446 0
+knot -0.42 -0.572 0
+hook -0.668 0.001
+knot 0.437 -0.593 0.009
+knot 0.442 -0.776 0.011
+hook 0.657 0.119
+spring 0 4 0.072 27.2
+cord 4 5 0.126
+spring 5 1 0.082 19.2
+spring 2 7 0.089 18.3
+cord 7 8 0.182
+spring 8 3 0.069 19.5
+cord 6 5 0.723
+cord 4 1 0.781
+spring 9 8 0.746 15.4
+cord 7 3 0.814
+cord 5 7 0.874
+cord 1 7 1.072
+
+puzzle Night 293
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.354 0 ring -0.252 -1.274 -0.016
+hook 0.42 0
+lamp 0.42 -1.26 0 ring 0.529 -1.111 0.035
+knot -0.42 -0.595 0
+knot -0.42 -0.723 0
+hook -0.782 0.052
+knot 0.42 -0.648 0
+knot 0.42 -0.808 0
+hook 0.684 0.084
+hook 0.545 -0.089
+spring 0 4 0.063 19.2
+cord 4 5 0.128
+spring 5 1 0.115 19
+spring 2 7 0.055 17.2
+cord 7 8 0.159
+spring 8 3 0.059 25
+cord 6 5 0.905
+cord 4 1 0.78
+cord 9 8 0.902
+cord 7 3 0.711
+cord 5 3 1.056
+cord 10 5 1.288
+
+puzzle Night 294
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.071 0 ring -0.529 -0.951 -0.002
+hook 0 0
+lamp 0.024 -1.208 0 ring 0.171 -1.102 0.044
+hook 0.62 0
+lamp 0.613 -1.129 0.005 ring 0.741 -1.026 0.041
+knot -0.62 -0.481 0
+knot -0.62 -0.632 0
+hook -0.381 -0.007
+knot 0.011 -0.547 0
+knot 0.013 -0.635 0
+hook 0.45 0.112
+knot 0.62 -0.665 0.004
+knot 0.62 -0.797 0.005
+hook 0.95 0.112
+spring 0 6 0.08 25.4
+cord 6 7 0.15
+spring 7 1 0.099 28.8
+spring 2 9 0.052 20.6
+cord 9 10 0.088
+spring 10 3 0.054 18.9
+spring 4 12 0.082 16.7
+cord 12 13 0.131
+spring 13 5 0.092 40.9
+cord 8 7 0.748
+cord 6 1 0.609
+cord 11 10 0.878
+cord 9 3 0.754
+cord 14 13 0.869
+cord 12 5 0.562
+cord 7 9 0.659
+cord 3 5 0.594
+
+puzzle Night 295
+cuts 1
+hook 0 0
+lamp -0.009 -1.419 -0.001 ring -0.127 -1.251 -0.011
+knot -0.009 -1.087 -0.001
+knot -0.008 -0.5 -0.001
+knot -0.009 -0.603 -0.001
+hook -0.302 -0.027
+hook -0.167 -0.083
+hook -0.464 -0.005
+spring 0 3 0.099 25.2
+cord 3 4 0.102
+spring 4 2 0.093 24.7
+spring 2 1 0.051 34.9
+cord 5 4 0.671
+cord 3 2 0.587
+cord 6 3 0.59
+cord 7 1 1.532
+
+puzzle Night 296
+cuts 1
+hook 0 0
+lamp 0.064 -1.925 -0.008 ring 0.086 -1.783 -0.01
+knot 0.031 -0.671 -0.004
+knot 0.017 -0.379 -0.002
+knot 0.054 -1.161 -0.007
+knot 0.064 -1.359 -0.008
+hook 0.304 -0.037
+spring 0 3 0.111 31.5
+spring 3 2 0.109 44.9
+spring 2 4 0.062 18.8
+cord 4 5 0.198
+spring 5 1 0.102 21.1
+cord 2 5 0.816
+cord 4 1 0.824
+spring 6 5 1.144 9.3
+
+puzzle Night 297
+cuts 1
+hook 0 0
+lamp -0 -1.915 0 ring -0 -1.703 0
+knot -0 -0.642 0
+knot -0 -1.2 0
+knot -0 -1.337 0
+hook -0.547 0.043
+hook 0.184 0.016
+spring 0 2 0.116 19.8
+spring 2 3 0.112 22.9
+cord 3 4 0.137
+spring 4 1 0.117 20.2
+cord 2 4 0.715
+cord 3 1 0.715
+cord 5 1 2.089
+cord 6 1 2.01
+
+puzzle Night 298
+cuts 2
+hook 0 0
+lamp -0.001 -1.769 0 ring -0.088 -1.547 0.052
+knot -0.001 -0.888 0
+knot -0 -0.404 0
+knot -0 -0.496 0
+hook -0.18 0.107
+knot -0.001 -1.252 0
+knot -0.001 -1.358 0
+hook 0.384 0.085
+hook -0.629 0.043
+spring 0 3 0.059 31.2
+cord 3 4 0.091
+spring 4 2 0.07 32.2
+spring 2 6 0.093 34.4
+cord 6 7 0.106
+spring 7 1 0.099 31.4
+cord 5 4 0.573
+cord 3 2 0.561
+cord 2 7 0.471
+cord 6 1 0.537
+cord 8 3 0.641
+cord 9 7 1.497
+
+puzzle Night 299
+cuts 2
+hook -0.42 0
+lamp -0.41 -1.279 -0.002 ring -0.253 -1.16 -0.026
+hook 0.42 0
+lamp 0.42 -1.119 0 ring 0.441 -0.958 0.046
+knot -0.412 -0.543 -0.001
+knot -0.41 -0.717 -0.002
+hook -0.181 -0.045
+knot 0.42 -0.524 0
+knot 0.42 -0.633 0
+hook 0.614 0.118
+hook 0.134 -0.046
+spring 0 4 0.062 20.3
+cord 4 5 0.174
+spring 5 1 0.057 17.1
+spring 2 7 0.084 23.2
+cord 7 8 0.109
+spring 8 3 0.1 25.4
+cord 6 5 0.754
+spring 4 1 0.67 17.8
+cord 9 8 0.706
+cord 7 3 0.633
+cord 4 8 0.89
+cord 10 7 0.681
+
+puzzle Night 300
+cuts 3
+hook -0.42 0
+lamp -0.349 -1.134 0.001 ring -0.609 -1.047 0.003
+hook 0.42 0
+lamp 0.239 -1.104 -0 ring 0.479 -0.968 -0.01
+knot -0.372 -0.409 0.001
+knot -0.349 -0.603 0.001
+hook -0.763 0.006
+knot 0.263 -0.624 -0
+knot 0.238 -0.714 -0
+hook 0.617 -0.032
+hook 0.753 -0.017
+spring 0 4 0.062 24.2
+cord 4 5 0.195
+spring 5 1 0.074 21.5
+spring 2 7 0.059 16.7
+cord 7 8 0.093
+spring 8 3 0.072 29.6
+cord 6 5 0.731
+cord 4 1 0.808
+cord 9 8 0.809
+cord 7 3 0.481
+spring 5 8 0.459 18.5
+cord 10 8 0.897
+
+puzzle Night 301
+cuts 3
+hook -0.62 0
+lamp -0.611 -1.13 -0 ring -0.708 -1.067 0.007
+hook 0 0
+lamp -0.007 -1.06 0 ring -0.06 -0.973 0.025
+hook 0.62 0
+lamp 0.62 -1.243 0 ring 0.648 -1.074 0.042
+knot -0.613 -0.486 -0
+knot -0.61 -0.641 -0
+hook -0.95 0.014
+knot -0.005 -0.377 0
+knot -0.007 -0.496 0
+hook -0.201 0.042
+knot 0.62 -0.533 0
+knot 0.62 -0.643 0
+hook 0.859 0.081
+spring 0 6 0.061 24
+cord 6 7 0.155
+spring 7 1 0.116 17.9
+spring 2 9 0.074 33.8
+cord 9 10 0.119
+spring 10 3 0.101 21.2
+spring 4 12 0.061 21.6
+cord 12 13 0.11
+spring 13 5 0.073 18.6
+cord 8 7 0.755
+spring 6 1 0.514 23.9
+cord 11 10 0.618
+cord 9 3 0.764
+cord 14 13 0.733
+cord 12 5 0.8
+cord 7 10 0.621
+cord 3 5 0.715
+
+puzzle Night 302
+cuts 1
+hook 0 0
+lamp -0 -1.83 0 ring -0 -1.623 0
+knot -0 -0.543 0
+knot -0 -1.193 0
+knot -0 -1.33 0
+hook -0.194 -0.104
+hook 0.278 0.036
+spring 0 2 0.119 24.5
+spring 2 3 0.091 18.2
+cord 3 4 0.136
+spring 4 1 0.052 21.9
+cord 2 4 0.83
+cord 3 1 0.675
+cord 5 1 1.908
+cord 6 3 1.242
+
+puzzle Night 303
+cuts 1
+hook 0 0
+lamp -0.033 -1.622 -0.016 ring -0.078 -1.497 -0.036
+knot -0.033 -1.151 -0.016
+knot -0.027 -0.473 -0.013
+knot -0.033 -0.583 -0.016
+hook -0.177 -0.082
+hook -0.852 -0.081
+spring 0 3 0.069 20.9
+cord 3 4 0.11
+spring 4 2 0.057 19.4
+spring 2 1 0.056 23.6
+spring 5 4 0.487 17.4
+cord 3 2 0.678
+cord 6 2 1.544
+
+puzzle Night 304
+cuts 1
+hook 0 0
+lamp 0.043 -1.597 0.005 ring 0.043 -1.412 0.005
+knot 0.043 -0.353 0.005
+knot 0.043 -0.913 0.005
+knot 0.043 -1.051 0.005
+hook 0.882 0.098
+hook 0.305 0.035
+spring 0 2 0.067 31.2
+spring 2 3 0.107 22.5
+cord 3 4 0.138
+spring 4 1 0.061 20.2
+cord 2 4 0.751
+cord 3 1 0.73
+cord 5 2 1.056
+spring 6 2 0.251 9.7
+
+puzzle Night 305
+cuts 2
+hook 0 0
+lamp 0 -1.729 -0 ring -0.096 -1.598 0.018
+knot 0 -0.711 -0
+knot 0 -0.322 -0
+knot 0 -0.422 -0
+hook -0.289 0.053
+knot 0 -1.023 -0
+knot 0 -1.325 -0
+knot 0 -1.438 -0
+hook 0.538 0.081
+hook 0.276 -0.041
+spring 0 3 0.052 40.7
+cord 3 4 0.1
+spring 4 2 0.058 45.9
+spring 2 6 0.088 46.5
+spring 6 7 0.073 44.5
+cord 7 8 0.113
+spring 8 1 0.091 49
+cord 5 4 0.538
+cord 3 2 0.418
+cord 6 8 0.471
+cord 7 1 0.43
+cord 9 6 1.195
+cord 10 1 1.848
+
+puzzle Night 306
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.268 0 ring -0.294 -1.207 -0.026
+hook 0.42 0
+lamp 0.42 -1.324 -0 ring 0.59 -1.171 -0.033
+knot -0.42 -0.65 0
+knot -0.42 -0.836 0
+hook -0.173 -0.065
+knot 0.42 -0.501 -0
+knot 0.42 -0.682 -0
+hook 0.825 -0.067
+spring 0 4 0.096 18.4
+cord 4 5 0.186
+spring 5 1 0.087 21.3
+spring 2 7 0.073 23.8
+cord 7 8 0.18
+spring 8 3 0.089 17.7
+cord 6 5 0.949
+spring 4 1 0.509 22.8
+cord 9 8 0.831
+cord 7 3 0.887
+cord 5 8 0.934
+cord 1 3 0.885
+
+puzzle Night 307
+cuts 3
+hook -0.42 0
+lamp -0.418 -2.012 -0 ring -0.519 -1.94 0.061
+hook 0.42 0
+lamp 0.418 -1.104 0 ring 0.308 -0.986 -0
+knot -0.418 -0.65 -0
+knot -0.418 -0.762 -0
+knot -0.418 -1.136 -0
+knot -0.418 -1.329 -0
+hook -0.024 -0.045
+hook -0.653 0.09
+knot 0.418 -0.58 0
+spring 0 4 0.115 19.8
+cord 4 5 0.111
+spring 5 6 0.066 33.1
+cord 6 7 0.193
+spring 7 1 0.119 17.4
+spring 2 10 0.083 20.1
+spring 10 3 0.111 23.7
+cord 8 5 0.937
+cord 9 7 1.374
+cord 4 1 1.445
+cord 6 1 0.934
+cord 4 10 0.839
+cord 4 3 1.021
+
+puzzle Night 308
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.37 -0 ring -0.468 -1.231 -0.028
+hook 0 0
+lamp 0.097 -1.07 0.025 ring 0.144 -1.014 0.042
+hook 0.62 0
+lamp 0.62 -1.274 0 ring 0.742 -1.149 -0.04
+knot -0.62 -0.634 -0
+knot -0.62 -0.824 -0
+hook -0.216 -0.081
+knot 0.071 -0.43 0.018
+knot 0.097 -0.588 0.025
+hook 0.313 0.081
+knot 0.62 -0.675 0
+knot 0.62 -0.806 0
+hook 0.95 -0.108
+spring 0 6 0.071 18.1
+cord 6 7 0.19
+spring 7 1 0.069 20.6
+spring 2 9 0.07 19.5
+cord 9 10 0.16
+spring 10 3 0.108 26.2
+spring 4 12 0.099 17.7
+cord 12 13 0.13
+spring 13 5 0.099 26.6
+cord 8 7 1.021
+cord 6 1 0.789
+spring 11 10 0.476 22.3
+cord 9 3 0.714
+cord 14 13 0.934
+cord 12 5 0.691
+cord 6 3 0.902
+cord 10 13 0.71
+
+puzzle Night 309
+cuts 1
+hook 0 0
+lamp 0.016 -1.713 0.004 ring 0.049 -1.495 0.035
+knot 0.016 -1.256 0.004
+knot 0.013 -0.548 0.003
+knot 0.016 -0.656 0.004
+hook 0.313 0.082
+hook -0.674 0.014
+hook 0.695 -0.109
+spring 0 3 0.102 22.1
+cord 3 4 0.107
+spring 4 2 0.078 18.4
+spring 2 1 0.102 27.6
+cord 5 4 0.724
+cord 3 2 0.708
+cord 6 4 1.004
+cord 7 2 1.513
+
+puzzle Night 310
+cuts 1
+hook 0 0
+lamp -0.017 -1.606 -0.003 ring -0.139 -1.485 -0.024
+knot -0.005 -0.422 -0.001
+knot -0.014 -1.088 -0.003
+knot -0.017 -1.262 -0.003
+hook -0.557 -0.098
+cord 0 2 0.422
+spring 2 3 0.061 16.4
+cord 3 4 0.173
+spring 4 1 0.109 41.6
+cord 2 4 0.925
+cord 3 1 0.539
+cord 5 4 1.376
+
+puzzle Night 311
+cuts 1
+hook 0 0
+lamp -0.05 -1.635 -0.026 ring -0.07 -1.513 -0.037
+knot -0.05 -1.05 -0.026
+knot -0.041 -0.396 -0.021
+knot -0.05 -0.477 -0.026
+hook -0.222 -0.116
+hook 0.217 0.111
+hook 0.715 0.061
+spring 0 3 0.051 23.4
+cord 3 4 0.081
+spring 4 2 0.117 21.1
+spring 2 1 0.117 21
+spring 5 4 0.4 21.8
+cord 3 2 0.654
+cord 6 4 0.679
+cord 7 1 1.891
+
+puzzle Night 312
+cuts 2
+hook 0 0
+lamp -0.018 -1.692 -0.004 ring 0.103 -1.572 0.022
+knot -0.018 -1.059 -0.004
+knot -0.013 -0.27 -0.002
+knot -0.018 -0.381 -0.004
+hook -0.31 -0.061
+knot -0.018 -0.679 -0.004
+knot -0.018 -0.806 -0.004
+hook 0.442 0.092
+knot -0.018 -1.308 -0.004
+knot -0.018 -1.407 -0.004
+spring 0 3 0.07 52.7
+cord 3 4 0.11
+spring 4 6 0.108 50.7
+cord 6 7 0.126
+spring 7 2 0.052 46.2
+spring 2 9 0.064 55
+cord 9 10 0.098
+spring 10 1 0.051 41.9
+spring 5 4 0.408 10.9
+spring 3 2 0.722 16.9
+cord 8 7 0.948
+cord 6 2 0.437
+cord 2 10 0.406
+cord 9 1 0.406
+
+puzzle Night 313
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.394 -0 ring -0.526 -1.138 -0.029
+hook 0.42 0
+lamp 0.42 -1.23 0 ring 0.227 -1.083 0.012
+knot -0.42 -0.682 -0
+knot -0.42 -0.781 -0
+hook -0.779 -0.008
+knot 0.42 -0.461 0
+knot 0.42 -0.546 0
+hook 0.06 0.022
+hook -0.646 -0.061
+spring 0 4 0.062 16.5
+cord 4 5 0.099
+spring 5 1 0.05 17.4
+spring 2 7 0.112 29.2
+cord 7 8 0.085
+spring 8 3 0.104 16.9
+cord 6 5 0.948
+cord 4 1 0.75
+cord 9 8 0.679
+cord 7 3 0.822
+cord 5 8 0.943
+cord 10 5 0.83
+
+puzzle Night 314
+cuts 3
+hook -0.42 0
+lamp -0.344 -1.148 -0.008 ring -0.333 -1.026 0.034
+hook 0.42 0
+lamp 0.217 -1.228 -0.002 ring 0.344 -1.114 -0.041
+knot -0.344 -0.468 -0.008
+knot -0.344 -0.643 -0.008
+hook -0.261 0.063
+knot 0.258 -0.583 -0.002
+knot 0.217 -0.729 -0.002
+hook 0.235 -0.101
+hook -0.779 -0.116
+spring 0 4 0.083 27.2
+cord 4 5 0.175
+spring 5 1 0.108 24.7
+spring 2 7 0.112 19
+cord 7 8 0.151
+spring 8 3 0.105 24.9
+cord 6 5 0.705
+cord 4 1 0.774
+cord 9 8 0.855
+cord 7 3 0.686
+spring 4 8 0.501 23.5
+cord 4 7 0.898
+cord 10 4 0.648
+
+puzzle Night 315
+cuts 3
+hook -0.62 0
+lamp -0.615 -1.298 0 ring -0.765 -1.139 -0.012
+hook 0 0
+lamp -0.006 -1.264 -0 ring -0.136 -1.132 -0.017
+hook 0.62 0
+lamp 0.62 -1.444 -0 ring 0.634 -1.236 0.032
+knot -0.615 -0.596 0
+knot -0.615 -0.687 0
+hook -0.939 -0.024
+knot -0.006 -0.664 -0
+knot -0.006 -0.825 -0
+hook -0.358 -0.044
+knot 0.62 -0.718 -0
+knot 0.62 -0.819 -0
+hook 0.861 0.087
+spring 0 6 0.104 20.7
+cord 6 7 0.091
+spring 7 1 0.119 20
+spring 2 9 0.077 17.4
+cord 9 10 0.16
+spring 10 3 0.078 27.1
+spring 4 12 0.098 16.5
+cord 12 13 0.101
+spring 13 5 0.108 19
+cord 8 7 0.788
+cord 6 1 0.792
+cord 11 10 0.923
+cord 9 3 0.68
+cord 14 13 0.949
+cord 12 5 0.804
+cord 6 9 0.613
+cord 9 5 1.03
+
+puzzle Night 316
+cuts 1
+hook 0 0
+lamp -0 -1.669 0 ring -0 -1.475 0
+knot -0 -0.503 0
+knot -0 -1.134 0
+knot -0 -1.22 0
+hook 0.132 -0.092
+hook -0.442 0.051
+spring 0 2 0.051 23
+spring 2 3 0.068 18.1
+cord 3 4 0.086
+spring 4 1 0.085 27
+cord 2 4 0.754
+cord 3 1 0.548
+cord 5 1 1.767
+cord 6 2 0.749
+
+puzzle Night 317
+cuts 1
+hook 0 0
+lamp 0 -1.834 0 ring 0.08 -1.644 0.025
+knot 0 -1.234 0
+knot 0 -0.532 0
+knot 0 -0.662 0
+hook 0.149 0.047
+knot 0 -1.61 0
+hook -0.475 -0.083
+spring 0 3 0.067 22.8
+cord 3 4 0.129
+spring 4 2 0.072 20.4
+spring 2 6 0.089 34.9
+spring 6 1 0.069 62.8
+cord 5 4 0.706
+cord 3 2 0.761
+cord 7 2 1.385
+
+puzzle Night 318
+cuts 1
+hook 0 0
+lamp -0.012 -1.66 -0.003 ring -0.136 -1.516 0.022
+knot -0.012 -1.144 -0.003
+knot -0.012 -0.426 -0.003
+knot -0.012 -0.566 -0.003
+hook -0.309 0.049
+hook -0.846 -0.033
+hook -0.174 -0.043
+spring 0 3 0.082 28.2
+cord 3 4 0.139
+spring 4 2 0.094 20.1
+spring 2 1 0.074 22.2
+cord 5 4 0.701
+cord 3 2 0.718
+cord 6 4 1.126
+spring 7 3 0.405 14.4
+
+puzzle Night 319
+cuts 2
+hook 0 0
+lamp 0 -1.694 -0 ring -0.109 -1.558 -0.056
+knot 0 -0.924 -0
+knot 0 -0.376 -0
+knot 0 -0.482 -0
+hook -0.207 -0.106
+knot 0 -1.298 -0
+knot 0 -1.416 -0
+spring 0 3 0.104 39.7
+cord 3 4 0.106
+spring 4 2 0.118 32.2
+spring 2 6 0.083 31.1
+cord 6 7 0.118
+spring 7 1 0.103 49.1
+cord 5 4 0.558
+cord 3 2 0.612
+spring 2 7 0.441 22.4
+cord 6 1 0.396
+
+puzzle Night 320
+cuts 2
+hook -0.42 0
+lamp -0.416 -1.195 0 ring -0.243 -1.046 0.011
+hook 0.42 0
+lamp 0.336 -1.144 0.033 ring 0.273 -1.084 0.057
+knot -0.417 -0.437 0
+knot -0.416 -0.576 0
+hook -0.141 0.018
+knot 0.353 -0.427 0.026
+knot 0.336 -0.535 0.033
+hook 0.151 0.104
+spring 0 4 0.091 29.1
+cord 4 5 0.138
+spring 5 1 0.052 17.3
+spring 2 7 0.053 18.7
+cord 7 8 0.109
+spring 8 3 0.105 19.5
+cord 6 5 0.638
+cord 4 1 0.837
+spring 9 8 0.355 15.7
+cord 7 3 0.79
+cord 1 8 1.024
+cord 5 8 0.92
+
+puzzle Night 321
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.13 -0 ring -0.324 -0.951 -0.026
+hook 0.42 0
+lamp 0.398 -1.239 0.004 ring 0.298 -1.099 0.024
+knot -0.42 -0.531 -0
+knot -0.42 -0.642 -0
+hook -0.189 -0.062
+knot 0.402 -0.483 0.004
+knot 0.398 -0.58 0.004
+hook 0.097 0.063
+hook 0.252 -0.054
+spring 0 4 0.053 21.4
+cord 4 5 0.111
+spring 5 1 0.085 24.3
+spring 2 7 0.077 23.4
+cord 7 8 0.097
+spring 8 3 0.092 16.9
+cord 6 5 0.708
+cord 4 1 0.623
+spring 9 8 0.618 20.8
+cord 7 3 0.756
+cord 1 8 1.022
+cord 10 8 0.653
+
+puzzle Night 322
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.187 -0 ring -0.49 -1.093 0.027
+hook 0 0
+lamp 0 -1.187 -0 ring -0.055 -1.027 -0.01
+hook 0.62 0
+lamp 0.62 -1.433 0 ring 0.768 -1.221 0.013
+knot -0.62 -0.424 -0
+knot -0.62 -0.53 -0
+hook -0.47 0.037
+knot 0 -0.625 -0
+knot 0 -0.816 -0
+hook 0.425 -0.071
+knot 0.62 -0.641 0
+knot 0.62 -0.789 0
+hook 0.922 0.026
+spring 0 6 0.102 31.6
+cord 6 7 0.105
+spring 7 1 0.071 16.7
+spring 2 9 0.072 18.5
+cord 9 10 0.191
+spring 10 3 0.115 38.4
+spring 4 12 0.072 17.9
+cord 12 13 0.148
+spring 13 5 0.09 17.7
+cord 8 7 0.576
+cord 6 1 0.862
+cord 11 10 0.973
+cord 9 3 0.585
+cord 14 13 0.87
+cord 12 5 0.862
+cord 6 10 0.756
+cord 10 5 0.967
+
+puzzle Night 323
+cuts 1
+hook 0 0
+lamp -0.008 -1.817 0 ring -0.133 -1.611 0.004
+knot -0.008 -1.23 0
+knot -0.007 -0.639 0
+knot -0.008 -0.735 0
+hook -0.332 0.009
+hook 0.186 0.097
+hook -0.13 -0.026
+spring 0 3 0.116 19.4
+cord 3 4 0.096
+spring 4 2 0.055 21.7
+spring 2 1 0.096 20
+cord 5 4 0.803
+cord 3 2 0.591
+cord 6 3 0.756
+cord 7 2 1.328
+
+puzzle Night 324
+cuts 1
+hook 0 0
+lamp -0 -1.809 -0 ring -0.078 -1.621 -0.03
+knot -0 -0.708 -0
+knot -0 -0.315 -0
+knot -0 -1.048 -0
+knot -0 -1.226 -0
+hook -0.156 -0.061
+hook 0.372 0.065
+spring 0 3 0.063 42.1
+cord 3 2 0.392
+spring 2 4 0.066 37.1
+cord 4 5 0.178
+spring 5 1 0.101 20.4
+cord 6 5 1.282
+cord 4 1 0.833
+cord 7 4 1.137
+
+puzzle Night 325
+cuts 1
+hook 0 0
+lamp 0.044 -1.836 0 ring 0.163 -1.701 -0.02
+knot 0.044 -1.267 0
+knot 0.035 -0.542 0
+knot 0.044 -0.676 0
+hook 0.291 -0.113
+hook 0.523 0.001
+hook 0.672 -0.025
+spring 0 3 0.101 21.6
+cord 3 4 0.134
+spring 4 2 0.093 20.1
+spring 2 1 0.104 21.1
+cord 5 4 0.856
+cord 3 2 0.745
+spring 6 4 0.768 17.6
+cord 7 2 1.501
+
+puzzle Night 326
+cuts 2
+hook 0 0
+lamp 0 -1.894 0 ring -0.115 -1.775 -0.038
+knot 0 -0.821 0
+knot 0 -0.364 0
+knot 0 -0.462 0
+hook -0.21 -0.07
+knot 0 -1.079 0
+knot 0 -1.46 0
+knot 0 -1.599 0
+hook -0.392 0.073
+hook -0.831 0.106
+spring 0 3 0.102 41.8
+cord 3 4 0.097
+spring 4 2 0.101 41.1
+spring 2 6 0.051 50.4
+spring 6 7 0.112 38
+cord 7 8 0.138
+spring 8 1 0.091 48
+cord 5 4 0.532
+cord 3 2 0.555
+cord 6 8 0.551
+cord 7 1 0.507
+cord 9 6 1.177
+cord 10 3 1.009
+
+puzzle Night 327
+cuts 2
+hook -0.42 0
+lamp -0.406 -1.146 -0 ring -0.313 -1.061 0.002
+hook 0.42 0
+lamp 0.41 -1.087 -0 ring 0.54 -0.972 0.018
+knot -0.406 -0.6 -0
+knot -0.406 -0.706 -0
+hook -0.276 0.003
+knot 0.41 -0.428 0
+knot 0.41 -0.606 -0
+hook 0.683 0.033
+spring 0 4 0.063 18.9
+cord 4 5 0.106
+spring 5 1 0.063 24
+spring 2 7 0.064 28.2
+cord 7 8 0.178
+spring 8 3 0.051 22.8
+cord 6 5 0.798
+spring 4 1 0.515 23.8
+cord 9 8 0.687
+cord 7 3 0.756
+cord 4 7 0.835
+cord 5 8 0.865
+
+puzzle Night 328
+cuts 3
+hook -0.42 0
+lamp -0.272 -1.685 0 ring -0.301 -1.527 0.004
+hook 0.42 0
+lamp 0.255 -1.391 0.001 ring 0.528 -1.207 0.017
+knot -0.272 -0.71 0
+knot -0.272 -0.804 0
+knot -0.272 -1.182 0
+knot -0.272 -1.322 0
+hook -0.133 0.01
+hook -0.583 -0.091
+knot 0.275 -0.669 0.001
+knot 0.255 -0.759 0.001
+hook 0.651 0.037
+spring 0 4 0.078 17.1
+cord 4 5 0.094
+spring 5 6 0.086 22.8
+cord 6 7 0.14
+spring 7 1 0.067 21.2
+spring 2 10 0.082 16.5
+cord 10 11 0.091
+spring 11 3 0.118 19.1
+cord 8 5 0.874
+cord 9 7 1.534
+spring 4 1 0.807 21
+cord 6 1 0.649
+cord 12 11 0.857
+cord 10 3 0.797
+spring 4 11 0.427 22.1
+
+puzzle Night 329
+cuts 3
+hook -0.62 0
+lamp -0.559 -1.385 0.013 ring -0.398 -1.296 0.025
+hook 0 0
+lamp 0.013 -1.12 0.003 ring 0.238 -1.05 0.054
+hook 0.62 0
+lamp 0.62 -1.131 -0 ring 0.513 -1.029 -0.016
+knot -0.57 -0.606 0.01
+knot -0.559 -0.741 0.013
+hook -0.214 0.085
+knot 0.008 -0.305 0.002
+knot 0.013 -0.496 0.003
+hook 0.415 0.089
+knot 0.62 -0.581 -0
+knot 0.62 -0.687 -0
+hook 0.226 -0.059
+spring 0 6 0.083 16.6
+cord 6 7 0.136
+spring 7 1 0.1 18
+spring 2 9 0.056 39.6
+cord 9 10 0.19
+spring 10 3 0.099 18.7
+spring 4 12 0.061 19.6
+cord 12 13 0.105
+spring 13 5 0.104 28.9
+spring 8 7 0.615 8.2
+cord 6 1 0.877
+cord 11 10 0.644
+cord 9 3 0.883
+cord 14 13 0.872
+cord 12 5 0.592
+cord 7 9 0.838
+cord 3 5 0.652
+
+puzzle Night 330
+cuts 1
+hook 0 0
+lamp 0.053 -1.53 0.038 ring 0.076 -1.398 0.054
+knot 0.024 -0.399 0.017
+knot 0.048 -0.807 0.035
+knot 0.053 -0.885 0.038
+hook 0.13 0.093
+hook -0.185 0.086
+spring 0 2 0.052 17.8
+spring 2 3 0.067 17.5
+cord 3 4 0.077
+spring 4 1 0.107 18.2
+cord 2 4 0.719
+cord 3 1 0.784
+spring 5 4 0.667 19.1
+cord 6 3 1.316
+
+puzzle Night 331
+cuts 1
+hook 0 0
+lamp -0.007 -1.729 0.003 ring 0.188 -1.597 0.041
+knot -0.007 -1.188 0.003
+knot -0.007 -0.423 0.003
+knot -0.007 -0.513 0.003
+hook 0.389 0.084
+knot -0.007 -1.495 0.003
+hook -0.166 0.075
+spring 0 3 0.061 28
+cord 3 4 0.089
+spring 4 2 0.108 18
+spring 2 6 0.083 44.7
+spring 6 1 0.082 65
+cord 5 4 0.692
+cord 3 2 0.814
+cord 7 3 0.457
+
+puzzle Night 332
+cuts 1
+hook 0 0
+lamp -0.108 -1.73 0.004 ring -0.128 -1.596 0.01
+knot -0.071 -0.344 0.001
+knot -0.095 -0.459 0.001
+hook -0.442 -0.007
+knot -0.106 -1.034 0.004
+knot -0.108 -1.114 0.004
+hook -0.199 0.028
+hook 0.41 0.035
+spring 0 2 0.089 27.1
+cord 2 3 0.117
+spring 3 5 0.107 17.6
+cord 5 6 0.08
+spring 6 1 0.089 18.6
+spring 4 3 0.361 9.9
+cord 2 1 1.591
+spring 7 6 0.928 10.2
+cord 5 1 0.73
+cord 8 1 2.042
+
+puzzle Night 333
+cuts 2
+hook 0 0
+lamp 0.112 -1.727 0.023 ring 0.147 -1.605 0.039
+knot 0.112 -1.052 0.023
+knot 0.076 -0.225 0.016
+knot 0.112 -0.331 0.023
+hook 0.449 0.092
+knot 0.112 -0.62 0.023
+knot 0.112 -0.744 0.023
+hook 0.263 0.093
+knot 0.112 -1.297 0.023
+knot 0.112 -1.433 0.023
+spring 0 3 0.087 59.1
+cord 3 4 0.113
+spring 4 6 0.117 63
+cord 6 7 0.123
+spring 7 2 0.071 43.7
+spring 2 9 0.067 57.4
+cord 9 10 0.135
+spring 10 1 0.116 52
+spring 5 4 0.274 19.7
+cord 3 2 0.931
+cord 8 7 0.876
+cord 6 2 0.445
+cord 2 10 0.438
+cord 9 1 0.429
+
+puzzle Night 334
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.074 0 ring -0.465 -1.006 -0.021
+hook 0.42 0
+lamp 0.42 -1.264 -0 ring 0.605 -1.139 0.006
+knot -0.42 -0.533 0
+knot -0.42 -0.618 0
+hook -0.659 -0.048
+knot 0.42 -0.494 -0
+knot 0.42 -0.646 -0
+hook 0.865 0.015
+spring 0 4 0.077 22.4
+cord 4 5 0.085
+spring 5 1 0.113 22.1
+spring 2 7 0.088 25.1
+cord 7 8 0.152
+spring 8 3 0.075 18.1
+cord 6 5 0.71
+spring 4 1 0.411 17.1
+cord 9 8 0.837
+cord 7 3 0.829
+cord 1 7 1.134
+cord 4 7 0.875
+
+puzzle Night 335
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.51 -0 ring -0.16 -1.449 0.02
+hook 0.42 0
+lamp 0.42 -1.35 0 ring 0.33 -1.141 0.013
+knot -0.42 -0.707 -0
+knot -0.42 -0.851 -0
+hook -0.751 0.005
+knot 0.42 -0.527 0
+knot 0.42 -0.684 0
+hook 0.269 0.022
+hook 0.89 0.101
+spring 0 4 0.117 17.3
+cord 4 5 0.143
+spring 5 1 0.07 16.6
+spring 2 7 0.104 24.1
+cord 7 8 0.156
+spring 8 3 0.078 16.7
+cord 6 5 0.978
+cord 4 1 0.874
+cord 9 8 0.715
+cord 7 3 0.867
+cord 4 3 1.148
+cord 10 5 1.581
+
+puzzle Night 336
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.425 -0 ring -0.503 -1.21 0.019
+hook 0 0
+lamp -0 -1.245 -0 ring 0.117 -1.09 0.022
+hook 0.62 0
+lamp 0.62 -1.057 -0 ring 0.715 -0.989 0.005
+knot -0.62 -0.673 -0
+knot -0.62 -0.836 -0
+hook -0.281 0.054
+knot -0 -0.683 -0
+knot -0 -0.83 -0
+hook 0.206 0.059
+knot 0.62 -0.377 -0
+knot 0.62 -0.571 -0
+hook 0.95 0.01
+spring 0 6 0.057 16.5
+cord 6 7 0.163
+spring 7 1 0.065 17.8
+spring 2 9 0.111 17.8
+cord 9 10 0.147
+spring 10 3 0.099 31
+spring 4 12 0.069 33.1
+cord 12 13 0.194
+spring 13 5 0.106 25.8
+cord 8 7 0.975
+cord 6 1 0.751
+cord 11 10 0.876
+cord 9 3 0.61
+cord 14 13 0.73
+cord 12 5 0.764
+cord 7 3 0.812
+cord 9 13 0.695
+
+puzzle Night 337
+cuts 1
+hook 0 0
+lamp -0.007 -2.094 -0.002 ring -0.128 -1.658 -0.041
+knot -0.006 -1.06 -0.002
+knot -0.007 -1.138 -0.002
+hook -0.263 -0.084
+spring 0 2 0.111 10.5
+cord 2 3 0.077
+spring 3 1 0.064 11
+cord 4 3 1.169
+cord 2 1 1.048
+
+puzzle Night 338
+cuts 1
+hook 0 0
+lamp 0 -2.114 0 ring 0.151 -1.929 -0.038
+knot 0 -1.256 0
+knot 0 -0.579 0
+knot 0 -0.743 0
+hook 0.387 -0.096
+knot 0 -1.542 0
+hook -0.375 0.046
+spring 0 3 0.058 20.3
+cord 3 4 0.163
+spring 4 2 0.053 22.2
+spring 2 6 0.076 47.5
+cord 6 1 0.571
+cord 5 4 0.863
+cord 3 2 0.701
+cord 7 1 2.248
+
+puzzle Night 339
+cuts 1
+hook 0 0
+lamp -0.031 -1.779 -0.008 ring -0.108 -1.62 -0.03
+knot -0.031 -1.324 -0.008
+knot -0.026 -0.567 -0.007
+knot -0.031 -0.667 -0.008
+hook -0.275 -0.075
+hook 0.403 -0.103
+hook -0.631 0.11
+spring 0 3 0.07 18.5
+cord 3 4 0.1
+spring 4 2 0.111 18.2
+spring 2 1 0.058 24.7
+spring 5 4 0.653 20.9
+cord 3 2 0.757
+cord 6 1 1.943
+cord 7 3 0.968
+
+puzzle Night 340
+cuts 2
+hook 0 0
+lamp 0.147 -1.631 0.035 ring 0.192 -1.505 0.046
+knot 0.147 -0.978 0.035
+knot 0.059 -0.284 0.014
+knot 0.075 -0.358 0.018
+hook -0.361 0.029
+knot 0.13 -0.609 0.031
+knot 0.147 -0.683 0.035
+hook 0.443 0.106
+knot 0.147 -1.274 0.035
+knot 0.147 -1.423 0.035
+spring 0 3 0.108 42.2
+cord 3 4 0.075
+spring 4 6 0.104 48.2
+cord 6 7 0.076
+spring 7 2 0.067 44.7
+spring 2 9 0.106 53.9
+cord 9 10 0.148
+spring 10 1 0.057 62
+cord 5 4 0.674
+cord 3 2 0.801
+spring 8 7 0.584 24.3
+cord 6 2 0.37
+cord 2 10 0.469
+cord 9 1 0.357
+
+puzzle Night 341
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.133 0 ring -0.435 -0.955 0.01
+hook 0.42 0
+lamp 0.42 -1.237 0 ring 0.405 -1.118 0.012
+knot -0.42 -0.541 0
+knot -0.42 -0.676 0
+hook -0.786 0.021
+knot 0.42 -0.549 0
+knot 0.42 -0.745 0
+hook 0.713 0.021
+hook 0.053 -0.039
+spring 0 4 0.12 24.2
+cord 4 5 0.134
+spring 5 1 0.054 24.4
+spring 2 7 0.072 21.4
+cord 7 8 0.195
+spring 8 3 0.055 18.3
+cord 6 5 0.789
+cord 4 1 0.616
+cord 9 8 0.819
+spring 7 3 0.575 15.9
+cord 5 8 0.842
+cord 4 7 0.935
+cord 10 3 1.414
+
+puzzle Night 342
+cuts 3
+hook -0.42 0
+lamp -0.412 -1.252 0.001 ring -0.496 -1.117 -0.022
+hook 0.42 0
+lamp 0.408 -1.42 -0.003 ring 0.256 -1.198 -0.048
+knot -0.414 -0.639 0.001
+knot -0.412 -0.769 0.001
+hook -0.68 -0.077
+knot 0.41 -0.689 -0.003
+knot 0.408 -0.855 -0.003
+hook 0.031 -0.113
+hook 0.189 -0.068
+hook -0.235 0.025
+spring 0 4 0.057 16.8
+cord 4 5 0.13
+spring 5 1 0.116 26.8
+spring 2 7 0.103 16.9
+cord 7 8 0.166
+spring 8 3 0.066 19.6
+cord 6 5 0.912
+cord 4 1 0.63
+cord 9 8 0.941
+cord 7 3 0.753
+cord 4 7 0.899
+cord 10 3 1.485
+cord 11 5 0.79
+
+puzzle Night 343
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.087 -0 ring -0.684 -0.955 -0.029
+hook 0 0
+lamp -0 -1.144 -0 ring -0.064 -0.963 0.036
+hook 0.62 0
+lamp 0.62 -1.112 -0 ring 0.574 -1.001 -0.015
+knot -0.62 -0.554 -0
+knot -0.62 -0.712 -0
+hook -0.793 -0.078
+knot -0 -0.521 -0
+knot -0 -0.627 -0
+hook -0.168 0.077
+knot 0.62 -0.699 -0
+knot 0.62 -0.786 -0
+hook 0.465 -0.085
+spring 0 6 0.063 20.8
+cord 6 7 0.157
+spring 7 1 0.11 36.9
+spring 2 9 0.11 24.8
+cord 9 10 0.106
+spring 10 3 0.064 21.7
+spring 4 12 0.109 17.3
+cord 12 13 0.087
+spring 13 5 0.058 33.1
+cord 8 7 0.755
+cord 6 1 0.583
+cord 11 10 0.684
+cord 9 3 0.645
+cord 14 13 0.898
+cord 12 5 0.413
+cord 6 3 0.954
+cord 10 12 0.677
+
+puzzle Night 344
+cuts 1
+hook 0 0
+lamp 0 -1.589 0 ring 0 -1.418 0
+knot 0 -0.488 0
+knot 0 -1.016 0
+knot 0 -1.136 0
+hook -0.243 -0.08
+hook 0.125 0.025
+spring 0 2 0.103 27
+spring 2 3 0.071 22.4
+cord 3 4 0.119
+spring 4 1 0.068 25.5
+cord 2 4 0.686
+cord 3 1 0.611
+cord 5 4 1.212
+cord 6 2 0.555
+
+puzzle Night 345
+cuts 1
+hook 0 0
+lamp -0 -1.938 0 ring -0.014 -1.754 -0.016
+knot -0 -1.295 0
+knot -0 -0.575 0
+knot -0 -0.66 0
+hook -0.348 -0.021
+knot -0 -1.599 0
+hook 0.526 -0.046
+spring 0 3 0.061 20.6
+cord 3 4 0.084
+spring 4 2 0.078 18.3
+spring 2 6 0.059 40.9
+spring 6 1 0.082 38.2
+cord 5 4 0.808
+cord 3 2 0.808
+cord 7 4 0.917
+
+puzzle Night 346
+cuts 1
+hook 0 0
+lamp 0.008 -1.594 0.002 ring 0.16 -1.476 0.04
+knot 0.008 -1.086 0.002
+knot 0.007 -0.507 0.002
+knot 0.008 -0.625 0.002
+hook 0.311 0.077
+hook 0.751 0.059
+hook 0.596 0.025
+spring 0 3 0.109 25.5
+cord 3 4 0.118
+spring 4 2 0.09 26.9
+spring 2 1 0.095 23.8
+cord 5 4 0.698
+cord 3 2 0.671
+cord 6 2 1.358
+cord 7 2 1.27
+
+puzzle Night 347
+cuts 2
+hook 0 0
+lamp -0 -1.796 0 ring 0.077 -1.647 -0.035
+knot -0 -0.947 0
+knot -0 -0.535 0
+knot -0 -0.615 0
+hook 0.164 -0.075
+knot -0 -1.329 0
+knot -0 -1.446 0
+spring 0 3 0.105 25.1
+cord 3 4 0.081
+spring 4 2 0.066 28.7
+spring 2 6 0.066 32.2
+cord 6 7 0.117
+spring 7 1 0.073 32.5
+cord 5 4 0.661
+spring 3 2 0.265 19
+cord 2 7 0.595
+cord 6 1 0.467
+
+puzzle Night 348
+cuts 2
+hook -0.42 0
+lamp -0.425 -1.244 0 ring -0.507 -1.009 0.001
+hook 0.42 0
+lamp 0.416 -1.353 -0 ring 0.336 -1.148 -0.001
+knot -0.424 -0.539 0
+knot -0.425 -0.654 0
+hook -0.593 0.002
+knot 0.417 -0.626 -0
+knot 0.416 -0.806 -0
+hook 0.248 -0.002
+spring 0 4 0.058 20.6
+cord 4 5 0.114
+spring 5 1 0.079 19
+spring 2 7 0.096 18.8
+cord 7 8 0.18
+spring 8 3 0.118 22.9
+cord 6 5 0.675
+cord 4 1 0.705
+cord 9 8 0.824
+cord 7 3 0.775
+cord 4 3 1.254
+cord 4 7 0.91
+
+puzzle Night 349
+cuts 3
+hook -0.42 0
+lamp -0.233 -1.315 -0 ring -0.524 -1.215 -0.039
+hook 0.42 0
+lamp 0.342 -1.443 -0 ring 0.504 -1.235 -0.034
+knot -0.339 -0.583 -0
+knot -0.317 -0.737 -0
+hook -0.641 -0.083
+knot 0.342 -0.719 -0
+knot 0.342 -0.915 -0
+hook 0.632 -0.085
+spring 0 4 0.101 18.5
+cord 4 5 0.155
+spring 5 1 0.081 17.1
+spring 2 7 0.117 19.1
+cord 7 8 0.195
+spring 8 3 0.102 23
+cord 6 5 0.872
+cord 4 1 0.824
+cord 9 8 0.972
+cord 7 3 0.797
+spring 1 7 0.756 24.7
+
+puzzle Night 350
+cuts 3
+hook -0.62 0
+lamp -0.613 -1.215 0 ring -0.443 -1.081 0.046
+hook 0 0
+lamp -0.013 -1.085 -0 ring 0.058 -0.967 0.022
+hook 0.62 0
+lamp 0.62 -1.157 0 ring 0.765 -1.038 0
+knot -0.614 -0.513 0
+knot -0.613 -0.613 0
+hook -0.207 0.108
+knot -0.006 -0.556 -0
+knot -0.008 -0.698 -0
+hook 0.18 0.067
+knot 0.62 -0.465 0
+knot 0.62 -0.601 0
+hook 0.95 0.001
+spring 0 6 0.096 24.7
+cord 6 7 0.099
+spring 7 1 0.067 18.3
+spring 2 9 0.096 22
+cord 9 10 0.141
+spring 10 3 0.064 30.1
+spring 4 12 0.102 28.1
+cord 12 13 0.136
+spring 13 5 0.087 20.9
+cord 8 7 0.808
+cord 6 1 0.759
+cord 11 10 0.807
+cord 9 3 0.558
+cord 14 13 0.76
+cord 12 5 0.739
+cord 7 3 0.764
+cord 9 12 0.712
+
+puzzle Night 351
+cuts 1
+hook 0 0
+lamp -0.005 -1.476 -0.013 ring 0.059 -1.369 -0.032
+knot -0.035 -0.36 0
+knot -0.048 -0.496 0
+hook -0.399 0.056
+knot -0.015 -0.903 -0.01
+knot -0.005 -1.024 -0.013
+hook 0.26 -0.093
+spring 0 2 0.109 25.3
+cord 2 3 0.137
+spring 3 5 0.067 22.8
+cord 5 6 0.121
+spring 6 1 0.084 26.7
+spring 4 3 0.463 14.8
+cord 2 1 1.278
+spring 7 6 0.935 20.2
+cord 5 1 0.599
+
+puzzle Night 352
+cuts 1
+hook 0 0
+lamp 0 -1.999 0 ring 0 -1.816 0
+knot 0 -0.736 0
+knot 0 -0.447 0
+knot 0 -1.246 0
+knot 0 -1.393 0
+hook 0.139 -0.066
+spring 0 3 0.097 30.3
+spring 3 2 0.084 50.6
+spring 2 4 0.063 22.8
+cord 4 5 0.147
+spring 5 1 0.063 18.1
+cord 2 5 0.708
+cord 4 1 0.823
+cord 6 3 0.505
+
+puzzle Night 353
+cuts 1
+hook 0 0
+lamp -0.055 -1.842 -0.008 ring -0.168 -1.728 -0.007
+knot -0.055 -1.223 -0.008
+knot -0.045 -0.599 -0.007
+knot -0.055 -0.734 -0.008
+hook -0.298 0.045
+hook -0.937 -0.035
+hook -0.75 -0.11
+spring 0 3 0.074 18.3
+cord 3 4 0.135
+spring 4 2 0.053 23
+spring 2 1 0.067 17.8
+cord 5 4 0.918
+cord 3 2 0.669
+cord 6 4 1.269
+spring 7 4 0.952 16.6
+
+puzzle Night 354
+cuts 2
+hook 0 0
+lamp -0 -1.799 0 ring -0.048 -1.612 0.006
+knot -0 -1.019 0
+knot -0 -0.519 0
+knot -0 -0.629 0
+hook -0.405 0.073
+knot -0 -1.347 0
+knot -0 -1.434 0
+hook -0.149 0.02
+spring 0 3 0.114 26.6
+cord 3 4 0.109
+spring 4 2 0.076 31.8
+spring 2 6 0.101 39.3
+cord 6 7 0.086
+spring 7 1 0.055 31.6
+cord 5 4 0.845
+cord 3 2 0.5
+spring 2 7 0.359 23.6
+cord 6 1 0.471
+cord 8 4 0.714
+
+puzzle Night 355
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.162 -0 ring -0.523 -0.999 -0.016
+hook 0.42 0
+lamp 0.421 -1.484 -0 ring 0.533 -1.273 -0.041
+knot -0.42 -0.465 -0
+knot -0.42 -0.628 -0
+hook -0.666 -0.033
+knot 0.421 -0.67 -0
+knot 0.421 -0.866 -0
+hook 0.683 -0.079
+spring 0 4 0.096 27.7
+cord 4 5 0.163
+spring 5 1 0.081 21.6
+spring 2 7 0.117 18.4
+cord 7 8 0.196
+spring 8 3 0.104 19.1
+cord 6 5 0.715
+cord 4 1 0.711
+cord 9 8 0.909
+cord 7 3 0.899
+cord 4 7 0.931
+cord 5 3 1.229
+
+puzzle Night 356
+cuts 3
+hook -0.42 0
+lamp -0.376 -1.869 0.004 ring -0.106 -1.75 -0.029
+hook 0.42 0
+lamp 0.42 -1.139 0 ring 0.321 -0.994 0.008
+knot -0.393 -0.275 0.002
+knot -0.376 -0.439 0.004
+knot -0.376 -1.108 0.004
+knot -0.376 -1.291 0.004
+hook -0.14 0.025
+hook 0.014 -0.085
+knot 0.42 -0.376 0
+knot 0.42 -0.497 0
+hook 0.241 0.014
+spring 0 4 0.053 40.2
+cord 4 5 0.164
+spring 5 6 0.055 16.6
+cord 6 7 0.182
+spring 7 1 0.073 19.4
+spring 2 10 0.119 39.7
+cord 10 11 0.12
+spring 11 3 0.117 18.4
+spring 8 5 0.376 15.4
+cord 9 7 1.448
+cord 4 1 1.687
+cord 6 1 0.788
+cord 12 11 0.587
+cord 10 3 0.763
+cord 7 11 1.256
+
+puzzle Night 357
+cuts 3
+hook -0.62 0
+lamp -0.547 -1.16 -0 ring -0.679 -1.064 -0.049
+hook 0 0
+lamp -0.044 -1.362 -0 ring -0.035 -1.154 -0.044
+hook 0.62 0
+lamp 0.625 -1.337 -0 ring 0.624 -1.11 -0.015
+knot -0.593 -0.439 -0
+knot -0.586 -0.555 -0
+hook -0.95 -0.078
+knot -0.039 -0.687 -0
+knot -0.044 -0.786 -0
+hook -0.164 -0.116
+knot 0.624 -0.696 -0
+knot 0.625 -0.852 -0
+hook 0.95 -0.014
+spring 0 6 0.098 28.6
+cord 6 7 0.116
+spring 7 1 0.081 17.9
+spring 2 9 0.115 18.6
+cord 9 10 0.099
+spring 10 3 0.078 19.7
+spring 4 12 0.111 17.2
+cord 12 13 0.155
+spring 13 5 0.068 23.5
+cord 8 7 0.693
+cord 6 1 0.829
+cord 11 10 0.867
+cord 9 3 0.733
+cord 14 13 0.912
+cord 12 5 0.676
+spring 1 10 0.574 14.4
+cord 10 13 0.673
+
+puzzle Night 358
+cuts 1
+hook 0 0
+lamp -0.095 -1.274 0.005 ring -0.095 -1.132 0.005
+knot -0.095 -0.349 0.005
+knot -0.095 -0.768 0.005
+knot -0.095 -0.892 0.005
+hook -0.671 0.035
+hook 0.209 -0.017
+spring 0 2 0.119 38.2
+spring 2 3 0.072 29.4
+cord 3 4 0.124
+spring 4 1 0.095 34.2
+cord 2 4 0.56
+cord 3 1 0.52
+spring 5 2 0.442 12.3
+cord 6 4 0.975
+
+puzzle Night 359
+cuts 1
+hook 0 0
+lamp -0.001 -1.865 -0 ring -0.169 -1.616 -0.001
+knot -0.001 -1.468 -0
+knot -0.001 -0.649 -0
+knot -0.001 -0.801 -0
+hook -0.338 -0.003
+hook 0.209 0.083
+spring 0 3 0.065 17.8
+cord 3 4 0.151
+spring 4 2 0.057 16.4
+spring 2 1 0.11 34.2
+cord 5 4 0.869
+cord 3 2 0.868
+cord 6 2 1.575
+
+puzzle Night 360
+cuts 1
+hook 0 0
+lamp 0 -1.775 -0 ring -0 -1.621 0
+knot 0 -0.543 -0
+knot 0 -1.13 -0
+knot 0 -1.257 -0
+hook 0.444 -0.083
+hook -0.573 0.057
+spring 0 2 0.093 23.1
+spring 2 3 0.111 21.4
+cord 3 4 0.126
+spring 4 1 0.088 22.8
+cord 2 4 0.772
+cord 3 1 0.73
+cord 5 2 0.739
+cord 6 2 0.858
+
+puzzle Night 361
+cuts 2
+hook 0 0
+lamp 0.078 -1.718 0.004 ring 0.137 -1.519 0.029
+knot 0.078 -0.831 0.004
+knot 0.078 -0.355 0.004
+knot 0.078 -0.445 0.004
+hook 0.268 0.081
+knot 0.078 -1.285 0.004
+knot 0.078 -1.395 0.004
+hook 0.836 0.045
+hook 0.412 -0.031
+spring 0 3 0.112 39.8
+cord 3 4 0.089
+spring 4 2 0.093 35.3
+spring 2 6 0.113 28.7
+cord 6 7 0.11
+spring 7 1 0.095 43.1
+cord 5 4 0.571
+cord 3 2 0.475
+cord 2 7 0.564
+cord 6 1 0.483
+spring 8 3 0.6 9.9
+cord 9 6 1.478
+
+puzzle Night 362
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.237 0 ring -0.248 -1.073 -0.004
+hook 0.42 0
+lamp 0.42 -1.22 -0 ring 0.321 -1.007 -0.017
+knot -0.42 -0.515 0
+knot -0.42 -0.632 0
+hook -0.036 -0.008
+knot 0.42 -0.591 -0
+knot 0.42 -0.677 -0
+hook 0.192 -0.04
+hook -0.268 -0.094
+spring 0 4 0.065 22.7
+cord 4 5 0.116
+spring 5 1 0.114 20
+spring 2 7 0.071 19.6
+cord 7 8 0.085
+spring 8 3 0.082 21.3
+cord 6 5 0.757
+cord 4 1 0.769
+cord 9 8 0.735
+cord 7 3 0.643
+cord 5 8 0.906
+cord 10 4 0.592
+
+puzzle Night 363
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.152 0 ring -0.536 -1.055 0.033
+hook 0.42 0
+lamp 0.428 -1.478 0.002 ring 0.216 -1.335 -0.036
+knot -0.42 -0.379 0
+knot -0.42 -0.557 0
+hook -0.608 0.053
+knot 0.426 -0.661 0.002
+knot 0.428 -0.858 0.002
+hook 0.814 0.106
+hook -0.183 -0.107
+hook 0.941 -0.034
+spring 0 4 0.091 35.5
+cord 4 5 0.178
+spring 5 1 0.087 19.3
+spring 2 7 0.12 18.5
+cord 7 8 0.196
+spring 8 3 0.082 18.2
+cord 6 5 0.658
+cord 4 1 0.857
+cord 9 8 0.947
+cord 7 3 0.861
+cord 4 8 1.063
+cord 1 8 0.96
+cord 10 8 1.126
+cord 11 1 1.836
+
+puzzle Night 364
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.522 -0 ring -0.377 -1.412 0.002
+hook 0 0
+lamp 0.006 -1.348 0.001 ring 0.103 -1.257 0.018
+hook 0.62 0
+lamp 0.62 -1.116 0 ring 0.524 -0.999 0.001
+knot -0.62 -0.642 -0
+knot -0.62 -0.829 -0
+hook -0.95 -0.018
+knot 0.005 -0.667 0.001
+knot 0.006 -0.838 0.001
+hook -0.353 0.109
+knot 0.62 -0.543 0
+hook 0.15 0.027
+hook 0.357 0.007
+spring 0 6 0.06 17.5
+cord 6 7 0.186
+spring 7 1 0.105 16.7
+spring 2 9 0.071 16.4
+cord 9 10 0.171
+spring 10 3 0.116 23.1
+spring 4 12 0.054 20.5
+spring 12 5 0.116 21.4
+cord 8 7 0.95
+cord 6 1 0.912
+cord 11 10 0.986
+spring 9 3 0.607 9.2
+cord 6 3 0.976
+cord 1 3 0.722
+cord 9 5 0.804
+cord 13 10 0.851
+cord 14 7 1.331

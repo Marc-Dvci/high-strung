@@ -1,0 +1,571 @@
+puzzle High Strung
+cuts 1
+hook 0 0
+hook -0.24 0
+knot 0 -0.7471 0
+knot 0 -0.9871 0
+lamp 0 -1.7342 0 ring -0.1182 -1.4314 0
+spring 0 2 0.08 15
+cord 2 3 0.24
+spring 3 4 0.08 15
+cord 1 3 1.036
+cord 2 4 1.007
+
+puzzle Loose Ends
+cuts 1
+hook 0 0
+lamp 0.011 -1.973 -0 ring 0.128 -1.724 -0.001
+knot 0.011 -1.317 -0
+knot 0.009 -0.607 -0
+knot 0.011 -0.699 -0
+hook 0.255 -0.002
+spring 0 3 0.056 18.1
+cord 3 4 0.091
+spring 4 2 0.051 17.6
+spring 2 1 0.112 18.1
+cord 5 4 0.741
+cord 3 2 0.731
+
+puzzle Cut Some Slack
+cuts 1
+hook 0 0
+lamp -0 -1.954 0 ring -0 -1.729 0
+knot -0 -0.702 0
+knot -0 -1.233 0
+knot -0 -1.383 0
+spring 0 2 0.107 17.5
+spring 2 3 0.062 20.6
+cord 3 4 0.149
+spring 4 1 0.094 19.7
+cord 2 4 0.681
+cord 3 1 0.721
+
+puzzle No Strings Attached
+cuts 1
+hook 0 0
+lamp -0 -2.03 0 ring -0 -1.778 0
+knot -0 -0.637 0
+knot -0 -1.307 0
+knot -0 -1.445 0
+hook 0.333 0.032
+spring 0 2 0.072 18.4
+spring 2 3 0.105 17.6
+cord 3 4 0.138
+spring 4 1 0.094 18.9
+cord 2 4 0.808
+cord 3 1 0.723
+cord 5 4 1.584
+
+puzzle Second String
+cuts 1
+hook 0 0
+lamp -0.011 -1.723 0.004 ring -0.192 -1.539 0.063
+knot -0.005 -0.548 0.002
+knot -0.006 -0.627 0.002
+hook -0.178 -0.032
+knot -0.01 -1.057 0.003
+knot -0.011 -1.174 0.004
+hook -0.365 0.12
+spring 0 2 0.097 22.8
+cord 2 3 0.079
+spring 3 5 0.062 26.8
+cord 5 6 0.117
+spring 6 1 0.066 20.3
+cord 4 3 0.662
+cord 2 1 1.228
+cord 7 6 1.232
+cord 5 1 0.693
+
+puzzle Tug of War
+cuts 1
+hook 0 0
+lamp -0 -1.877 0 ring -0.172 -1.78 -0.001
+knot -0 -0.635 0
+knot -0 -0.729 0
+hook 0.354 -0.092
+knot -0 -1.267 0
+knot -0 -1.36 0
+hook -0.344 -0.002
+spring 0 2 0.084 19.2
+cord 2 3 0.094
+spring 3 5 0.103 20.1
+cord 5 6 0.092
+spring 6 1 0.063 18.4
+cord 4 3 0.839
+spring 2 1 1.17 20
+cord 7 6 1.463
+cord 5 1 0.774
+
+puzzle Spring Forward
+cuts 1
+hook 0 0
+lamp -0 -2.036 0 ring 0.084 -1.816 0.028
+knot -0 -1.431 0
+knot -0 -0.692 0
+knot -0 -0.833 0
+hook 0.193 0.064
+knot -0 -1.743 0
+spring 0 3 0.085 17.4
+cord 3 4 0.14
+spring 4 2 0.118 21.2
+cord 2 6 0.311
+spring 6 1 0.115 54.9
+cord 5 4 0.89
+cord 3 2 0.782
+
+puzzle At the End of My Rope
+cuts 1
+hook 0 0
+lamp -0.008 -2.038 0.001 ring -0.145 -1.843 -0.051
+knot -0.007 -0.63 0.001
+knot -0.008 -0.781 0.001
+knot -0.008 -1.329 0.001
+knot -0.008 -1.423 0.001
+hook -0.184 0.016
+hook -0.34 -0.119
+spring 0 2 0.066 18
+cord 2 3 0.15
+spring 3 4 0.098 22.7
+cord 4 5 0.094
+spring 5 1 0.064 17.8
+cord 6 3 0.8
+cord 7 5 1.563
+cord 2 1 1.439
+cord 4 1 0.737
+
+puzzle A Good Stretch
+cuts 1
+hook 0 0
+lamp -0.113 -1.768 -0.029 ring 0.186 -1.647 0.027
+knot -0.087 -0.492 -0.022
+knot -0.113 -0.637 -0.029
+knot -0.113 -0.983 -0.029
+knot -0.113 -1.087 -0.029
+hook -0.425 -0.108
+hook 0.369 0.055
+spring 0 2 0.083 19
+cord 2 3 0.147
+spring 3 4 0.066 36.4
+cord 4 5 0.104
+spring 5 1 0.092 16.7
+spring 6 3 0.516 15.8
+cord 7 5 1.268
+cord 2 1 1.303
+cord 4 1 0.823
+
+puzzle Knot So Fast
+cuts 2
+hook 0 0
+lamp -0 -1.822 0 ring 0.273 -1.675 0.057
+knot -0 -0.881 0
+knot -0 -0.425 0
+knot -0 -0.554 0
+hook 0.361 0.027
+knot -0 -1.292 0
+knot -0 -1.379 0
+hook 0.196 0.084
+spring 0 3 0.09 32.2
+cord 3 4 0.128
+spring 4 2 0.069 40.4
+spring 2 6 0.084 31.1
+cord 6 7 0.087
+spring 7 1 0.051 25.1
+cord 5 4 0.69
+cord 3 2 0.496
+cord 8 7 1.413
+cord 6 1 0.563
+
+puzzle Under Tension
+cuts 2
+hook 0 0
+lamp 0 -1.607 0 ring -0.088 -1.41 -0.004
+knot 0 -0.794 0
+knot 0 -0.354 0
+knot 0 -0.5 0
+hook -0.393 -0.02
+knot 0 -1.14 0
+knot 0 -1.222 0
+spring 0 3 0.079 39.3
+cord 3 4 0.146
+spring 4 2 0.072 41.2
+spring 2 6 0.059 32.7
+cord 6 7 0.081
+spring 7 1 0.099 32.4
+cord 5 4 0.66
+cord 3 2 0.441
+cord 2 7 0.428
+cord 6 1 0.467
+
+puzzle Hanging by a Thread
+cuts 2
+hook 0 0
+lamp -0 -1.846 0 ring 0.106 -1.686 -0.037
+knot -0 -1.046 0
+knot -0 -0.471 0
+knot -0 -0.581 0
+hook 0.275 -0.096
+knot -0 -1.379 0
+knot -0 -1.492 0
+spring 0 3 0.104 29.4
+cord 3 4 0.109
+spring 4 2 0.09 27.8
+spring 2 6 0.055 36.6
+cord 6 7 0.112
+spring 7 1 0.079 27.8
+cord 5 4 0.723
+cord 3 2 0.616
+cord 2 7 0.459
+spring 6 1 0.349 18.1
+
+puzzle Coiled
+cuts 2
+hook 0 0
+lamp -0 -1.774 -0 ring -0.079 -1.616 -0.036
+knot -0 -0.769 -0
+knot -0 -0.397 -0
+knot -0 -0.497 -0
+hook -0.198 -0.091
+knot -0 -1.067 -0
+knot -0 -1.371 -0
+knot -0 -1.519 -0
+spring 0 3 0.12 39.7
+cord 3 4 0.1
+spring 4 2 0.077 54.5
+spring 2 6 0.097 51.9
+spring 6 7 0.105 46.1
+cord 7 8 0.148
+spring 8 1 0.054 45.5
+cord 5 4 0.559
+cord 3 2 0.418
+cord 6 8 0.453
+cord 7 1 0.403
+
+puzzle Tied Together
+cuts 2
+hook 0 0
+lamp -0 -2.062 0 ring -0.1 -1.891 0.034
+knot -0 -0.881 0
+knot -0 -0.377 0
+knot -0 -0.506 0
+hook -0.252 0.086
+knot -0 -1.194 0
+knot -0 -1.297 0
+knot -0 -1.635 0
+knot -0 -1.759 0
+hook 0.223 -0.072
+spring 0 3 0.113 42.3
+cord 3 4 0.128
+spring 4 2 0.098 39
+spring 2 6 0.076 44.7
+cord 6 7 0.103
+spring 7 8 0.08 39.6
+cord 8 9 0.123
+spring 9 1 0.084 44.8
+cord 5 4 0.594
+cord 3 2 0.518
+cord 2 7 0.494
+cord 6 1 0.952
+cord 10 9 1.855
+cord 8 1 0.477
+
+puzzle Pulling Strings
+cuts 2
+hook -0.42 0
+lamp -0.42 -1.118 -0 ring -0.486 -0.984 0.009
+hook 0.42 0
+lamp 0.436 -1.248 -0.004 ring 0.543 -1.064 -0.041
+knot -0.42 -0.367 -0
+knot -0.42 -0.528 -0
+hook -0.679 0.018
+knot 0.433 -0.539 -0.003
+knot 0.436 -0.671 -0.004
+hook 0.763 -0.085
+spring 0 4 0.078 35.3
+cord 4 5 0.161
+spring 5 1 0.084 19.4
+spring 2 7 0.063 20.4
+cord 7 8 0.132
+spring 8 3 0.084 19.9
+cord 6 5 0.607
+cord 4 1 0.8
+cord 9 8 0.751
+cord 7 3 0.747
+cord 4 7 0.898
+cord 5 7 0.924
+
+puzzle Double Knot
+cuts 2
+hook -0.42 0
+lamp -0.219 -1.099 -0 ring -0.196 -0.944 0.001
+hook 0.42 0
+lamp 0.233 -1.795 -0 ring 0.483 -1.661 0.02
+knot -0.328 -0.509 -0
+knot 0.308 -0.663 -0
+knot 0.288 -0.773 -0
+knot 0.233 -1.088 -0
+knot 0.233 -1.274 -0
+hook 0.101 0.039
+hook 0.656 0.038
+spring 0 4 0.119 25.5
+spring 4 1 0.106 20.1
+spring 2 5 0.053 17.4
+cord 5 6 0.111
+spring 6 7 0.051 38.7
+cord 7 8 0.186
+spring 8 3 0.071 21.8
+cord 9 6 0.907
+cord 10 8 1.355
+cord 5 3 1.225
+cord 7 3 0.792
+cord 4 6 0.965
+spring 1 7 0.363 20.2
+
+puzzle Give and Take
+cuts 2
+hook -0.42 0
+lamp -0.433 -1.26 -0.001 ring -0.557 -1.066 -0.016
+hook 0.42 0
+lamp 0.42 -1.372 -0 ring 0.4 -1.166 -0.032
+knot -0.431 -0.618 -0.001
+knot -0.433 -0.713 -0.001
+hook -0.811 -0.031
+knot 0.42 -0.62 -0
+knot 0.42 -0.799 -0
+hook 0.587 -0.084
+hook -0.67 -0.028
+spring 0 4 0.101 19.1
+cord 4 5 0.094
+spring 5 1 0.059 20.1
+spring 2 7 0.066 18.4
+cord 7 8 0.179
+spring 8 3 0.111 21.2
+cord 6 5 0.808
+cord 4 1 0.659
+cord 9 8 0.872
+cord 7 3 0.793
+cord 4 8 0.925
+cord 4 7 0.871
+cord 10 5 0.85
+
+puzzle Rope Trick
+cuts 2
+hook -0.42 0
+lamp -0.316 -1.245 0 ring -0.301 -1.029 -0
+hook 0.42 0
+lamp 0.223 -1.923 0 ring 0.515 -1.863 -0.021
+knot -0.364 -0.672 0
+knot 0.364 -0.57 0
+knot 0.35 -0.707 0
+knot 0.303 -1.164 0
+knot 0.283 -1.358 0
+hook 0.615 -0.035
+hook 0.79 -0.013
+spring 0 4 0.107 19.7
+spring 4 1 0.06 21.4
+spring 2 5 0.054 18.3
+cord 5 6 0.137
+spring 6 7 0.118 26.6
+cord 7 8 0.194
+spring 8 3 0.109 18.9
+cord 9 6 0.884
+cord 10 8 1.588
+cord 5 3 1.54
+cord 7 3 0.813
+spring 1 3 0.796 21.2
+cord 1 5 0.974
+
+puzzle The Long Way Down
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.874 -0 ring -0.506 -1.754 -0.05
+hook 0.42 0
+lamp 0.42 -1.416 -0 ring 0.257 -1.351 -0.001
+knot -0.42 -0.442 -0
+knot -0.42 -0.556 -0
+knot -0.42 -1.022 -0
+knot -0.42 -1.216 -0
+hook -0.108 0.01
+hook -0.591 -0.083
+knot 0.42 -0.659 -0
+knot 0.42 -0.835 -0
+hook 0.235 -0.078
+spring 0 4 0.059 27.6
+cord 4 5 0.113
+spring 5 6 0.113 28.9
+cord 6 7 0.193
+spring 7 1 0.086 17.2
+spring 2 10 0.068 17.3
+cord 10 11 0.176
+spring 11 3 0.072 19.3
+cord 8 5 0.666
+cord 9 7 1.321
+cord 4 1 1.486
+cord 6 1 0.871
+cord 12 11 0.908
+cord 10 3 0.797
+cord 5 11 0.977
+
+puzzle Fit to Be Tied
+cuts 3
+hook -0.42 0
+lamp -0.42 -1.819 -0 ring -0.143 -1.753 0.002
+hook 0.42 0
+lamp 0.42 -1.333 0 ring 0.49 -1.212 0.026
+knot -0.42 -0.528 -0
+knot -0.42 -0.66 -0
+knot -0.42 -1.022 -0
+knot -0.42 -1.202 -0
+hook -0.014 -0.104
+hook -0.593 0.035
+knot 0.42 -0.637 0
+knot 0.42 -0.823 0
+hook 0.636 0.053
+spring 0 4 0.108 25.2
+cord 4 5 0.131
+spring 5 6 0.066 34.4
+cord 6 7 0.179
+spring 7 1 0.052 17.4
+spring 2 10 0.092 18.7
+cord 10 11 0.186
+spring 11 3 0.07 22.3
+cord 8 5 0.855
+cord 9 7 1.241
+cord 4 1 1.357
+cord 6 1 0.853
+cord 12 11 0.911
+cord 10 3 0.722
+cord 6 10 0.974
+
+puzzle Learn the Ropes
+cuts 3
+hook -0.42 0
+lamp -0.416 -1.077 -0.003 ring -0.279 -0.944 -0.067
+hook 0.42 0
+lamp 0.42 -2.032 0 ring 0.208 -1.969 -0.026
+knot -0.417 -0.363 -0.002
+knot -0.416 -0.462 -0.003
+hook -0.266 -0.099
+knot 0.42 -0.502 0
+knot 0.42 -0.656 0
+knot 0.42 -1.232 0
+knot 0.42 -1.425 0
+hook 0.744 -0.049
+hook 0.579 -0.095
+spring 0 4 0.08 35.1
+cord 4 5 0.098
+spring 5 1 0.089 18.6
+spring 2 7 0.114 27.3
+cord 7 8 0.153
+spring 8 9 0.061 19.8
+cord 9 10 0.193
+spring 10 3 0.069 18.2
+cord 6 5 0.495
+cord 4 1 0.782
+cord 11 8 0.813
+cord 12 10 1.46
+cord 7 3 1.576
+cord 9 3 0.841
+cord 5 9 1.146
+
+puzzle Three on a String
+cuts 3
+hook -0.62 0
+lamp -0.539 -1.423 0.002 ring -0.367 -1.314 -0.005
+hook 0 0
+lamp -0.139 -1.25 0 ring -0.218 -1.178 -0.035
+hook 0.62 0
+lamp 0.584 -1.113 0 ring 0.527 -1.048 -0.001
+knot -0.539 -0.746 0.002
+knot -0.539 -0.827 0.002
+hook -0.452 0.028
+knot -0.039 -0.462 0
+knot -0.06 -0.633 0
+hook -0.168 -0.063
+knot 0.602 -0.577 0
+hook 0.354 -0.01
+spring 0 6 0.091 16.4
+cord 6 7 0.081
+spring 7 1 0.074 18.8
+spring 2 9 0.059 22.7
+cord 9 10 0.172
+spring 10 3 0.117 16.9
+spring 4 12 0.094 20.1
+spring 12 5 0.113 22.5
+cord 8 7 0.832
+cord 6 1 0.726
+cord 11 10 0.693
+cord 9 3 0.848
+spring 6 3 0.534 15.8
+cord 7 9 0.765
+cord 9 5 0.901
+cord 13 9 0.661
+
+puzzle Highwire
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.323 -0 ring -0.426 -1.235 -0.003
+hook 0 0
+lamp -0 -1.27 -0 ring -0.167 -1.178 -0.05
+hook 0.62 0
+lamp 0.62 -1.445 -0 ring 0.543 -1.35 -0.001
+knot -0.62 -0.554 -0
+knot -0.62 -0.682 -0
+hook -0.424 -0.022
+knot -0 -0.496 -0
+knot -0 -0.635 -0
+hook -0.237 -0.077
+knot 0.62 -0.703 -0
+knot 0.62 -0.894 -0
+hook 0.444 -0.069
+spring 0 6 0.118 23.4
+cord 6 7 0.128
+spring 7 1 0.088 17.7
+spring 2 9 0.102 25.9
+cord 9 10 0.138
+spring 10 3 0.114 18.8
+spring 4 12 0.108 17.2
+cord 12 13 0.191
+spring 13 5 0.065 20.2
+cord 8 7 0.78
+cord 6 1 0.81
+cord 11 10 0.703
+cord 9 3 0.823
+cord 14 13 0.975
+cord 12 5 0.801
+cord 7 9 0.701
+cord 9 5 1.154
+
+puzzle Out of Reach
+cuts 3
+hook -0.62 0
+lamp -0.62 -1.37 -0 ring -0.661 -1.197 -0.017
+hook 0 0
+lamp 0 -1.145 -0 ring 0.028 -1.03 0.001
+hook 0.62 0
+lamp 0.628 -1.265 0.004 ring 0.666 -1.118 0.049
+knot -0.62 -0.663 -0
+knot -0.62 -0.782 -0
+hook -0.886 -0.042
+knot 0 -0.667 -0
+knot 0 -0.8 -0
+hook 0.243 -0.112
+knot 0.626 -0.624 0.003
+knot 0.628 -0.809 0.004
+hook 0.85 0.102
+spring 0 6 0.084 17.6
+cord 6 7 0.119
+spring 7 1 0.102 20.2
+spring 2 9 0.105 18.1
+cord 9 10 0.133
+spring 10 3 0.104 40.7
+spring 4 12 0.071 17.8
+cord 12 13 0.185
+spring 13 5 0.106 28.1
+cord 8 7 0.9
+cord 6 1 0.73
+cord 11 10 0.89
+cord 9 3 0.524
+cord 14 13 0.845
+cord 12 5 0.689
+cord 6 10 0.706
+cord 10 12 0.655
