@@ -1,0 +1,32 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  physics-and-puzzles:
+    name: Physics and puzzles
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Run every test
+        run: >
+          dotnet test -c Release tests/HighStrung.Core.Tests --nologo --settings tests/coverage.runsettings
+          --results-directory TestResults --logger "trx;LogFileName=tests.trx" --collect:"XPlat Code Coverage"
+      - name: Summary
+        if: always()
+        run: python3 tools/ci/summary.py TestResults >> "$GITHUB_STEP_SUMMARY"
+      - name: Check the level book
+        run: |
+          dotnet run -c Release --project tools/Forge -- check Assets/HighStrung/Resources/levels.txt
+          dotnet run -c Release --project tools/Forge -- check Assets/HighStrung/Resources/nights.txt > nights.log
+          tail -n 3 nights.log
