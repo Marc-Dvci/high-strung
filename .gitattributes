@@ -12,3 +12,4 @@
 *.so binary
 Assets/TextMesh?Pro/** linguist-vendored
 Assets/Resources/PXR_* linguist-vendored
+*.webp binary

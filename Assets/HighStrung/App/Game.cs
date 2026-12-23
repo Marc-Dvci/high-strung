@@ -100,7 +100,7 @@ namespace HighStrung.App
                 {
                     var way = Quaternion.Euler(0, angle, 0) * ahead;
                     var spot = new Vector3(from.x, room.Floor, from.z) + way * far;
-                    float cost = room.Crowding(spot, 0.55f, 0.3f, 2.1f) + Mathf.Abs(angle) * 0.02f + Mathf.Abs(far - Distance);
+                    float cost = room.Crowding(spot, 0.55f, 0.1f, 2.1f) + Mathf.Abs(angle) * 0.02f + Mathf.Abs(far - Distance);
                     if (cost >= best) continue;
                     best = cost;
                     aside = angle;
