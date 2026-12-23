@@ -1,0 +1,10 @@
+{
+  "name": "HighStrung.App",
+  "rootNamespace": "HighStrung.App",
+  "references": ["HighStrung.Core", "ByteDance.PICO.XR", "Unity.XR.Management", "Unity.InputSystem", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime", "Unity.TextMeshPro"],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "autoReferenced": true,
+  "noEngineReferences": false
+}
