@@ -74,7 +74,7 @@ namespace HighStrung.App
             Rigging.ShowRoom();
             float waited = 0;
             // The headset needs a moment to find the head and the room.
-            while (waited < 5 && (waited < 0.8f || room.Meshes == 0))
+            while (waited < 9 && (waited < 0.8f || room.Meshes == 0))
             {
                 waited += Time.deltaTime;
                 yield return null;

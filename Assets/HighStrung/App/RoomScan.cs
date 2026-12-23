@@ -17,6 +17,7 @@ namespace HighStrung.App
         const float UsualCeiling = 2.6f, LowestCeiling = 2.2f, HighestCeiling = 4.5f;
 
         public Material Surface;
+        readonly List<GameObject> standIns = new List<GameObject>();
 
         /// <summary>One scanned surface, with its corners in the room's own coordinates.</summary>
         sealed class Piece
@@ -90,6 +91,12 @@ namespace HighStrung.App
                     pieces[info.uuid] = piece;
                 }
                 Fill(piece, info.position, info.rotation, info.vertices, info.indices);
+            }
+            if (pieces.Count > 0)
+            {
+                // The real room has come after all.
+                foreach (var s in standIns) Destroy(s);
+                standIns.Clear();
             }
             tops.Clear();
             Changed?.Invoke();
@@ -187,12 +194,19 @@ namespace HighStrung.App
             if (planes.Count > 0)
             {
                 foreach (var p in planes.Values)
-                    if (p.vertices != null && p.indices != null && p.vertices.Length > 2) Fill(new Piece { Filter = Body(p.label.ToString()) }, p.position, p.rotation, p.vertices, p.indices);
+                    if (p.vertices != null && p.indices != null && p.vertices.Length > 2) Fill(new Piece { Filter = StandIn(p.label.ToString()) }, p.position, p.rotation, p.vertices, p.indices);
                 return;
             }
-            var own = Body("Own room");
+            var own = StandIn("Own room");
             own.sharedMesh = Shapes.Inside(new Vector3(5.2f, UsualCeiling, 6));
             own.transform.position = new Vector3(around.x, Floor, around.z + 0.6f);
+        }
+
+        MeshFilter StandIn(string label)
+        {
+            var body = Body(label);
+            standIns.Add(body.gameObject);
+            return body;
         }
 
         MeshFilter Body(string label)
