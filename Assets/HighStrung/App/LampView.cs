@@ -101,7 +101,7 @@ namespace HighStrung.App
             light.intensity = shown * shown * shown * 2.4f;
             light.enabled = shown > 0.02f;
             glow.SetColor(ColourId, Look.Lamplight * (0.30f * shown * shown));
-            hum.volume = 0.05f * shown;
+            hum.volume = 0.022f * shown;
             if (viewer == null) return;
             halo.position = Globe + (viewer.position - Globe).normalized * 0.1f;
             halo.rotation = Quaternion.LookRotation(halo.position - viewer.position);

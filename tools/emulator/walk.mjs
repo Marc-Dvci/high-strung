@@ -32,6 +32,16 @@ async function until(condition, seconds = 12) {
   return { ...j, late: true }
 }
 
+/** Waits until something hangs still, as a player does before cutting it. */
+async function still(what) {
+  let [x, y] = [9, 9]
+  await until(j => {
+    const [u, v] = j.at[what] ?? [9, 9], quiet = u < 9 && Math.hypot(u - x, v - y) < 0.0015
+    if (u !== x || v !== y) [x, y] = [u, v]
+    return quiet
+  }, 15)
+}
+
 /** Presses something until the game answers, three times at most, as a player would who saw that nothing happened. */
 async function pressUntil(what, condition, hold = 120, seconds = 4) {
   let j = { late: true }
@@ -80,7 +90,7 @@ for (let level = 1; level <= levels; level++) {
   if (!check(`level ${level} hangs`, !j.late && j.cuts === 0 && !j.solved)) break
   const answer = j.answer
   for (const [n, k] of answer.entries()) {
-    await until(j => `link ${k}` in j.at)
+    await still(`link ${k}`)
     await pressUntil(`link ${k}`, j => j.level === level && j.cuts === n + 1, 900, 3)
   }
   j = await until(j => j.level === level && (j.solved || j.broken) && 'Levels' in j.at)
@@ -92,8 +102,8 @@ for (let level = 1; level <= levels; level++) {
 }
 
 j = await pressUntil('Levels', j => 'lamp 1' in j.at)
-check('the lamps come down to choose a level', !j.late && Object.keys(j.at).filter(k => k.startsWith('lamp')).length === 24)
 await sleep(1800)
+check('the lamps come down to choose a level', !j.late && Object.keys(journal().at).filter(k => k.startsWith('lamp')).length === 24)
 picture('levels')
 j = await pressUntil('lamp 5', j => j.level === 5)
 check('pointing at lamp 5 hangs level 5', !j.late)

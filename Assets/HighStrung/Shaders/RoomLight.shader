@@ -5,8 +5,8 @@ Shader "High Strung/Room Light"
     Properties
     {
         _Warm ("Colour of the light", Color) = (1, 0.95, 0.86, 1)
-        _Glow ("Light added on the surface", Range(0, 1)) = 0.12
-        _Reveal ("How fast light clears the dark", Range(0, 8)) = 2.6
+        _Glow ("Light added on the surface", Range(0, 1)) = 0.125
+        _Reveal ("How fast light clears the dark", Range(0, 8)) = 1.9
         _Plaster ("Colour of the surface when there is no camera image", Color) = (0, 0, 0, 0)
     }
     SubShader

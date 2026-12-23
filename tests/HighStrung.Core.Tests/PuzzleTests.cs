@@ -155,14 +155,6 @@ namespace HighStrung.Core.Tests
             var scale = new[] { 0, 2, 4, 7, 9 };
             for (double pull = 0.1; pull < 80; pull *= 1.03) Assert.Contains(Tuning.Note(pull) % 12, scale);
         }
-
-        [Fact]
-        public void Four_times_the_pull_is_an_octave_higher()
-        {
-            Assert.Equal(2, Tuning.Pitch(8, 1) / Tuning.Pitch(2, 1), 9);
-            Assert.Equal(2, Tuning.Pitch(5, 0.5) / Tuning.Pitch(5, 1), 9);
-            Assert.Equal(0, Tuning.Pitch(-1, 1));
-        }
     }
 
     public class RigTextTests

@@ -54,6 +54,9 @@ namespace HighStrung.App
 
         public bool Hidden => Away && arrive <= 0;
 
+        /// <summary>Waits a moment before coming down, while another rig goes up.</summary>
+        public void WaitForRoom() => arrive = -0.4f;
+
         public bool Gone => leaving && arrive <= 0;
         public bool Broken { get; private set; }
 
@@ -106,12 +109,12 @@ namespace HighStrung.App
                 switch (rig.Nodes[n].Kind)
                 {
                     case NodeKind.Hook:
-                        nodes[n] = Shapes.Put(transform, "Hook", hook, Look.BrassSolid).transform;
+                        nodes[n] = Shapes.Put(transform, "Hook", hook, Look.BrassSolid, false).transform;
                         // A rod up to the real ceiling, however high it is.
-                        rods[n] = Shapes.Put(nodes[n], "Rod", Shapes.Turned("Rod", new[] { new Vector2(0.0055f, 1), new Vector2(0.0055f, 0) }, 14), Look.IronSolid).transform;
+                        rods[n] = Shapes.Put(nodes[n], "Rod", Shapes.Turned("Rod", new[] { new Vector2(0.0055f, 1), new Vector2(0.0055f, 0) }, 14), Look.IronSolid, false).transform;
                         break;
                     case NodeKind.Knot:
-                        nodes[n] = Shapes.Put(transform, "Knot", Shapes.Torus("Knot ring", KnotSize, 0.0026f, 30, 8), Look.BrassSolid).transform;
+                        nodes[n] = Shapes.Put(transform, "Knot", Shapes.Torus("Knot ring", KnotSize, 0.0026f, 30, 8), Look.BrassSolid, false).transform;
                         nodes[n].localRotation = Quaternion.Euler(90, 0, 0);
                         break;
                 }
@@ -140,12 +143,12 @@ namespace HighStrung.App
                 nodes[n] = new GameObject("Bar").transform;
                 nodes[n].SetParent(transform, false);
             }
-            var bar = Shapes.Put(nodes[n], "Bar", Shapes.Turned("Bar", new[] { new Vector2(0.0001f, 1), new Vector2(0.0042f, 1), new Vector2(0.0042f, 0), new Vector2(0.0001f, 0) }, 14), Look.BrassSolid).transform;
+            var bar = Shapes.Put(nodes[n], "Bar", Shapes.Turned("Bar", new[] { new Vector2(0.0001f, 1), new Vector2(0.0042f, 1), new Vector2(0.0042f, 0), new Vector2(0.0001f, 0) }, 14), Look.BrassSolid, false).transform;
             bar.localRotation = Quaternion.Euler(0, 0, -90);
             bar.localScale = new Vector3(1, right - left, 1);
             bar.localPosition = new Vector3(left, 0, 0);
             var bead = Shapes.Turned("Bead", new[] { new Vector2(0.0001f, 0.0068f), new Vector2(0.0048f, 0.0048f), new Vector2(0.0068f, 0), new Vector2(0.0048f, -0.0048f), new Vector2(0.0001f, -0.0068f) }, 16);
-            foreach (float x in new[] { left, right }) Shapes.Put(nodes[n], "Bead", bead, Look.BrassSolid).transform.localPosition = new Vector3(x, 0, 0);
+            foreach (float x in new[] { left, right }) Shapes.Put(nodes[n], "Bead", bead, Look.BrassSolid, false).transform.localPosition = new Vector3(x, 0, 0);
         }
 
         public void Leave() => leaving = true;

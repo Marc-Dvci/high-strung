@@ -49,7 +49,7 @@ namespace HighStrung.App
             air.Play();
         }
 
-        void Update() => air.volume = Mathf.MoveTowards(air.volume, 0.16f + 0.10f * Look.Awake, Time.deltaTime * 0.05f);
+        void Update() => air.volume = Mathf.MoveTowards(air.volume, 0.055f + 0.06f * Look.Awake, Time.deltaTime * 0.05f);
 
         AudioSource Voice(string label)
         {
@@ -59,7 +59,7 @@ namespace HighStrung.App
             s.spatialBlend = 1;
             s.dopplerLevel = 0;
             s.rolloffMode = AudioRolloffMode.Logarithmic;
-            s.minDistance = 0.9f;
+            s.minDistance = 1.9f;
             s.maxDistance = 12;
             return s;
         }
@@ -82,7 +82,7 @@ namespace HighStrung.App
         {
             if (!Tuning.Rings(pull))
             {
-                Play(knock, at, volume * 0.7f, kind == LinkKind.Spring ? 1.5f : 1, delay);
+                Play(knock, at, Mathf.Min(1, volume * 1.25f), kind == LinkKind.Spring ? 1.5f : 1, delay);
                 return;
             }
             int note = Tuning.Note(pull), octave = Mathf.Clamp(note / 12, 0, plucks.Length - 1);
@@ -171,7 +171,7 @@ namespace HighStrung.App
                 low += ((float)random.NextDouble() * 2 - 1 - low) * 0.07f;
                 data[i] = low * 2.2f * Mathf.Exp(-t * 55) + 0.5f * Mathf.Sin(2 * Mathf.PI * (118 - 90 * t) * t) * Mathf.Exp(-t * 34);
             }
-            return Shape(data, 0.001f, 0.05f, 0.6f);
+            return Shape(data, 0.001f, 0.05f, 0.95f);
         }
 
         float[] Snip()
@@ -257,14 +257,14 @@ namespace HighStrung.App
             return Shape(data, 0.001f, 0.01f, 0.5f);
         }
 
-        /// <summary>The hum of a filament, one second long so that it loops without a seam.</summary>
+        /// <summary>The hum of a filament, one second long so that it loops without a seam, and tuned to the scale of the cords.</summary>
         float[] HumLoop()
         {
             var data = new float[rate];
             for (int i = 0; i < data.Length; i++)
             {
                 float t = i / (float)rate * 2 * Mathf.PI;
-                data[i] = 0.5f * Mathf.Sin(100 * t) + 0.22f * Mathf.Sin(200 * t) + 0.10f * Mathf.Sin(300 * t) + 0.05f * Mathf.Sin(500 * t);
+                data[i] = 0.5f * Mathf.Sin(110 * t) + 0.22f * Mathf.Sin(220 * t) + 0.08f * Mathf.Sin(330 * t);
             }
             return data;
         }

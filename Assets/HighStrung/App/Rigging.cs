@@ -26,6 +26,14 @@ namespace HighStrung.App
             camera.farClipPlane = 40;
             camera.allowHDR = false;
             eye.AddComponent<AudioListener>();
+            // A little of a living room around every sound.
+            var walls = eye.AddComponent<AudioReverbFilter>();
+            walls.reverbPreset = AudioReverbPreset.Livingroom;
+            walls.reverbPreset = AudioReverbPreset.User;
+            walls.dryLevel = 0;
+            walls.room = -900;
+            walls.reverbLevel = -900;
+            walls.decayTime = 0.7f;
             var driver = eye.AddComponent<TrackedPoseDriver>();
             driver.positionInput = new UnityEngine.InputSystem.InputActionProperty(new UnityEngine.InputSystem.InputAction(binding: "<XRHMD>/centerEyePosition"));
             driver.rotationInput = new UnityEngine.InputSystem.InputActionProperty(new UnityEngine.InputSystem.InputAction(binding: "<XRHMD>/centerEyeRotation"));

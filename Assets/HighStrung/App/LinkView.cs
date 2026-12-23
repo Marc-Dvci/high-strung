@@ -39,7 +39,7 @@ namespace HighStrung.App
             public Half(Transform parent, Mesh mesh, Material material)
             {
                 Material = material;
-                Body = Shapes.Put(parent, "Loose end", mesh, material);
+                Body = Shapes.Put(parent, "Loose end", mesh, material, mesh == Shapes.Cord);
                 Body.SetActive(false);
             }
         }
@@ -52,7 +52,8 @@ namespace HighStrung.App
             bool cord = link.Kind == LinkKind.Cord;
             var mesh = cord ? Shapes.Cord : Shapes.Coil;
             material = cord ? Look.Cord() : Look.Spring();
-            whole = Shapes.Put(parent, $"{link.Kind} {index}", mesh, material);
+            // From the lamp below, a spring is seen end on and would only draw a disc on the ceiling: cords alone cast shadows.
+            whole = Shapes.Put(parent, $"{link.Kind} {index}", mesh, material, cord);
             for (int i = 0; i < 2; i++)
             {
                 halves[i] = new Half(parent, mesh, cord ? Look.Cord() : Look.Spring());
