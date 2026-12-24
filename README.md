@@ -54,14 +54,14 @@ A controller, a mouse click in the emulator, or a pinch all do the same thing.
 
 ## How it works
 
-You start with a dark room and one lamp, hanging too low. Beside it is the brass ring it belongs in. You can pluck the cords and you can cut
-them, and that is all. Everybody expects a cut to drop the lamp, and most of them do.
+You start with a dark room and one lamp, hanging too low. Beside it is the brass ring it belongs in. You can press a
+cord or a spring to hear it, you can cut it, and that is all. Everybody expects a cut to drop the lamp, and most of them do.
 
 The first level is a machine that Joel Cohen and Paul Horowitz described in [Nature in 1991](https://www.nature.com/articles/352699a0). Two
 springs hang one after the other, so each of them carries the whole lamp. Cut the cord between them, and two cords that hung loose go tight: now
 the springs hang side by side, each carries half, both shrink, and the lamp rises 30 cm.
 
-From there the levels add cords that look important and aren't, then a second cut, then a second and a third lamp on the same ropes. Since a
+From there the levels add cords that look important and aren't, springs that have to go, then a second cut, then a second and a third lamp on the same ropes. Since a
 tight cord rings and a loose one knocks, you can find out what carries the weight before you touch the scissors.
 
 ![How a click becomes light on the wall: PICO's scan gives the surfaces, the rig hangs from the measured ceiling, the physics moves it, and the lamps clear the dark from the real room](docs/architecture.png)
@@ -72,9 +72,10 @@ each of the 24 levels and the 364 nightly lamps, a checker tries every possible 
 
 ## How PICO is used
 
-| PICO feature | What it does here | Code |
+| Feature | What it does here | Code |
 |---|---|---|
 | Spatial mesh | The surfaces of the room catch the lamplight, and an upright line through them finds the ceiling above every hook and wire, and the floor, bed or table under every lamp | [`RoomScan.cs`](Assets/HighStrung/App/RoomScan.cs) |
+| Head pose | The rig hangs in the clearest spot in front of you, never behind a wall. Turn away or walk off, and a sign offers to hang it where you look | [`Game.cs`](Assets/HighStrung/App/Game.cs) |
 | Plane detection, with labels | Stands in for the mesh where a headset has only planes, ceiling included | [`RoomScan.cs`](Assets/HighStrung/App/RoomScan.cs) |
 | Video see-through | The real room is the stage. The game darkens it, and wherever a lamp shines the dark goes away | [`RoomLight.shader`](Assets/HighStrung/Shaders/RoomLight.shader) |
 | Controllers and hand tracking | One pointer for a trigger, a hand ray, or look and pinch | [`Pointer.cs`](Assets/HighStrung/App/Pointer.cs) |
@@ -88,7 +89,7 @@ each of the 24 levels and the 364 nightly lamps, a checker tries every possible 
 | Criterion | Where to look |
 |---|---|
 | Innovation and creativity | A puzzle where removing something is the only move, built on a real paradox. Your ceiling holds it up and your walls catch its light |
-| Spatial experience design | No tutorial and no flat menu: the first level is the title screen, and the lamps you have raised are the level menu. [`Game.cs`](Assets/HighStrung/App/Game.cs), [`Loft.cs`](Assets/HighStrung/App/Loft.cs) |
+| Spatial experience design | No flat menu: the first level is the title screen, every sign hangs from your ceiling, and the lamps you have raised are the level menu. [`Game.cs`](Assets/HighStrung/App/Game.cs), [`Loft.cs`](Assets/HighStrung/App/Loft.cs) |
 | Technical implementation | [One resting place, one answer](docs/physics.md), 248 tests in [CI](https://github.com/Marc-Dvci/high-strung/actions), and [a script that plays the whole game](tools/emulator/walk.mjs) on the emulator |
 | Polish and presentation | Every mesh, sound and light is made in code, so everything follows the physics: [`Shapes.cs`](Assets/HighStrung/App/Shapes.cs), [`Sound.cs`](Assets/HighStrung/App/Sound.cs), [`Link.shader`](Assets/HighStrung/Shaders/Link.shader) |
 | Agentic workflow | [How an AI agent built this with the PICO CLI](docs/agent.md) |
@@ -109,7 +110,7 @@ each of the 24 levels and the 364 nightly lamps, a checker tries every possible 
 | Suite | Tests | Covers | Run it |
 |---|---:|---|---|
 | Physics and puzzles | 248 | 100 % of lines, 97.8 % of branches | `dotnet test -c Release tests/HighStrung.Core.Tests` |
-| The installed game, on the emulator | 55 steps | A wrong cut and its repair, all 24 levels, the lamps, the nightly lamp | `node tools/emulator/walk.mjs --apk high-strung-1.0.0.apk` |
+| The installed game, on the emulator | 60 steps | A wrong cut and its repair, the hint, turning away from the lamp, all 24 levels, the lamps, the nightly lamp | `node tools/emulator/walk.mjs --apk high-strung-1.0.0.apk` |
 
 ## Build it
 

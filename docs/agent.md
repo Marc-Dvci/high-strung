@@ -1,6 +1,7 @@
 # How an AI agent built this with the PICO CLI
 
-High Strung was written with Claude Code (Claude Opus 5.6), with the PICO CLI as its eyes and hands on the PICO emulator. I chose the idea,
+High Strung was written with Claude Code (Claude Opus 5.6, and Claude Haiku 5.5 for some of the research), with the PICO CLI as its eyes and hands on the
+PICO emulator. I chose the idea,
 set the rules, judged the look and decided what to keep.
 
 ## The loop
@@ -16,6 +17,8 @@ set the rules, judged the look and decided what to keep.
    physics is held by 248 tests that run in seconds without a headset.
 
 ## What the loop found
+
+![Two of the agent's own screenshots and the same views after the fix. The wires that stopped in mid-air now reach the ceiling, and the cords that hung behind a spring now hang beside it](found.png)
 
 | Seen in the emulator | Cause | Now |
 |---|---|---|

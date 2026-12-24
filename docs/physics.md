@@ -12,10 +12,12 @@ springs hang side by side. Each carries half the lamp, each shrinks, and the lam
 
 ![Before the cut, two springs hang one after the other and each pulls with 10 newtons. After the cut they hang side by side, each pulls with 5 newtons, and the lamp is 30 cm higher](paradox.png)
 
-| First level | Pull on each spring | Lamp under the hooks |
-|---|---|---|
-| Before the cut | 10.0 N | 1.73 m |
-| After the cut | 5.0 N | 1.43 m |
+| First level | Upper spring | Lower spring | Lamp under the hooks |
+|---|---|---|---|
+| Before the cut | 10.2 N | 9.8 N | 1.73 m |
+| After the cut | 5.2 N | 4.8 N | 1.43 m |
+
+The lamp weighs 9.8 N. The small difference between the springs is the weight of the brass knots that join the links.
 
 ## One resting place
 
