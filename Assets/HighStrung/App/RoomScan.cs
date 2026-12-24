@@ -183,6 +183,34 @@ namespace HighStrung.App
             return v < 0 || w < 0 || v + w > 1 ? float.NegativeInfinity : a.y + v * (b.y - a.y) + w * (c.y - a.y);
         }
 
+        /// <summary>How far one can go from a place in a direction before meeting a scanned surface, up to a limit.</summary>
+        public float Clear(Vector3 from, Vector3 way, float limit)
+        {
+            float free = limit;
+            foreach (var p in pieces.Values)
+            {
+                if (p.Corners == null) continue;
+                Vector3 to = from + way * free, least = Vector3.Min(from, to), most = Vector3.Max(from, to);
+                if (most.x < p.Least.x || least.x > p.Most.x || most.y < p.Least.y || least.y > p.Most.y || most.z < p.Least.z || least.z > p.Most.z) continue;
+                for (int i = 0; i + 2 < p.Triangles.Length; i += 3)
+                {
+                    Vector3 a = p.Corners[p.Triangles[i]], ab = p.Corners[p.Triangles[i + 1]] - a, ac = p.Corners[p.Triangles[i + 2]] - a;
+                    var h = Vector3.Cross(way, ac);
+                    float det = Vector3.Dot(ab, h);
+                    if (Mathf.Abs(det) < 1e-9f) continue;
+                    var s = from - a;
+                    float u = Vector3.Dot(s, h) / det;
+                    if (u < 0 || u > 1) continue;
+                    var q = Vector3.Cross(s, ab);
+                    float v = Vector3.Dot(way, q) / det;
+                    if (v < 0 || u + v > 1) continue;
+                    float far = Vector3.Dot(ac, q) / det;
+                    if (far > 0.05f && far < free) free = far;
+                }
+            }
+            return free;
+        }
+
         /// <summary>How much of the scanned room stands inside an upright cylinder, as a rough count of its corners.</summary>
         public float Crowding(Vector3 foot, float radius, float from, float to)
         {

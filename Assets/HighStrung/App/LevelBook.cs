@@ -8,10 +8,10 @@ namespace HighStrung.App
     /// <summary>All the puzzles, and which ones the player has solved.</summary>
     public sealed class LevelBook
     {
-        const string Key = "solved", CleanKey = "clean";
+        const string Key = "solved", CleanKey = "clean", SlippedKey = "slipped";
 
         public readonly IReadOnlyList<Puzzle> Levels, Nights;
-        long solved, clean;
+        long solved, clean, slipped;
 
         public LevelBook()
         {
@@ -19,6 +19,7 @@ namespace HighStrung.App
             Nights = RigText.Read(Resources.Load<TextAsset>("nights").text);
             long.TryParse(PlayerPrefs.GetString(Key, "0"), out solved);
             long.TryParse(PlayerPrefs.GetString(CleanKey, "0"), out clean);
+            long.TryParse(PlayerPrefs.GetString(SlippedKey, "0"), out slipped);
         }
 
         /// <summary>Starts again with every lamp down.</summary>
@@ -26,15 +27,17 @@ namespace HighStrung.App
         {
             PlayerPrefs.DeleteKey(Key);
             PlayerPrefs.DeleteKey(CleanKey);
+            PlayerPrefs.DeleteKey(SlippedKey);
         }
 
         public bool IsSolved(int level) => (solved & (1L << level)) != 0;
 
-        /// <summary>Solved without ever tying a cord back.</summary>
+        /// <summary>Solved at the first try: no wrong cut, nothing tied back and no answer shown before it.</summary>
         public bool IsClean(int level) => (clean & (1L << level)) != 0;
 
         public int Solved => Count(solved);
         public int Clean => Count(clean);
+        public bool AllSolved => Solved == Levels.Count;
 
         static int Count(long bits)
         {
@@ -43,10 +46,19 @@ namespace HighStrung.App
             return n;
         }
 
-        public void Solve(int level, bool withoutMistake)
+        /// <summary>A first try happens once, so a mistake is remembered when the player leaves the level and comes back.</summary>
+        public void Slip(int level)
+        {
+            if (level < 0 || (slipped & (1L << level)) != 0) return;
+            slipped |= 1L << level;
+            PlayerPrefs.SetString(SlippedKey, slipped.ToString());
+            PlayerPrefs.Save();
+        }
+
+        public void Solve(int level)
         {
             solved |= 1L << level;
-            if (withoutMistake) clean |= 1L << level;
+            if ((slipped & (1L << level)) == 0) clean |= 1L << level;
             PlayerPrefs.SetString(Key, solved.ToString());
             PlayerPrefs.SetString(CleanKey, clean.ToString());
             PlayerPrefs.Save();

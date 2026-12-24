@@ -13,7 +13,7 @@ namespace HighStrung.App
     /// </summary>
     public sealed class Game : MonoBehaviour
     {
-        const float Distance = 1.95f, HoldToCut = 0.55f, Grace = 0.12f, NightDark = 0.93f, LoftDark = 0.84f, WokenDark = 0.16f;
+        const float Distance = 1.95f, HoldToCut = 0.55f, Grace = 0.12f, Walled = 1000, NightDark = 0.93f, LoftDark = 0.84f, WokenDark = 0.16f;
         const int Tonight = -1;
         const string Title = "<size=150%>HIGH STRUNG</size>";
 
@@ -25,15 +25,15 @@ namespace HighStrung.App
         LevelBook book;
         Transform stage;
         RigView rig;
-        Plate sign, count, first, second, third;
+        Plate sign, count, first, second, third, here;
         Loft loft;
         readonly List<Plate> oldPlates = new List<Plate>();
         Task<Report> report;
-        int level, link = -1, pressed = -1, tries;
-        float aside, fresh, hold, place, pressedPlace, woken, openFor, nextLook;
-        bool started, announced, hinted;
+        int level, link = -1, pressed = -1;
+        float aside, fresh, hold, place, pressedPlace, woken, openFor, away;
+        bool started, announced, hinted, helped;
         LineRenderer beam;
-        string message = "";
+        string message = "", held = "";
 
         public RigView Rig => rig;
         public Camera Eye => eye;
@@ -42,6 +42,7 @@ namespace HighStrung.App
         public RoomScan Room => room;
         public Loft Loft => loft;
         public int Level => level;
+        public string Words => sign != null ? sign.Words : "";
 
         /// <summary>The cords to cut, once the checker has tried everything.</summary>
         public IReadOnlyList<int> Answer => report != null && report.IsCompleted ? report.Result.Order : new List<int>();
@@ -59,11 +60,10 @@ namespace HighStrung.App
             scissors = new GameObject("Scissors").AddComponent<Scissors>();
             room = new GameObject("Room").AddComponent<RoomScan>();
             room.Surface = Look.RoomSurface;
-            stage = new GameObject("Stage").transform;
             if (Journal.Asked("fresh")) LevelBook.Forget();
             if (Journal.Asked("journal")) gameObject.AddComponent<Journal>();
             book = new LevelBook();
-            level = book.FirstOpen;
+            level = book.AllSolved ? Tonight : book.FirstOpen;
             Look.Dark = 0;
             Look.Awake = 0;
             beam = MakeBeam();
@@ -81,26 +81,41 @@ namespace HighStrung.App
             }
             room.UseOwnRoomIfNeeded(eye.transform.position);
             SetStage();
-            loft = Loft.Hang(stage, room, book.Levels.Count);
-            for (int i = 0; i < book.Levels.Count; i++) loft.Mark(i, book.IsSolved(i), book.IsClean(i));
+            HangLoft();
             Hang(level);
             started = true;
             Debug.Log($"[HighStrung] ready after {waited:0.0} s: {room.Meshes} meshes, {room.Planes} planes, ceiling {room.CeilingAbove(stage.position):0.00} m, ground {room.GroundUnder(stage.position):0.00} m, stage at {stage.position:0.00}");
         }
 
+        void HangLoft()
+        {
+            loft = Loft.Hang(stage, room, book.Levels.Count);
+            for (int i = 0; i < book.Levels.Count; i++) loft.Mark(i, book.IsSolved(i), book.IsClean(i));
+        }
+
         /// <summary>Picks the clearest spot in front of the player and faces it to them.</summary>
         void SetStage()
+        {
+            stage = new GameObject("Stage").transform;
+            float best = float.MaxValue;
+            Search(new[] { 0f, 12, -12, 24, -24, 36, -36 }, new[] { Distance, 1.5f, 2.05f }, ref best);
+            // Straight in front of a wall there is no room, so anywhere around the player will do.
+            if (best >= Walled) Search(new[] { 0f, 24, -24, 48, -48, 72, -72, 96, -96, 120, -120, 150, -150, 180 }, new[] { Distance, 1.5f, 1.2f }, ref best);
+        }
+
+        void Search(float[] angles, float[] distances, ref float best)
         {
             var from = eye.transform.position;
             var ahead = Vector3.ProjectOnPlane(eye.transform.forward, Vector3.up);
             ahead = ahead.sqrMagnitude > 0.01f ? ahead.normalized : Vector3.forward;
-            float best = float.MaxValue;
-            foreach (float angle in new[] { 0f, 12, -12, 24, -24, 36, -36 })
-                foreach (float far in new[] { Distance, 1.5f, 2.05f })
+            foreach (float angle in angles)
+                foreach (float far in distances)
                 {
                     var way = Quaternion.Euler(0, angle, 0) * ahead;
                     var spot = new Vector3(from.x, room.Floor, from.z) + way * far;
+                    float Free(float up) => room.Clear(new Vector3(from.x, room.Floor + up, from.z), way, far + 0.3f);
                     float cost = room.Crowding(spot, 0.55f, RoomScan.LowFurniture + 0.02f, 2.1f) + Mathf.Abs(angle) * 0.02f + Mathf.Abs(far - Distance);
+                    if (cost < best && (Free(1.0f) < far + 0.25f || Free(1.7f) < far + 0.25f)) cost += Walled;
                     if (cost >= best) continue;
                     best = cost;
                     aside = angle;
@@ -110,6 +125,8 @@ namespace HighStrung.App
 
         void Hang(int which)
         {
+            // A level left with its lamps in the wrong place was not solved at the first try.
+            if (rig != null && !rig.Solved && (rig.Broken || rig.CutsLeft == 0 && rig.Settled)) book.Slip(level);
             level = which;
             var puzzle = which == Tonight ? book.Tonight(DateTime.Now) : book.Levels[which];
             loft.Open = false;
@@ -128,8 +145,7 @@ namespace HighStrung.App
             rig.Build(puzzle, room);
             if (started) rig.WaitForRoom();
             report = Task.Run(() => Checker.Check(puzzle));
-            announced = hinted = false;
-            tries = 0;
+            announced = hinted = helped = false;
             openFor = 0;
             pressed = link = -1;
             HangPlates();
@@ -179,13 +195,15 @@ namespace HighStrung.App
             Opening();
             second.Words = "Levels";
             second.Pressed = OpenLoft;
-            third.Words = level == Tonight ? "Back to the levels" : "Tonight's lamp";
+            third.Words = level == Tonight ? $"Back to level {book.FirstOpen + 1}" : "Tonight's lamp";
             third.Pressed = () => Hang(level == Tonight ? book.FirstOpen : Tonight);
-            if (level != 0 || book.IsSolved(0)) return;
             // Nothing to choose from until the first lamp has gone up.
-            second.Hide();
-            third.Hide();
+            if (level == 0 && !book.IsSolved(0)) second.Hide();
+            if (!OffersThird) third.Hide();
         }
+
+        /// <summary>From the nightly lamp the way back is to the first level still open, and there is none once all are solved.</summary>
+        bool OffersThird => level == Tonight ? !book.AllSolved : level != 0 || book.IsSolved(0);
 
         Plate NewPlate(string label, float w, float h, float x, float y, float letters) =>
             Plate.Hang(stage, label, new Vector2(w, h), Spot(x, y, 0.08f), Facing(x), room, letters);
@@ -212,9 +230,10 @@ namespace HighStrung.App
         string Lesson() => level switch
         {
             1 => "Listen first.\nTight rings, loose knocks.",
-            2 => "Straight means tight.\nA slack cord carries nothing.",
+            2 => "All three cords look tight.\nListen to them.",
             3 => "Not every cord here does something.",
-            _ => rig.Puzzle.Cuts > 1 && level > 0 && book.Levels[level - 1].Cuts == 1 ? "This one takes two cuts." : Task1(),
+            4 => "A spring can be cut, too.",
+            _ => rig.Puzzle.Cuts > 1 && level > 0 && book.Levels[level - 1].Cuts == 1 ? "This one takes two cuts,\nin any order." : Task1(),
         };
 
         string Task1() => rig.Puzzle.Rig.Lamps.Count == 1 ? "Raise the lamp into the ring." : $"Raise {(rig.Puzzle.Rig.Lamps.Count == 2 ? "both lamps" : "all three lamps")}\ninto their rings.";
@@ -223,6 +242,7 @@ namespace HighStrung.App
         void OpenLoft()
         {
             loft.Open = true;
+            held = message;
             rig.Away = true;
             second.Words = "Close";
             second.Pressed = CloseLoft;
@@ -233,7 +253,8 @@ namespace HighStrung.App
             loft.Open = false;
             rig.gameObject.SetActive(true);
             rig.Away = false;
-            Opening();
+            message = held;
+            if (announced) OfferNext();
             second.Words = "Levels";
             second.Pressed = OpenLoft;
         }
@@ -262,6 +283,39 @@ namespace HighStrung.App
             if (rig.Hidden) rig.gameObject.SetActive(false);
             loft.Tick(dt, eye.transform);
             Follow(dt);
+            Wander(dt);
+        }
+
+        /// <summary>When the player has turned away or walked off, a sign in front of them offers to hang the lamp there.</summary>
+        void Wander(float dt)
+        {
+            Vector3 Flat(Vector3 v) => Vector3.ProjectOnPlane(v, Vector3.up);
+            var head = eye.transform;
+            Vector3 to = Flat(stage.position - head.position), ahead = Flat(head.forward).normalized;
+            bool off = to.magnitude > Distance + 1.3f || to.magnitude > 0.7f && Vector3.Angle(ahead, to) > 70;
+            away = off ? away + dt : 0;
+            if (here != null && (!off || Vector3.Angle(ahead, Flat(here.transform.position - head.position)) > 50))
+            {
+                Retire(here);
+                here = null;
+                away = Mathf.Min(away, 0.8f);
+            }
+            if (here != null || away < 1.8f) return;
+            var place = head.position + ahead * Mathf.Min(1.25f, room.Clear(head.position, ahead, 1.5f) - 0.15f) + Vector3.down * 0.10f;
+            here = Plate.Hang(null, "Here", new Vector2(0.50f, 0.15f), place, Quaternion.LookRotation(ahead), room, 0.062f);
+            here.Words = "Hang it here";
+            here.Pressed = MoveHere;
+        }
+
+        void MoveHere()
+        {
+            Retire(here);
+            here = null;
+            away = 0;
+            SetStage();
+            Destroy(loft.gameObject);
+            HangLoft();
+            Hang(level);
         }
 
         void Light(float dt)
@@ -284,6 +338,7 @@ namespace HighStrung.App
                 yield return first;
                 yield return second;
                 yield return third;
+                if (here != null) yield return here;
             }
         }
 
@@ -359,6 +414,9 @@ namespace HighStrung.App
                     if (hold >= 1)
                     {
                         rig.Cut(pressed, pressedPlace);
+                        // Until the lamps hang still there is nothing to say about them.
+                        message = rig.CutsLeft > 0 ? Left(rig.CutsLeft) : level == 0 ? Title : level == Tonight ? "Tonight's lamp" : $"{level + 1}. {rig.Puzzle.Name}";
+                        first.Hide();
                         pointer.Buzz(1, 0.06f);
                         Release();
                         link = -1;
@@ -405,16 +463,16 @@ namespace HighStrung.App
             }
             else if (rig.CutsMade > 0 && rig.Settled)
             {
-                if (left == 0)
-                    message = !rig.Moved ? "Nothing moved.\nThat one was loose." : rig.Rise > 0 ? "Up, but not in the ring.\nTie it back and try another." : "Down.\nTie it back and try another.";
-                else message = $"{Left(left)}\nAny order will do.";
-                if (left > 0 && rig.Puzzle.Rig.Lamps.Count == 1) message = !rig.Moved ? "Nothing moved.\nThat one was loose." : rig.Rise > 0 ? $"Up.\n{Left(left)}" : $"Down, and that may be right.\n{Left(left)}";
+                bool alone = rig.Puzzle.Rig.Lamps.Count == 1;
+                if (!rig.Moved) message = rig.LastWasTight ? "Nothing moved.\nAnother one took over its load." : "Nothing moved.\nThat one was loose.";
+                else if (left == 0) message = $"{(!alone ? "Not every lamp is in its ring." : rig.LastMove > 0 ? "Up, but not in the ring." : "Down.")}\nTie it back and try another.";
+                else message = $"{(!alone ? "The lamps have moved." : rig.LastMove > 0 ? "Up." : "Down, and that may be right.")}\n{Left(left)}";
                 Offer("Tie it back", TieBack);
             }
             else if (rig.CutsMade == 0)
             {
-                if (level == 0 && openFor > 6 && openFor < 60) message = $"{Title}\nPress a cord to hear it.\nKeep pressing to cut it.";
-                if (openFor > 30 || tries > 0) Offer(hinted ? "Show me" : "Hint", Hint);
+                if (level == 0 && openFor > 4 && !hinted) message = $"{Title}\nPress a cord to hear it.\nKeep pressing to cut it.";
+                if (openFor > 30 || helped) Offer(hinted ? "Show me" : "Hint", Hint);
                 else first.Hide();
             }
             sign.Words = message;
@@ -430,7 +488,8 @@ namespace HighStrung.App
         void TieBack()
         {
             if (!rig.Undo()) return;
-            tries++;
+            helped = true;
+            book.Slip(level);
             foreach (var l in rig.Links) l.Mark = Color.black;
             Opening();
             first.Hide();
@@ -441,10 +500,11 @@ namespace HighStrung.App
             if (!hinted)
             {
                 hinted = true;
-                message = "A loose cord knocks. A tight one rings.\nLook for the cord that makes two springs pull in a row.";
+                message = Clue();
                 return;
             }
             if (!report.IsCompleted) return;
+            book.Slip(level);
             foreach (int k in report.Result.Order)
             {
                 if (rig.Links[k].IsCut) continue;
@@ -455,6 +515,26 @@ namespace HighStrung.App
             }
         }
 
+        /// <summary>One thing about the answer of this puzzle that is easy to miss.</summary>
+        string Clue()
+        {
+            const string InARow = "Look for the cord that makes\ntwo springs pull in a row.";
+            if (!report.IsCompleted) return InARow;
+            bool one = report.Result.Order.Count == 1;
+            foreach (int k in report.Result.Order)
+                if (rig.Links[k].Link.Kind == LinkKind.Spring) return one ? "This time it is a spring\nthat has to go." : "One of the cuts\nis a spring.";
+            foreach (int k in report.Result.Order)
+                if (!Tuning.Rings(rig.Pull(k))) return "One of the cuts is a cord\nthat hangs loose now.";
+            return InARow;
+        }
+
+        void OfferNext()
+        {
+            // After the last level and after tonight's lamp, the sign for the levels is already there.
+            if (level >= 0 && level < book.Levels.Count - 1) Offer("Next", () => Hang(level + 1));
+            else first.Hide();
+        }
+
         void Announce()
         {
             announced = true;
@@ -462,7 +542,7 @@ namespace HighStrung.App
             foreach (var l in rig.Links) l.Mark = Color.black;
             if (level >= 0)
             {
-                book.Solve(level, tries == 0);
+                book.Solve(level);
                 loft.Mark(level, true, book.IsClean(level));
             }
             rig.Ring();
@@ -470,14 +550,12 @@ namespace HighStrung.App
             string up = $"{Mathf.RoundToInt(rig.Rise * 100)} cm";
             string cuts = rig.CutsMade == 1 ? "one cut" : $"{Number(rig.CutsMade).ToLower()} cuts";
             if (level == 0) message = $"It went up {up}.\nBoth springs held the whole lamp, one after the other.\nNow they share it.";
-            else message = $"{rig.Puzzle.Name}\nUp {up} with {cuts}{(tries == 0 && level != Tonight ? ",\nat the first try" : "")}.";
-            if (book.Solved == book.Levels.Count && level >= 0 && !wasUp) message = $"Every lamp is up.\nA new one hangs here every night.";
+            else message = $"{rig.Puzzle.Name}\nUp {up} with {cuts}{(level != Tonight && !wasUp && book.IsClean(level) ? ",\nat the first try" : "")}.";
+            if (book.AllSolved && level >= 0 && !wasUp) message = $"Every lamp is up.\nA new one hangs here every night.";
             if (level == Tonight) message = $"Tonight's lamp is lit.\nUp {up} with {cuts}. Another one tomorrow.";
-            // After the last level and after tonight's lamp, the sign for the levels is already there.
-            if (level >= 0 && level < book.Levels.Count - 1) Offer("Next", () => Hang(level + 1));
-            else first.Hide();
+            OfferNext();
             second.Show();
-            third.Show();
+            if (OffersThird) third.Show();
         }
 
         LineRenderer MakeBeam()

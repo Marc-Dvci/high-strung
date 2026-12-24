@@ -4,7 +4,8 @@
 //
 // Needs a running emulator (pico-cli emulator start). ADB and PICO_CLI may name adb and pico-cli's index.js.
 import { spawnSync } from 'node:child_process'
-import { mkdirSync } from 'node:fs'
+import { mkdirSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
 import path from 'node:path'
 
 const option = (name, other) => { const i = process.argv.indexOf('--' + name); return i > 0 ? process.argv[i + 1] : other }
@@ -22,7 +23,7 @@ function journal() {
   const lines = adb('logcat', '-d', '-s', 'Unity:V').split('\n').filter(l => l.includes('[Journal] '))
   // The last line may be cut off while it is being written.
   for (const line of lines.reverse()) try { return JSON.parse(line.split('[Journal] ')[1]) } catch { }
-  return { at: {}, answer: [] }
+  return { at: {}, answer: [], sign: '' }
 }
 
 /** Waits until what the game says satisfies a condition, and returns it. */
@@ -60,6 +61,13 @@ function press(j, what, hold = 120) {
   return true
 }
 
+/** Moves the player's head, as a step of the PICO CLI's camera plan. */
+function turn(step) {
+  const plan = path.join(tmpdir(), 'high-strung-turn.json')
+  writeFileSync(plan, JSON.stringify({ version: 1, sourceText: 'turn', steps: [step] }))
+  pico('capture', 'camera', 'move', '--ttl', '600', '--intent-json', '@' + plan)
+}
+
 function picture(name) {
   if (!shots) return
   mkdirSync(shots, { recursive: true })
@@ -80,9 +88,19 @@ check('the first lamp hangs in the scanned room', !j.late && j.meshes > 0, `${j.
 
 // A mistake on purpose: a loose cord changes nothing, and it can be tied back.
 j = await pressUntil('link 3', j => j.level === 1 && j.cuts === 1 && 'Tie it back' in j.at, 900)
-check('cutting a loose cord moves nothing', !j.late && Math.abs(j.rise) < 0.012)
-j = await pressUntil('Tie it back', j => j.level === 1 && j.cuts === 0)
+check('cutting a loose cord moves nothing, and the sign says so', !j.late && Math.abs(j.rise) < 0.012 && j.sign.includes('loose'))
+j = await pressUntil('Tie it back', j => j.level === 1 && j.cuts === 0 && 'Hint' in j.at)
 check('it can be tied back', !j.late)
+j = await pressUntil('Hint', j => j.sign.includes('two springs') && 'Show me' in j.at)
+check('the sign gives a hint', !j.late)
+
+turn({ kind: 'in-place', horizontalDegrees: 100, verticalDegrees: 0, durationMs: 900 })
+j = await until(j => 'Hang it here' in j.at)
+check('turned away, a sign offers to hang the lamp there', !j.late)
+picture('turned')
+pico('capture', 'camera', 'reset')
+j = await until(j => !('Hang it here' in j.at) && 'link 1' in j.at)
+check('turned back, the sign goes', !j.late)
 
 const speeds = []
 for (let level = 1; level <= levels; level++) {
@@ -98,6 +116,12 @@ for (let level = 1; level <= levels; level++) {
   speeds.push(j.fps)
   if (!check(`level ${level} is solved with ${answer.length} ${answer.length === 1 ? 'cut' : 'cuts'}`, !j.late && j.solved && j.cuts === answer.length,
     `the lamps went up ${Math.round(j.rise * 100)} cm, ${j.fps} frames a second`)) break
+  if (level === 1) {
+    check('the sign gives the same height', j.sign.includes(` ${Math.round(j.rise * 100)} cm`))
+    await pressUntil('Levels', j => 'lamp 1' in j.at)
+    j = await pressUntil('Close', j => j.ready && 'Next' in j.at)
+    check('the way on is still there after a look at the lamps', !j.late && j.sign.includes('cm'))
+  }
   picture(`${String(level).padStart(2, '0')}-solved`)
   if (level < Math.min(levels, 24)) await pressUntil('Next', j => j.level === level + 1)
 }

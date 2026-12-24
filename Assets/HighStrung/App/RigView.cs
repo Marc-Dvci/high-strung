@@ -32,9 +32,11 @@ namespace HighStrung.App
             public readonly int Link;
             public readonly uint Kept;
             public readonly V3[] Places;
+            public readonly double Pull;
 
-            public Step(int link, uint kept, V3[] places)
+            public Step(int link, uint kept, V3[] places, double pull)
             {
+                Pull = pull;
                 Link = link;
                 Kept = kept;
                 Places = places;
@@ -70,6 +72,12 @@ namespace HighStrung.App
 
         /// <summary>The last cut changed the height of a lamp.</summary>
         public bool Moved { get; private set; }
+
+        /// <summary>How far the last cut moved the lamps, up or down, on average.</summary>
+        public float LastMove { get; private set; }
+
+        /// <summary>The link cut last was carrying something.</summary>
+        public bool LastWasTight => done.Count > 0 && Tuning.Rings(done.Peek().Pull);
 
         double[] startHeights;
 
@@ -222,13 +230,18 @@ namespace HighStrung.App
         void Watch(float dt)
         {
             var rig = Puzzle.Rig;
-            double sum = 0, most = 0;
+            double sum = 0, most = 0, last = 0;
             bool all = true;
             for (int i = 0; i < lamps.Length; i++)
             {
                 double y = motion.Places[rig.Lamps[i]].Y;
                 sum += y - startHeights[i];
-                if (done.Count > 0) most = Math.Max(most, Math.Abs(y - done.Peek().Places[rig.Lamps[i]].Y));
+                if (done.Count > 0)
+                {
+                    double by = y - done.Peek().Places[rig.Lamps[i]].Y;
+                    most = Math.Max(most, Math.Abs(by));
+                    last += by;
+                }
                 bool inside = Puzzle.InRing(i, y);
                 all &= inside;
                 if (!Solved && !Broken) lamps[i].Target = inside ? 1 : 0.7f;
@@ -239,11 +252,17 @@ namespace HighStrung.App
                 Sound.Instance.Thud(lamps[i].Globe, 1);
                 Sound.Instance.Glass(lamps[i].Globe);
             }
-            Rise = (float)(sum / lamps.Length);
+            if (!Solved) Rise = (float)(sum / lamps.Length);
+            LastMove = (float)(last / lamps.Length);
             Moved = most > 0.012;
             still = motion.LampClimb < 0.07 ? still + dt : 0;
             if (Solved || Broken || !all || !Settled || done.Count == 0) return;
             Solved = true;
+            // The lamps still swing a little. The height to tell the player is the one they will come to rest at.
+            var rest = Statics.Solve(rig, motion.Kept, motion.Places);
+            sum = 0;
+            for (int i = 0; i < lamps.Length; i++) sum += rest.Places[rig.Lamps[i]].Y - startHeights[i];
+            Rise = (float)(sum / lamps.Length);
             foreach (var l in lamps) l.Target = 1.25f;
         }
 
@@ -282,7 +301,7 @@ namespace HighStrung.App
         public void Cut(int link, float place)
         {
             if (!Ready || Solved || Broken || CutsLeft <= 0 || links[link].IsCut) return;
-            done.Push(new Step(link, motion.Kept, Statics.Solve(Puzzle.Rig, motion.Kept, motion.Places).Places));
+            done.Push(new Step(link, motion.Kept, Statics.Solve(Puzzle.Rig, motion.Kept, motion.Places).Places, motion.Pull(link)));
             links[link].Cut(Mathf.Clamp(place, 0.12f, 0.88f));
             motion.Cut(link);
             still = 0;

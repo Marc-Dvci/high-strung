@@ -43,7 +43,7 @@ namespace HighStrung.App
             var rig = game.Rig;
             s.Append(string.Format(CultureInfo.InvariantCulture, "\"level\":{0},\"cuts\":{1},\"left\":{2},\"ready\":{3},\"solved\":{4},\"broken\":{5},\"rise\":{6:0.000},\"fps\":{7:0},\"meshes\":{8},\"pointer\":\"{9}\"",
                 game.Level + 1, rig.CutsMade, rig.CutsLeft, Json(rig.Ready), Json(rig.Solved), Json(rig.Broken), rig.Rise, frames / past, game.Room.Meshes, game.Pointer.Source));
-            s.Append(",\"answer\":[").Append(string.Join(",", game.Answer)).Append("],\"at\":{");
+            s.Append(",\"answer\":[").Append(string.Join(",", game.Answer)).Append("],\"sign\":\"").Append(game.Words.Replace('"', '\'').Replace("\n", " ")).Append("\",\"at\":{");
             bool first = true;
             void Put(string what, Vector3 world)
             {
