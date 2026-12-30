@@ -4,12 +4,15 @@ on:
   push:
     branches: [main]
   pull_request:
+  public:
+  workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
   physics-and-puzzles:
+    if: github.event.repository.visibility == 'public' || github.event_name == 'workflow_dispatch'
     name: Physics and puzzles
     runs-on: ubuntu-latest
     timeout-minutes: 10
